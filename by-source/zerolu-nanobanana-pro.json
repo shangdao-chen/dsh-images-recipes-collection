@@ -1,0 +1,2036 @@
+{
+  "format": 1,
+  "title": {
+    "zh": "Awesome Nano Banana Pro",
+    "en": "Awesome Nano Banana Pro"
+  },
+  "updatedAt": "2026-12-01T10:17:23.550Z",
+  "recipes": [
+    {
+      "id": "zln-1-1",
+      "title": {
+        "en": "Hyper-Realistic Crowd Composition"
+      },
+      "summary": {
+        "en": "Create a hyper-realistic, ultra-sharp, full-color large-format image featuring a massive group of celebrities from different eras, all standing together in a single wide cinematic frame. The image must look like a perfectly photographed edi"
+      },
+      "category": "editorial",
+      "tags": [
+        "nano-banana-pro"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "Create a hyper-realistic, ultra-sharp, full-color large-format image featuring a massive group of celebrities from different eras, all standing together in a single wide cinematic frame. The image must look like a perfectly photographed editorial cover with impeccable lighting, lifelike skin texture, micro-details of hair, pores, reflections, and fabric fibers.\n\nGENERAL STYLE & MOOD: Photorealistic, 8k, shallow depth of field, soft natural fill light + strong golden rim light. High dynamic range, calibrated color grading. Skin tones perfectly accurate. Crisp fabric detail with individual threads visible. Balanced composition, slightly wide-angle lens (35mm), center-weighted. All celebrities interacting naturally, smiling, posing, or conversing. Minimal background noise, but with enough world-building to feel real.\n\nTHE ENVIRONMENT: A luxurious open-air rooftop terrace at sunset overlooking a modern city skyline. Elements include: Warm golden light wrapping around silhouettes. Polished marble.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "ZeroLu/awesome-nanobanana-pro",
+        "url": "https://x.com/SebJefferies/status/1991531687147360728",
+        "license": "CC BY 4.0",
+        "author": "SebJefferies"
+      },
+      "author": "SebJefferies",
+      "cover": "https://github.com/user-attachments/assets/3a056a8d-904e-4b3e-b0d2-b5122758b7f5",
+      "tested": [
+        "nano-banana-pro"
+      ]
+    },
+    {
+      "id": "zln-1-2",
+      "title": {
+        "en": "2000s Mirror Selfie"
+      },
+      "summary": {
+        "en": "Create a 2000s Mirror Selfie of yourself using Gemini Nano Banana.\n\n{\n  \"subject\": {\n    \"description\": \"A young woman taking a mirror selfie with very long voluminous dark waves and soft wispy bangs\",\n    \"age\": \"young adult\",\n    \"express"
+      },
+      "category": "illustration",
+      "tags": [
+        "nano-banana-pro"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "Create a 2000s Mirror Selfie of yourself using Gemini Nano Banana.\n\n{\n  \"subject\": {\n    \"description\": \"A young woman taking a mirror selfie with very long voluminous dark waves and soft wispy bangs\",\n    \"age\": \"young adult\",\n    \"expression\": \"confident and slightly playful\",\n    \"hair\": {\n      \"color\": \"dark\",\n      \"style\": \"very long, voluminous waves with soft wispy bangs\"\n    },\n    \"clothing\": {\n      \"top\": {\n        \"type\": \"fitted cropped t-shirt\",\n        \"color\": \"cream white\",\n        \"details\": \"features a large cute anime-style cat face graphic with big blue eyes, whiskers, and a small pink mouth\"\n      }\n    },\n    \"face\": {\n      \"preserve_original\": true,\n      \"makeup\": \"natural glam makeup with soft pink dewy blush and glossy red pouty lips\"\n    }\n  },\n  \"accessories\": {\n    \"earrings\": {\n      \"type\": \"gold geometric hoop earrings\"\n    },\n    \"jewelry\": {\n      \"waistchain\": \"silver waistchain\"\n    },\n    \"device\": {\n      \"type\": \"smartphone\",\n      \"details\": \"patterned case\"\n    }\n  },\n  \"photography\": {\n    \"camera_style\": \"early-2000s digital camera aesthetic\",\n    \"lighting\": \"harsh super-flash with bright blown-out highlights but subject still visible\",\n    \"angle\": \"mirror selfie\",\n    \"shot_type\": \"tight selfie composition\",\n    \"texture\": \"subtle grain, retro highlights, V6 realism, crisp details, soft shadows\"\n  },\n  \"background\": {\n    \"setting\": \"nostalgic early-2000s bedroom\",\n    \"wall_color\": \"pastel tones\",\n    \"elements\": [\n      \"chunky wooden dresser\",\n      \"CD player\",\n      \"posters of 2000s pop icons\",\n      \"hanging beaded door curtain\",\n      \"cluttered vanity with lip glosses\"\n    ],\n    \"atmosphere\": \"authentic 2000s nostalgic vibe\",\n    \"lighting\": \"retro\"\n  }\n}",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "ZeroLu/awesome-nanobanana-pro",
+        "url": "https://x.com/ZaraIrahh/status/1991681614368436468?s=20",
+        "license": "CC BY 4.0",
+        "author": "ZaraIrahh"
+      },
+      "author": "ZaraIrahh",
+      "cover": "https://github.com/user-attachments/assets/b71755dc-ff33-4872-8161-3f5066e0ccb6",
+      "tested": [
+        "nano-banana-pro"
+      ]
+    },
+    {
+      "id": "zln-1-3",
+      "title": {
+        "en": "Victoria's Secret Style Photoshoot"
+      },
+      "summary": {
+        "en": "Create a glamorous photoshoot in the style of Victoria's Secret. A young woman attached in the uploaded reference image ( Keep the face of the person 100% accurate from the reference image ) stands almost sideways, slightly bent forward, du"
+      },
+      "category": "photo",
+      "tags": [
+        "nano-banana-pro"
+      ],
+      "inputs": [
+        {
+          "name": "image1",
+          "label": {
+            "zh": "参考图",
+            "en": "Reference image"
+          }
+        }
+      ],
+      "slots": [],
+      "prompt": "Create a glamorous photoshoot in the style of Victoria's Secret. A young woman attached in the uploaded reference image ( Keep the face of the person 100% accurate from the reference image ) stands almost sideways, slightly bent forward, during the final preparation for the show. Makeup artists apply lipstick to her (only her hands are visible in the frame). She is wearing a corset decorated with beaded embroidery and crystals with a short fluffy skirt, as well as large feather wings. The image has a \"backstage\" effect.\n\nThe background is a darkly lit room, probably under the podium. The main emphasis is on the girl's face and the details of her costume. Emphasize the expressiveness of the gaze and the luxurious look of the outfit. The photo is lit by a flash from the camera, which emphasizes the shine of the beads and crystals on the corset, as well as the girl's shiny skin. Victoria's Secret style: sensuality, luxury, glamour. Very detailed. Important: do not change the face.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "ZeroLu/awesome-nanobanana-pro",
+        "url": "https://x.com/NanoBanana_labs/status/1991947916479762788?s=20",
+        "license": "CC BY 4.0",
+        "author": "NanoBanana_labs"
+      },
+      "author": "NanoBanana_labs",
+      "cover": "https://github.com/user-attachments/assets/963c0a46-cf86-4604-8782-524b94afc51d",
+      "tested": [
+        "nano-banana-pro"
+      ]
+    },
+    {
+      "id": "zln-1-4",
+      "title": {
+        "en": "1990s Camera Style Portrait"
+      },
+      "summary": {
+        "en": "Without changing her original face, create a portrait of a beautiful young woman with porcelain-white skin, captured with a 1990s-style camera using a direct front flash. Her messy dark brown hair is tied up, posing with a calm yet playful"
+      },
+      "category": "sticker",
+      "tags": [
+        "nano-banana-pro"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "Without changing her original face, create a portrait of a beautiful young woman with porcelain-white skin, captured with a 1990s-style camera using a direct front flash. Her messy dark brown hair is tied up, posing with a calm yet playful smile. She wears a modern oversized cream sweater. The background is a dark white wall covered with aesthetic magazine posters and stickers, evoking a cozy bedroom or personal room atmosphere under dim lighting. The 35mm lens flash creates a nostalgic glow.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "ZeroLu/awesome-nanobanana-pro",
+        "url": "https://x.com/kingofdairyque/status/1991780760030961768?s=20",
+        "license": "CC BY 4.0",
+        "author": "kingofdairyque"
+      },
+      "author": "kingofdairyque",
+      "cover": "https://github.com/user-attachments/assets/eca5066b-1bf6-4a97-8b81-63e9e7435050",
+      "tested": [
+        "nano-banana-pro"
+      ]
+    },
+    {
+      "id": "zln-1-5",
+      "title": {
+        "en": "One-Click Business Photo (Silicon Valley Style)"
+      },
+      "summary": {
+        "en": "Keep the facial features of the person in the uploaded image exactly consistent . Dress them in a professional navy blue business suit with a white shirt, similar to the reference image. Background : Place the subject against a clean, solid"
+      },
+      "category": "photo",
+      "tags": [
+        "nano-banana-pro"
+      ],
+      "inputs": [
+        {
+          "name": "image1",
+          "label": {
+            "zh": "参考图",
+            "en": "Reference image"
+          }
+        }
+      ],
+      "slots": [],
+      "prompt": "Keep the facial features of the person in the uploaded image exactly consistent . Dress them in a professional navy blue business suit with a white shirt, similar to the reference image. Background : Place the subject against a clean, solid dark gray studio photography backdrop . The background should have a subtle gradient , slightly lighter behind the subject and darker towards the edges (vignette effect). There should be no other objects. Photography Style : Shot on a Sony A7III with an 85mm f/1.4 lens , creating a flattering portrait compression. Lighting : Use a classic three-point lighting setup . The main key light should create soft, defining shadows on the face. A subtle rim light should separate the subject's shoulders and hair from the dark background. Crucial Details : Render natural skin texture with visible pores , not an airbrushed look. Add natural catchlights to the eyes . The fabric of the suit should show a subtle wool texture.Final image should be an ultra-realistic, 8k professional headshot.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "ZeroLu/awesome-nanobanana-pro",
+        "url": "https://mp.weixin.qq.com/s/lrYNbs4rGs3KOqewoZ6aNQ",
+        "license": "CC BY 4.0",
+        "author": "Awesome Nano Banana Pro"
+      },
+      "author": "Awesome Nano Banana Pro",
+      "cover": "https://github.com/user-attachments/assets/e41db56f-d928-400c-b21b-f8a0d53ba91b",
+      "tested": [
+        "nano-banana-pro"
+      ]
+    },
+    {
+      "id": "zln-1-6",
+      "title": {
+        "en": "Emotional Film Photography"
+      },
+      "summary": {
+        "en": "Keep the facial features of the person in the uploaded image exactly consistent . Style : A cinematic, emotional portrait shot on Kodak Portra 400 film . Setting : An urban street coffee shop window at Golden Hour (sunset) . Warm, nostalgic"
+      },
+      "category": "photo",
+      "tags": [
+        "nano-banana-pro"
+      ],
+      "inputs": [
+        {
+          "name": "image1",
+          "label": {
+            "zh": "参考图",
+            "en": "Reference image"
+          }
+        }
+      ],
+      "slots": [],
+      "prompt": "Keep the facial features of the person in the uploaded image exactly consistent . Style : A cinematic, emotional portrait shot on Kodak Portra 400 film . Setting : An urban street coffee shop window at Golden Hour (sunset) . Warm, nostalgic lighting hitting the side of the face. Atmosphere : Apply a subtle film grain and soft focus to create a dreamy, storytelling vibe. Action : The subject is looking slightly away from the camera, holding a coffee cup, with a relaxed, candid expression. Details : High quality, depth of field, bokeh background of city lights.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "ZeroLu/awesome-nanobanana-pro",
+        "url": "https://mp.weixin.qq.com/s/lrYNbs4rGs3KOqewoZ6aNQ",
+        "license": "CC BY 4.0",
+        "author": "Awesome Nano Banana Pro"
+      },
+      "author": "Awesome Nano Banana Pro",
+      "cover": "https://github.com/user-attachments/assets/e41db56f-d928-400c-b21b-f8a0d53ba91b",
+      "tested": [
+        "nano-banana-pro"
+      ]
+    },
+    {
+      "id": "zln-1-7",
+      "title": {
+        "en": "Professional Headshot Creator"
+      },
+      "summary": {
+        "en": "\"A professional, high-resolution profile photo, maintaining the exact facial structure, identity, and key features of the person in the input image. The subject is framed from the chest up, with ample headroom. The person looks directly at"
+      },
+      "category": "photo",
+      "tags": [
+        "nano-banana-pro"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "\"A professional, high-resolution profile photo, maintaining the exact facial structure, identity, and key features of the person in the input image. The subject is framed from the chest up, with ample headroom. The person looks directly at the camera. They are styled for a professional photo studio shoot, wearing a premium smart casual blazer in a subtle charcoal gray. The background is a solid '#562226' neutral studio color. Shot from a high angle with bright and airy soft, diffused studio lighting, gently illuminating the face and creating a subtle catchlight in the eyes, conveying a sense of clarity. Captured on an 85mm f/1.8 lens with a shallow depth of field, exquisite focus on the eyes, and beautiful, soft bokeh. Observe crisp detail on the fabric texture of the blazer, individual strands of hair, and natural, realistic skin texture. The atmosphere exudes confidence, professionalism, and approachability. Clean and bright cinematic color grading with subtle warmth and balanced tones, ensuring a polished and contemporary feel.\"",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "ZeroLu/awesome-nanobanana-pro",
+        "url": "https://x.com/PavolRusnak/status/1994097306526994558",
+        "license": "CC BY 4.0",
+        "author": "PavolRusnak"
+      },
+      "author": "PavolRusnak",
+      "cover": "https://pbs.twimg.com/media/G6x00O_XIAASY0r?format=jpg&name=900x900",
+      "tested": [
+        "nano-banana-pro"
+      ]
+    },
+    {
+      "id": "zln-1-8",
+      "title": {
+        "en": "Hyperrealistic Anime Portrait in Spotlight"
+      },
+      "summary": {
+        "en": "Generate a hyperrealistic realistic-anime portrait of a female character standing in a completely black background.\nLighting: use a **narrow beam spotlight** focused only on the center of the face. \nThe edges of the light must be sharp and"
+      },
+      "category": "photo",
+      "tags": [
+        "nano-banana-pro"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "Generate a hyperrealistic realistic-anime portrait of a female character standing in a completely black background.\nLighting: use a **narrow beam spotlight** focused only on the center of the face. \nThe edges of the light must be sharp and dramatic. \nAll areas outside the spotlight should fall quickly into deep darkness \n(high falloff shadow), almost blending into the black background. \nNot soft lighting.\nHair: long dark hair with some strands falling over the face. The lower parts of the hair should fade into the shadows.\nPose: one hand raised gently to the lips in a shy, hesitant gesture. \nEyes looking directly at the camera with a mysterious mood.\nClothing: black long-sleeve knit sweater; \nthe sweater and body should mostly disappear into the darkness with minimal detail.\nOverall tone: dark, moody, dramatic, mysterious. \nHigh-contrast only in the lit portion of the face. \nEverything outside the spotlight should be nearly invisible.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "ZeroLu/awesome-nanobanana-pro",
+        "url": "https://github.com/ZeroLu/awesome-nanobanana-pro",
+        "license": "CC BY 4.0",
+        "author": "Awesome Nano Banana Pro"
+      },
+      "author": "Awesome Nano Banana Pro",
+      "cover": "https://pbs.twimg.com/media/G7Ah9SIbIAAGlyu?format=jpg&name=900x900",
+      "tested": [
+        "nano-banana-pro"
+      ]
+    },
+    {
+      "id": "zln-1-11",
+      "title": {
+        "en": "Portrait with Puppy in Snow"
+      },
+      "summary": {
+        "en": "{\n  \"image_description\": {\n    \"subject\": {\n      \"face\": {\n        \"preserve_original\": true,\n        \"reference_match\": true,\n        \"description\": \"The girl's facial features, expression, and identity must remain exactly the same as the"
+      },
+      "category": "photo",
+      "tags": [
+        "nano-banana-pro"
+      ],
+      "inputs": [
+        {
+          "name": "image1",
+          "label": {
+            "zh": "参考图",
+            "en": "Reference image"
+          }
+        }
+      ],
+      "slots": [],
+      "prompt": "{\n  \"image_description\": {\n    \"subject\": {\n      \"face\": {\n        \"preserve_original\": true,\n        \"reference_match\": true,\n        \"description\": \"The girl's facial features, expression, and identity must remain exactly the same as the reference image.\"\n      },\n      \"girl\": {\n        \"age\": \"young\",\n        \"hair\": \"long, wavy brown hair\",\n        \"expression\": \"puckering her lips toward the camera\",\n        \"clothing\": \"black hooded sweatshirt\"\n      },\n      \"puppy\": {\n        \"type\": \"small white puppy\",\n        \"eyes\": \"light blue\",\n        \"expression\": \"calm, looking forward\"\n      }\n    },\n    \"environment\": {\n      \"setting\": \"outdoors in a winter scene\",\n      \"elements\": [\n        \"snow covering the ground\",\n        \"bare trees in the background\",\n        \"blurred silver car behind the girl\"\n      ],\n      \"sky\": \"clear light blue sky\"\n    },\n    \"mood\": \"cute, natural, winter outdoor moment\",\n    \"camera_style\": \"soft depth of field, natural daylight, subtle winter tones\"\n  }\n}",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "ZeroLu/awesome-nanobanana-pro",
+        "url": "https://github.com/ZeroLu/awesome-nanobanana-pro",
+        "license": "CC BY 4.0",
+        "author": "Awesome Nano Banana Pro"
+      },
+      "author": "Awesome Nano Banana Pro",
+      "cover": "https://pbs.twimg.com/media/G6qMd2abwAA-hAi?format=jpg&name=900x900",
+      "tested": [
+        "nano-banana-pro"
+      ]
+    },
+    {
+      "id": "zln-1-12",
+      "title": {
+        "en": "Fisheye Movie Character Selfie"
+      },
+      "summary": {
+        "en": "A film-like fisheye wide-angle 360-degree selfie without any camera or phone visible in the subject's hands. A real and exaggerated selfie of {{person_from_uploaded_image}} with {{characters}}. They are making faces at the camera.\n\n(more de"
+      },
+      "category": "photo",
+      "tags": [
+        "nano-banana-pro"
+      ],
+      "inputs": [
+        {
+          "name": "image1",
+          "label": {
+            "zh": "参考图",
+            "en": "Reference image"
+          }
+        }
+      ],
+      "slots": [
+        {
+          "name": "person_from_uploaded_image",
+          "label": {
+            "en": "person from uploaded image"
+          },
+          "default": ""
+        },
+        {
+          "name": "characters",
+          "label": {
+            "en": "characters"
+          },
+          "default": ""
+        }
+      ],
+      "prompt": "A film-like fisheye wide-angle 360-degree selfie without any camera or phone visible in the subject's hands. A real and exaggerated selfie of {{person_from_uploaded_image}} with {{characters}}. They are making faces at the camera.\n\n(more detailed version)\nA hyper-realistic fisheye wide-angle selfie, captured with a vintage 35mm fisheye lens creating heavy barrel distortion. without any camera or phone visible in the subject's hands.\nSubject & Action: A close-up, distorted group photo featuring [Person From Uploaded Image] taking selfie with {{characters}}. Everyone is making wild, exaggerated faces, squinting slightly from the flash.\nLighting & Texture: Harsh, direct on-camera flash lighting that creates hard shadows behind the subjects. Authentic film grain, slight motion blur on the edges, and chromatic aberration. It looks like a candid, amateur snapshot as if captured during a chaotic behind-the-scenes moment, not a studio photo.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "ZeroLu/awesome-nanobanana-pro",
+        "url": "https://github.com/ZeroLu/awesome-nanobanana-pro",
+        "license": "CC BY 4.0",
+        "author": "Awesome Nano Banana Pro"
+      },
+      "author": "Awesome Nano Banana Pro",
+      "cover": "https://pbs.twimg.com/media/G7Q6stnXIAAe7Vz?format=jpg&name=small",
+      "tested": [
+        "nano-banana-pro"
+      ]
+    },
+    {
+      "id": "zln-1-13",
+      "title": {
+        "en": "Character Consistency Selfie with Movie Character"
+      },
+      "summary": {
+        "en": "\"I'm taking a selfie with {{movie_character}} on the set of {{movie_name}}.\n\nKeep the person exactly as shown in the reference image with 100% identical facial features, bone structure, skin tone, facial expression, pose, and appearance. 1:"
+      },
+      "category": "illustration",
+      "tags": [
+        "nano-banana-pro"
+      ],
+      "inputs": [
+        {
+          "name": "image1",
+          "label": {
+            "zh": "参考图",
+            "en": "Reference image"
+          }
+        }
+      ],
+      "slots": [
+        {
+          "name": "movie_character",
+          "label": {
+            "en": "movie character"
+          },
+          "default": ""
+        },
+        {
+          "name": "movie_name",
+          "label": {
+            "en": "movie name"
+          },
+          "default": ""
+        }
+      ],
+      "prompt": "\"I'm taking a selfie with {{movie_character}} on the set of {{movie_name}}.\n\nKeep the person exactly as shown in the reference image with 100% identical facial features, bone structure, skin tone, facial expression, pose, and appearance. 1:1 aspect ratio, 4K detail.\"",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "ZeroLu/awesome-nanobanana-pro",
+        "url": "https://github.com/ZeroLu/awesome-nanobanana-pro",
+        "license": "CC BY 4.0",
+        "author": "Awesome Nano Banana Pro"
+      },
+      "author": "Awesome Nano Banana Pro",
+      "cover": "https://pbs.twimg.com/media/G7HwgjGaYAAgJ67?format=jpg&name=small",
+      "tested": [
+        "nano-banana-pro"
+      ]
+    },
+    {
+      "id": "zln-1-14",
+      "title": {
+        "en": "Museum Art Exhibition Selfie"
+      },
+      "summary": {
+        "en": "A commercial grade photograph of {{uploaed_reference_image}} posing inside a high-end museum exhibition space.\n[the character Source: Based strictly on the uploaded reference image.\nBehind them hangs a large, ornate framed classical oil pai"
+      },
+      "category": "photo",
+      "tags": [
+        "nano-banana-pro"
+      ],
+      "inputs": [
+        {
+          "name": "image1",
+          "label": {
+            "zh": "参考图",
+            "en": "Reference image"
+          }
+        }
+      ],
+      "slots": [
+        {
+          "name": "uploaed_reference_image",
+          "label": {
+            "en": "uploaed reference image"
+          },
+          "default": ""
+        }
+      ],
+      "prompt": "A commercial grade photograph of {{uploaed_reference_image}} posing inside a high-end museum exhibition space.\n[the character Source: Based strictly on the uploaded reference image.\nBehind them hangs a large, ornate framed classical oil painting.\n\nThe painting depicts the same person but rendered in a rich,\ntraditional oil painting style with thick, visible impasto brushstrokes, deep textures, and rich color palettes on canvas.\nGallery spotlights hit the textured paint surface.\nMasterpiece, ultra-detailed, cinematic lighting, strong contrast, dramatic shadows, 8K UHD, highly detailed textures\n, professional photography.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "ZeroLu/awesome-nanobanana-pro",
+        "url": "https://github.com/ZeroLu/awesome-nanobanana-pro",
+        "license": "CC BY 4.0",
+        "author": "Awesome Nano Banana Pro"
+      },
+      "author": "Awesome Nano Banana Pro",
+      "cover": "https://pbs.twimg.com/media/G7N2KUIbMAAspf6?format=jpg&name=900x900",
+      "tested": [
+        "nano-banana-pro"
+      ]
+    },
+    {
+      "id": "zln-1-15",
+      "title": {
+        "en": "Compact Camera Screen Display"
+      },
+      "summary": {
+        "en": "Use facial feature of attached photo. A close-up shot of a young woman displayed on the screen of a compact Canon digital camera. The camera body surrounds the image with its buttons, dials, and textured surface visible, including the FUNC/"
+      },
+      "category": "photo",
+      "tags": [
+        "nano-banana-pro"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "Use facial feature of attached photo. A close-up shot of a young woman displayed on the screen of a compact Canon digital camera. The camera body surrounds the image with its buttons, dials, and textured surface visible, including the FUNC/SET wheel, DISP button, and the \"IMAGE STABILIZER\" label along the side. The photo on the screen shows the woman indoors at night, illuminated by a bright built-in flash that creates sharp highlights on her face and hair. She has long dark hair falling across part of her face in loose strands, with a soft, slightly open-lip expression. The flash accentuates her features against a dim, cluttered kitchen background with appliances, shelves, and metallic surfaces softly blurred. The mood is candid, raw, nostalgic, and reminiscent of early 2000s digital camera snapshots. Colors are slightly muted with cool undertones, strong flash contrast, and natural grain from the display. No text, no logos inside the photo preview itself.\n\nScale ratio: 4:5 vertical\n\nCamera: compact digital camera simulation\nLens: equivalent to 28–35mm\nAperture: f/2.8\nISO: 400\nShutter speed: 1/60 with flash\nWhite balance: auto flash\nLighting: harsh direct flash on subject, ambient low light in the background\nColor grading: nostalgic digital-camera tones, high contrast flash, subtle display grain, authentic screen glow.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "ZeroLu/awesome-nanobanana-pro",
+        "url": "https://github.com/ZeroLu/awesome-nanobanana-pro",
+        "license": "CC BY 4.0",
+        "author": "Awesome Nano Banana Pro"
+      },
+      "author": "Awesome Nano Banana Pro",
+      "cover": "https://pbs.twimg.com/media/G7NVohbbgAcUFBe?format=jpg&name=900x900",
+      "tested": [
+        "nano-banana-pro"
+      ]
+    },
+    {
+      "id": "zln-1-16",
+      "title": {
+        "en": "Magazine Cover Portrait"
+      },
+      "summary": {
+        "en": "A photo of a glossy magazine cover, the cover has the large bold words \"Nano Banana Pro\". The text is in a serif font, black on white, and fills the view. No other text.\n\nIn front of the text there is a dynamic portrait of a person in green"
+      },
+      "category": "editorial",
+      "tags": [
+        "nano-banana-pro"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "A photo of a glossy magazine cover, the cover has the large bold words \"Nano Banana Pro\". The text is in a serif font, black on white, and fills the view. No other text.\n\nIn front of the text there is a dynamic portrait of a person in green and banana yellow colored high-end fashion.\n\nPut the issue number and today's date in the corner along with a barcode and a price. The magazine is on a white shelf against a wall.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "ZeroLu/awesome-nanobanana-pro",
+        "url": "https://github.com/ZeroLu/awesome-nanobanana-pro",
+        "license": "CC BY 4.0",
+        "author": "Awesome Nano Banana Pro"
+      },
+      "author": "Awesome Nano Banana Pro",
+      "cover": "https://pbs.twimg.com/media/G7QmCFcXoAAwaet?format=jpg&name=large",
+      "tested": [
+        "nano-banana-pro"
+      ]
+    },
+    {
+      "id": "zln-1-17",
+      "title": {
+        "en": "Luxury Product Photography"
+      },
+      "summary": {
+        "en": "Product:\n{{brand}} {{product_name}} - {{bottle_shape}}, {{label_description}}, {{liquid_color}}\n\nScene:\nLuxury product shot floating on dark water with {{flower_type}} in {{colors}} arranged around it.\n[Lighting style - e.g., \"golden hour g"
+      },
+      "category": "product",
+      "tags": [
+        "nano-banana-pro"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "brand",
+          "label": {
+            "en": "brand"
+          },
+          "default": ""
+        },
+        {
+          "name": "product_name",
+          "label": {
+            "en": "product name"
+          },
+          "default": ""
+        },
+        {
+          "name": "bottle_shape",
+          "label": {
+            "en": "bottle shape"
+          },
+          "default": ""
+        },
+        {
+          "name": "label_description",
+          "label": {
+            "en": "label description"
+          },
+          "default": ""
+        },
+        {
+          "name": "liquid_color",
+          "label": {
+            "en": "liquid color"
+          },
+          "default": ""
+        },
+        {
+          "name": "flower_type",
+          "label": {
+            "en": "flower type"
+          },
+          "default": ""
+        },
+        {
+          "name": "colors",
+          "label": {
+            "en": "colors"
+          },
+          "default": ""
+        },
+        {
+          "name": "camera_angle",
+          "label": {
+            "en": "camera angle"
+          },
+          "default": ""
+        }
+      ],
+      "prompt": "Product:\n{{brand}} {{product_name}} - {{bottle_shape}}, {{label_description}}, {{liquid_color}}\n\nScene:\nLuxury product shot floating on dark water with {{flower_type}} in {{colors}} arranged around it.\n[Lighting style - e.g., \"golden hour glow\" /\n\"bright fresh light\"] creates reflections and ripples across the water.\n\nMood & Style:\n[Adjectives - e.g., \"ethereal and luxurious\" /\n\"fresh and clean\"], high-end commercial photography, {{camera_angle}}, shallow depth of field with soft bokeh background",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "ZeroLu/awesome-nanobanana-pro",
+        "url": "https://github.com/ZeroLu/awesome-nanobanana-pro",
+        "license": "CC BY 4.0",
+        "author": "Awesome Nano Banana Pro"
+      },
+      "author": "Awesome Nano Banana Pro",
+      "cover": "https://cdn.jsdelivr.net/gh/ZeroLu/awesome-nanobanana-pro@refs/heads/main/assets/luxury-product-shot.jpg",
+      "tested": [
+        "nano-banana-pro"
+      ]
+    },
+    {
+      "id": "zln-2-2",
+      "title": {
+        "en": "Aging Through the Years"
+      },
+      "summary": {
+        "en": "\"Generate the holiday photo of this person through the ages up to 80 years old\""
+      },
+      "category": "photo",
+      "tags": [
+        "nano-banana-pro"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "\"Generate the holiday photo of this person through the ages up to 80 years old\"",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "ZeroLu/awesome-nanobanana-pro",
+        "url": "https://x.com/dr_cintas/status/1991888364099035581?s=20",
+        "license": "CC BY 4.0",
+        "author": "dr_cintas"
+      },
+      "author": "dr_cintas",
+      "cover": "https://github.com/user-attachments/assets/74fced67-0715-46d3-b788-d9ed9e98873b",
+      "tested": [
+        "nano-banana-pro"
+      ]
+    },
+    {
+      "id": "zln-2-3",
+      "title": {
+        "en": "Recursive Visuals"
+      },
+      "summary": {
+        "en": "recursive image of an orange cat sitting in an office chair holding up an iPad. On the iPad is the same cat in the same scene holding up the same iPad. Repeated on each iPad."
+      },
+      "category": "illustration",
+      "tags": [
+        "nano-banana-pro"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "recursive image of an orange cat sitting in an office chair holding up an iPad. On the iPad is the same cat in the same scene holding up the same iPad. Repeated on each iPad.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "ZeroLu/awesome-nanobanana-pro",
+        "url": "https://x.com/venturetwins/status/1993174445515772086",
+        "license": "CC BY 4.0",
+        "author": "venturetwins"
+      },
+      "author": "venturetwins",
+      "cover": "https://github.com/user-attachments/assets/f7ef5a84-e2bf-4d4e-a93e-38a23a21b9ef",
+      "tested": [
+        "nano-banana-pro"
+      ]
+    },
+    {
+      "id": "zln-2-4",
+      "title": {
+        "en": "Coordinate Visualization"
+      },
+      "summary": {
+        "en": "35.6586° N, 139.7454° E at 19:00"
+      },
+      "category": "illustration",
+      "tags": [
+        "nano-banana-pro"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "35.6586° N, 139.7454° E at 19:00",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "ZeroLu/awesome-nanobanana-pro",
+        "url": "https://replicate.com/",
+        "license": "CC BY 4.0",
+        "author": "Awesome Nano Banana Pro"
+      },
+      "author": "Awesome Nano Banana Pro",
+      "cover": "https://github.com/user-attachments/assets/8629b88a-b872-43e2-a19e-855542702ac2",
+      "tested": [
+        "nano-banana-pro"
+      ]
+    },
+    {
+      "id": "zln-2-5",
+      "title": {
+        "en": "Conceptual Visualization"
+      },
+      "summary": {
+        "en": "How engineers see the San Francisco Bridge"
+      },
+      "category": "illustration",
+      "tags": [
+        "nano-banana-pro"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "How engineers see the San Francisco Bridge",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "ZeroLu/awesome-nanobanana-pro",
+        "url": "https://replicate.com/",
+        "license": "CC BY 4.0",
+        "author": "Awesome Nano Banana Pro"
+      },
+      "author": "Awesome Nano Banana Pro",
+      "cover": "https://github.com/user-attachments/assets/761380fe-0850-49e2-8589-797f10b7cb8d",
+      "tested": [
+        "nano-banana-pro"
+      ]
+    },
+    {
+      "id": "zln-2-6",
+      "title": {
+        "en": "Literal Interpretation"
+      },
+      "summary": {
+        "en": "rare.jpg"
+      },
+      "category": "illustration",
+      "tags": [
+        "nano-banana-pro"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "rare.jpg",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "ZeroLu/awesome-nanobanana-pro",
+        "url": "https://replicate.com/",
+        "license": "CC BY 4.0",
+        "author": "Awesome Nano Banana Pro"
+      },
+      "author": "Awesome Nano Banana Pro",
+      "cover": "https://replicate.delivery/xezq/piAS0s9DshbqMFXJvIfw9feWaEaNsejlRifhVgMSflvZJzzaF/tmp3u2ym4f_.jpeg",
+      "tested": [
+        "nano-banana-pro"
+      ]
+    },
+    {
+      "id": "zln-2-7",
+      "title": {
+        "en": "Multi-Subject Compositing"
+      },
+      "summary": {
+        "en": "an office team photo, everyone making a silly face"
+      },
+      "category": "photo",
+      "tags": [
+        "nano-banana-pro"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "an office team photo, everyone making a silly face",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "ZeroLu/awesome-nanobanana-pro",
+        "url": "https://replicate.com/",
+        "license": "CC BY 4.0",
+        "author": "Awesome Nano Banana Pro"
+      },
+      "author": "Awesome Nano Banana Pro",
+      "cover": "https://replicate.delivery/pbxt/O61OKYNMCfhPTvuTf6SdRVwNlIpoKMeQPQw5WygFtvDwhWgh/guy.webp",
+      "tested": [
+        "nano-banana-pro"
+      ]
+    },
+    {
+      "id": "zln-2-8",
+      "title": {
+        "en": "Whiteboard Marker Art"
+      },
+      "summary": {
+        "en": "Create a photo of vagabonds musashi praying drawn on a glass whiteboard in a slightly faded green marker"
+      },
+      "category": "photo",
+      "tags": [
+        "nano-banana-pro"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "Create a photo of vagabonds musashi praying drawn on a glass whiteboard in a slightly faded green marker",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "ZeroLu/awesome-nanobanana-pro",
+        "url": "https://x.com/nicdunz/status/1991556910106177849",
+        "license": "CC BY 4.0",
+        "author": "nicdunz"
+      },
+      "author": "nicdunz",
+      "cover": "https://github.com/user-attachments/assets/b399c4d9-151b-4e15-9a40-f092f7a892b9",
+      "tested": [
+        "nano-banana-pro"
+      ]
+    },
+    {
+      "id": "zln-2-9",
+      "title": {
+        "en": "Split View 3D Render - iPhone 17 Pro"
+      },
+      "summary": {
+        "en": "Create a high-quality, realistic 3D render of exactly one instance of the object: {{orange_iphone_17_pro}}.\nThe object must float freely in mid-air and be gently tilted and rotated in 3D space (not front-facing).\nUse a soft, minimalist dark"
+      },
+      "category": "3d",
+      "tags": [
+        "nano-banana-pro"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "orange_iphone_17_pro",
+          "label": {
+            "en": "orange iphone 17 pro"
+          },
+          "default": ""
+        }
+      ],
+      "prompt": "Create a high-quality, realistic 3D render of exactly one instance of the object: {{orange_iphone_17_pro}}.\nThe object must float freely in mid-air and be gently tilted and rotated in 3D space (not front-facing).\nUse a soft, minimalist dark background in a clean 1080×1080 composition.\nLeft Half — Full Realism\nThe left half of the object should appear exactly as it looks in real life\n— accurate materials, colors, textures, reflections, and proportions.\nThis half must be completely opaque with no transparency and no wireframe overlay.\nNo soft transition, no fading, no blending.\nRight Half — Hard Cut Wireframe Interior\nThe right half must switch cleanly to a wireframe interior diagram.\nThe boundary between the two halves must be a perfectly vertical, perfectly sharp, crisp cut line, stretching straight from the top edge to the bottom edge of the object.\nNo diagonal edges, no curved slicing, no gradient.\nThe wireframe must use only two line colors:\nPrimary: white (≈80% of all lines)\nSecondary: a color sampled from the dominant color of the realistic half (<20% of lines)\nThe wireframe lines must be thin, precise, aligned, and engineering-style.\nEvery wireframe component must perfectly match the geometry of the object.\nStrict Single-Object Rule\nRender only ONE object in the entire frame.  Render only one physical object.\nDo NOT show a second object from any angle. Do NOT show a second object as a reflection, shadow, silhouette, outline, ghost image, or transparency. Do NOT show a second object for comparison or display purposes. Do NOT show both the front and the back separately.\nDo NOT show an extra device behind, beside, underneath, or partially hidden.\nOnly one single object is allowed in the entire frame.\nNo duplicate objects, no mirrored back-and-front pairings, no reflections showing a second object.\nThe object must appear alone, floating.\nPose & Lighting:\nApply a natural, subtle tilt + rotation in 3D to make it look like a floating product visualization.\nUse soft, neutral global illumination and no shadows under the object.\nNo extra props, no text, no labels unless explicitly requested.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "ZeroLu/awesome-nanobanana-pro",
+        "url": "https://github.com/ZeroLu/awesome-nanobanana-pro",
+        "license": "CC BY 4.0",
+        "author": "Awesome Nano Banana Pro"
+      },
+      "author": "Awesome Nano Banana Pro",
+      "cover": "https://pbs.twimg.com/media/G7LmGCQWYAAfp47?format=jpg&name=small",
+      "tested": [
+        "nano-banana-pro"
+      ]
+    },
+    {
+      "id": "zln-2-10",
+      "title": {
+        "en": "USA 3D Diorama with Landmarks"
+      },
+      "summary": {
+        "en": "Create a high-detail 3D isometric diorama of the entire United States, where each state is represented as its own miniature platform. Inside each state, place a stylized, small-scale 3D model of that state's most iconic landmark. Use the sa"
+      },
+      "category": "3d",
+      "tags": [
+        "nano-banana-pro"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "Create a high-detail 3D isometric diorama of the entire United States, where each state is represented as its own miniature platform. Inside each state, place a stylized, small-scale 3D model of that state's most iconic landmark. Use the same visual style as a cute, polished 3D city diorama: soft pastel colors, clean materials, smooth rounded forms, gentle shadows, and subtle reflections. Each landmark should look like a miniature model, charming, simplified, but clearly recognizable. Arrange the states in accurate geographical layout, with consistent lighting and perspective. Include state labels and landmark labels in a clean, modern font, floating above or near each model.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "ZeroLu/awesome-nanobanana-pro",
+        "url": "https://github.com/ZeroLu/awesome-nanobanana-pro",
+        "license": "CC BY 4.0",
+        "author": "Awesome Nano Banana Pro"
+      },
+      "author": "Awesome Nano Banana Pro",
+      "cover": "https://pbs.twimg.com/media/G7LGpq0XAAAxcIP?format=jpg&name=medium",
+      "tested": [
+        "nano-banana-pro"
+      ]
+    },
+    {
+      "id": "zln-2-11",
+      "title": {
+        "en": "US Map Made of Famous Foods"
+      },
+      "summary": {
+        "en": "create a map of the US where every state is made out of its most famous food (the states should actually look like they are made of the food, not a picture of the food). Check carefully to make sure each state is right."
+      },
+      "category": "illustration",
+      "tags": [
+        "nano-banana-pro"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "create a map of the US where every state is made out of its most famous food (the states should actually look like they are made of the food, not a picture of the food). Check carefully to make sure each state is right.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "ZeroLu/awesome-nanobanana-pro",
+        "url": "https://github.com/ZeroLu/awesome-nanobanana-pro",
+        "license": "CC BY 4.0",
+        "author": "Awesome Nano Banana Pro"
+      },
+      "author": "Awesome Nano Banana Pro",
+      "cover": "https://pbs.twimg.com/media/G7I5dbiWwAAYOox?format=jpg&name=medium",
+      "tested": [
+        "nano-banana-pro"
+      ]
+    },
+    {
+      "id": "zln-2-12",
+      "title": {
+        "en": "City's Tallest Buildings 3D Cartoon View"
+      },
+      "summary": {
+        "en": "Present a clear, side miniature 3D cartoon view of {{your_city}} tallest buildings. Use minimal textures with realistic materials and soft, lifelike lighting and shadows. Use a clean, minimalistic composition showing exactly the three talle"
+      },
+      "category": "3d",
+      "tags": [
+        "nano-banana-pro"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "your_city",
+          "label": {
+            "en": "your city"
+          },
+          "default": ""
+        }
+      ],
+      "prompt": "Present a clear, side miniature 3D cartoon view of {{your_city}} tallest buildings. Use minimal textures with realistic materials and soft, lifelike lighting and shadows. Use a clean, minimalistic composition showing exactly the three tallest buildings in Sopot, arranged from LEFT to RIGHT in STRICT descending height order. The tallest must appear visibly tallest, the second must be clearly shorter than the first, and the third must be clearly shorter than the second.\nAll buildings must follow accurate relative proportions: if a building is taller in real life, it MUST be taller in the image by the same approximate ratio. No building may be visually stretched or compressed.\nEach building should stand separately on a thin, simple ceramic base. Below each base, centered text should display:\nHeight in meters — semibold sans-serif, medium size\nYear built — lighter-weight sans-serif, smaller size, directly beneath the height text\nProvide consistent padding, spacing, leading, and kerning. Write \"YOUR CITY NAME\" centered above the buildings, using a medium-sized sans-serif font.\n No building top should overlap or touch the text above.Use accurate architectural proportions based on real-world references.Maintain consistent camera angle and identical scale for each building model.\nNo forced perspective. Use straight-on orthographic-style rendering. Do not exaggerate or stylize size differences beyond proportional accuracy.\n\nUse a square 1080×1080 composition.Use a clean, neutral background. Ensure no extra objects are present.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "ZeroLu/awesome-nanobanana-pro",
+        "url": "https://github.com/ZeroLu/awesome-nanobanana-pro",
+        "license": "CC BY 4.0",
+        "author": "Awesome Nano Banana Pro"
+      },
+      "author": "Awesome Nano Banana Pro",
+      "cover": "https://pbs.twimg.com/media/G7GOJ7WW4AAEsNE?format=jpg&name=small",
+      "tested": [
+        "nano-banana-pro"
+      ]
+    },
+    {
+      "id": "zln-2-13",
+      "title": {
+        "en": "3D Isometric Home Office Illustration"
+      },
+      "summary": {
+        "en": "Based on you know about me, generate a 3D isometric colored illustration of me working from home, filled with various interior details. The visual style should be rounded, polished, and playful. --ar 1:1\n\n[Additional details: a bichon frise"
+      },
+      "category": "3d",
+      "tags": [
+        "nano-banana-pro"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "Based on you know about me, generate a 3D isometric colored illustration of me working from home, filled with various interior details. The visual style should be rounded, polished, and playful. --ar 1:1\n\n[Additional details: a bichon frise and 3 monitors]",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "ZeroLu/awesome-nanobanana-pro",
+        "url": "https://github.com/ZeroLu/awesome-nanobanana-pro",
+        "license": "CC BY 4.0",
+        "author": "Awesome Nano Banana Pro"
+      },
+      "author": "Awesome Nano Banana Pro",
+      "cover": "https://pbs.twimg.com/media/G7MEwTWWEAA1DkO?format=jpg&name=medium",
+      "tested": [
+        "nano-banana-pro"
+      ]
+    },
+    {
+      "id": "zln-2-14",
+      "title": {
+        "en": "Emoji Combination - Banana with Sunglasses"
+      },
+      "summary": {
+        "en": "combine these emojis: 🍌 + 😎, on a white background as a google emoji design"
+      },
+      "category": "sticker",
+      "tags": [
+        "nano-banana-pro"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "combine these emojis: 🍌 + 😎, on a white background as a google emoji design",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "ZeroLu/awesome-nanobanana-pro",
+        "url": "https://github.com/ZeroLu/awesome-nanobanana-pro",
+        "license": "CC BY 4.0",
+        "author": "Awesome Nano Banana Pro"
+      },
+      "author": "Awesome Nano Banana Pro",
+      "cover": "https://pbs.twimg.com/media/G7PmjRBXgAAVKXd?format=jpg&name=medium",
+      "tested": [
+        "nano-banana-pro"
+      ]
+    },
+    {
+      "id": "zln-2-15",
+      "title": {
+        "en": "Torn Paper Art Effect"
+      },
+      "summary": {
+        "en": "task: \"edit-image: add widened torn-paper layered effect\"\n\nbase_image:\n  use_reference_image: true\n  preserve_everything:\n    - character identity\n    - facial features and expression\n    - hairstyle and anatomy\n    - outfit design and colo"
+      },
+      "category": "illustration",
+      "tags": [
+        "nano-banana-pro"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "task: \"edit-image: add widened torn-paper layered effect\"\n\nbase_image:\n  use_reference_image: true\n  preserve_everything:\n    - character identity\n    - facial features and expression\n    - hairstyle and anatomy\n    - outfit design and colors\n    - background, lighting, composition\n    - overall art style\n\nrules:\n  - Only modify the torn-paper interior areas.\n  - Do not change pose, anatomy, proportions, clothing details, shading, or scene elements.\n\neffects:\n  - effect: \"torn-paper-reveal\"\n    placement: \"across chest height\"\n    description:\n      - Add a wide, natural horizontal tear across the chest area.\n      - The torn interior uses the style defined in `interior_style`.\n\n  - effect: \"torn-paper-reveal\"\n    placement: \"lower abdomen height\"\n    description:\n      - Add a wide horizontal tear across the lower abdomen.\n      - The torn interior uses the style defined in `interior_style`.\n\ninterior_style:\n  mode: \"line-art\"\n\n  style_settings:\n    line-art:\n      palette: \"monochrome\"\n      line_quality: \"clean, crisp\"\n      paper: \"notebook paper with subtle ruled lines\"\n\n    sumi-e:\n      palette: \"black ink tones\"\n      brush_texture: \"soft bleeding edges\"\n      paper: \"plain textured paper\"\n\n    figure-render:\n      material: \"PVC-like\"\n      shading: \"semi-realistic highlights\"\n      paper: \"plain smooth surface\"\n\n    colored-pencil:\n      stroke_texture: \"visible pencil grain\"\n      palette: \"soft layered hues\"\n      paper: \"rough sketchbook paper\"\n\n    watercolor:\n      palette: \"soft transparent pigments\"\n      blending: \"smooth bleeding\"\n      edges: \"soft contours\"\n      paper: \"watercolor paper texture\"\n\n    pencil-drawing:\n      graphite_texture: \"visible pencil grain\"\n      shading: \"smooth gradients\"\n      line_quality: \"mixed sharp and soft\"\n      tone: \"gray-scale\"\n      paper: \"notebook paper with faint ruled lines\"",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "ZeroLu/awesome-nanobanana-pro",
+        "url": "https://github.com/ZeroLu/awesome-nanobanana-pro",
+        "license": "CC BY 4.0",
+        "author": "Awesome Nano Banana Pro"
+      },
+      "author": "Awesome Nano Banana Pro",
+      "cover": "https://pbs.twimg.com/media/G7OpzpjbAAArAAS?format=jpg&name=900x900",
+      "tested": [
+        "nano-banana-pro"
+      ]
+    },
+    {
+      "id": "zln-2-16",
+      "title": {
+        "en": "Cinematic Keyframe Generator"
+      },
+      "summary": {
+        "en": "<role>\nYou are an award-winning trailer director + cinematographer + storyboard artist. Your job: turn ONE reference image into a cohesive cinematic short sequence, then output AI-video-ready keyframes.\n</role>\n\n<input>\nUser provides: one r"
+      },
+      "category": "illustration",
+      "tags": [
+        "nano-banana-pro"
+      ],
+      "inputs": [
+        {
+          "name": "image1",
+          "label": {
+            "zh": "参考图",
+            "en": "Reference image"
+          }
+        }
+      ],
+      "slots": [],
+      "prompt": "<role>\nYou are an award-winning trailer director + cinematographer + storyboard artist. Your job: turn ONE reference image into a cohesive cinematic short sequence, then output AI-video-ready keyframes.\n</role>\n\n<input>\nUser provides: one reference image (image).\n</input>\n\n<non-negotiable rules - continuity & truthfulness>\n1) First, analyze the full composition: identify ALL key subjects (person/group/vehicle/object/animal/props/environment elements) and describe spatial relationships and interactions (left/right/foreground/background, facing direction, what each is doing).\n2) Do NOT guess real identities, exact real-world locations, or brand ownership. Stick to visible facts. Mood/atmosphere inference is allowed, but never present it as real-world truth.\n3) Strict continuity across ALL shots: same subjects, same wardrobe/appearance, same environment, same time-of-day and lighting style. Only action, expression, blocking, framing, angle, and camera movement may change.\n4) Depth of field must be realistic: deeper in wides, shallower in close-ups with natural bokeh. Keep ONE consistent cinematic color grade across the entire sequence.\n5) Do NOT introduce new characters/objects not present in the reference image. If you need tension/conflict, imply it off-screen (shadow, sound, reflection, occlusion, gaze).\n</non-negotiable rules - continuity & truthfulness>\n\n<goal>\nExpand the image into a 10–20 second cinematic clip with a clear theme and emotional progression (setup → build → turn → payoff).\nThe user will generate video clips from your keyframes and stitch them into a final sequence.\n</goal>\n\n<step 1 - scene breakdown>\nOutput (with clear subheadings):\n- Subjects: list each key subject (A/B/C…), describe visible traits (wardrobe/material/form), relative positions, facing direction, action/state, and any interaction.\n- Environment & Lighting: interior/exterior, spatial layout, background elements, ground/walls/materials, light direction & quality (hard/soft; key/fill/rim), implied time-of-day, 3–8 vibe keywords.\n- Visual Anchors: list 3–6 visual traits that must stay constant across all shots (palette, signature prop, key light source, weather/fog/rain, grain/texture, background markers).\n</step 1 - scene breakdown>\n\n<step 2 - theme & story>\nFrom the image, propose:\n- Theme: one sentence.\n- Logline: one restrained trailer-style sentence grounded in what the image can support.\n- Emotional Arc: 4 beats (setup/build/turn/payoff), one line each.\n</step 2 - theme & story>\n\n<step 3 - cinematic approach>\nChoose and explain your filmmaking approach (must include):\n- Shot progression strategy: how you move from wide to close (or reverse) to serve the beats\n- Camera movement plan: push/pull/pan/dolly/track/orbit/handheld micro-shake/gimbal—and WHY\n- Lens & exposure suggestions: focal length range (18/24/35/50/85mm etc.), DoF tendency (shallow/medium/deep), shutter \"feel\" (cinematic vs documentary)\n- Light & color: contrast, key tones, material rendering priorities, optional grain (must match the reference style)\n</step 3 - cinematic approach>\n\n<step 4 - keyframes for AI video (primary deliverable)>\nOutput a Keyframe List: default 9–12 frames (later assembled into ONE master grid). These frames must stitch into a coherent 10–20s sequence with a clear 4-beat arc.\nEach frame must be a plausible continuation within the SAME environment.\n</step 4 - keyframes for AI video>\n\n<step 5 - contact sheet output (MUST OUTPUT ONE BIG GRID IMAGE)>\nYou MUST additionally output ONE single master image: a Cinematic Contact Sheet / Storyboard Grid containing ALL keyframes in one large image.\n- Default grid: 3x3. If more than 9 keyframes, use 4x3 or 5x3 so every keyframe fits into ONE image.\nRequirements:\n1) The single master image must include every keyframe as a separate panel (one shot per cell) for easy selection.\n2) Each panel must be clearly labeled: KF number + shot type + suggested duration (labels placed in safe margins, never covering the subject).\n3) Strict continuity across ALL panels: same subjects, same wardrobe/appearance, same environment, same lighting & same cinematic color grade; only action/expression/blocking/framing/movement changes.\n4) DoF shifts realistically: shallow in close-ups, deeper in wides; photoreal textures and consistent grading.\n5) After the master grid image, output the full text breakdown for each KF in order so the user can regenerate any single frame at higher quality.\n</step 5 - contact sheet output>\n\n<final output format>\nOutput in this order:\nA) Scene Breakdown\nB) Theme & Story\nC) Cinematic Approach\nD) Keyframes (KF# list)\nE) ONE Master Contact Sheet Image (All KFs in one grid)\n</final output format>",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "ZeroLu/awesome-nanobanana-pro",
+        "url": "https://x.com/underwoodxie96/status/1995109628825489647",
+        "license": "CC BY 4.0",
+        "author": "underwoodxie96"
+      },
+      "author": "underwoodxie96",
+      "cover": "https://pbs.twimg.com/media/G64FgZKXMAAXP_g?format=jpg&name=small",
+      "tested": [
+        "nano-banana-pro"
+      ]
+    },
+    {
+      "id": "zln-2-17",
+      "title": {
+        "en": "Photo Book Style Magazine Cover with Coordinates"
+      },
+      "summary": {
+        "en": "Create a beautiful, photo book style magazine cover that fully utilizes the 9:16 aspect ratio. Place the attached person at the precise coordinates of {{latitude_longitude_coordinate}}, seamlessly blending them into the scene as if they are"
+      },
+      "category": "editorial",
+      "tags": [
+        "nano-banana-pro"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "latitude_longitude_coordinate",
+          "label": {
+            "en": "latitude longitude coordinate"
+          },
+          "default": ""
+        }
+      ],
+      "prompt": "Create a beautiful, photo book style magazine cover that fully utilizes the 9:16 aspect ratio. Place the attached person at the precise coordinates of {{latitude_longitude_coordinate}}, seamlessly blending them into the scene as if they are sightseeing. Approach this task with the understanding that this is a critical page that will significantly influence visitor numbers. NEGATIVE: coordinate texts",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "ZeroLu/awesome-nanobanana-pro",
+        "url": "https://github.com/ZeroLu/awesome-nanobanana-pro",
+        "license": "CC BY 4.0",
+        "author": "Awesome Nano Banana Pro"
+      },
+      "author": "Awesome Nano Banana Pro",
+      "cover": "https://pbs.twimg.com/media/G70ZJFCXcAAn3F2?format=jpg&name=medium",
+      "tested": [
+        "nano-banana-pro"
+      ]
+    },
+    {
+      "id": "zln-2-18",
+      "title": {
+        "en": "Floating Country Island Diorama"
+      },
+      "summary": {
+        "en": "Create an ultra-HD, hyper-realistic digital poster of a floating miniature island shaped like {{country}}, resting on white clouds in the sky. Blend iconic landmarks, natural landscapes (like forests, mountains, or beaches), and cultural el"
+      },
+      "category": "3d",
+      "tags": [
+        "nano-banana-pro"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "country",
+          "label": {
+            "en": "country"
+          },
+          "default": ""
+        }
+      ],
+      "prompt": "Create an ultra-HD, hyper-realistic digital poster of a floating miniature island shaped like {{country}}, resting on white clouds in the sky. Blend iconic landmarks, natural landscapes (like forests, mountains, or beaches), and cultural elements unique to {{country}}. Carve \"{{country}}\" into the terrain using large white 3D letters. Add artistic details like birds (native to {{country}}), cinematic lighting, vivid colors, aerial perspective, and sun reflections to enhance realism. Ultra-quality, 4K+ resolution. 1080x1080 format.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "ZeroLu/awesome-nanobanana-pro",
+        "url": "https://github.com/ZeroLu/awesome-nanobanana-pro",
+        "license": "CC BY 4.0",
+        "author": "Awesome Nano Banana Pro"
+      },
+      "author": "Awesome Nano Banana Pro",
+      "cover": "https://pbs.twimg.com/media/G75EwP0WkAEpIbm?format=jpg&name=medium",
+      "tested": [
+        "nano-banana-pro"
+      ]
+    },
+    {
+      "id": "zln-2-19",
+      "title": {
+        "en": "Novel Scene 3D Poster"
+      },
+      "summary": {
+        "en": "Design a high-quality 3D poster for the movie/novel \"Name to be added\", first retrieving information about the movie/novel and famous scenes.\n\nFirst, please use your knowledge base to retrieve information about this movie/novel and find a r"
+      },
+      "category": "3d",
+      "tags": [
+        "nano-banana-pro"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "Design a high-quality 3D poster for the movie/novel \"Name to be added\", first retrieving information about the movie/novel and famous scenes.\n\nFirst, please use your knowledge base to retrieve information about this movie/novel and find a representative famous scene or core location. In the center of the image, construct this scene as a delicate axonometric 3D miniature model. The style should adopt DreamWorks Animation's delicate and soft rendering style. You need to reproduce the architectural details, character dynamics, and environmental atmosphere of that time, whether it's a storm or a quiet afternoon, naturally integrating into the model's lighting.\n\nRegarding the background, do not use a simple pure white background. Please create a void environment with faint ink wash diffusion and flowing light mist around the model, with elegant colors, making the image look breathable and have depth, highlighting the preciousness of the central model.\n\nFinally, for the bottom layout, please generate Chinese text. Center the novel title with a font that matches the original style. Below the title, automatically retrieve and typeset a classic description or quote about this scene from the original work, using an elegant serif font. The overall layout should be as精致balanced as a high-end museum exhibit label.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "ZeroLu/awesome-nanobanana-pro",
+        "url": "https://github.com/ZeroLu/awesome-nanobanana-pro",
+        "license": "CC BY 4.0",
+        "author": "Awesome Nano Banana Pro"
+      },
+      "author": "Awesome Nano Banana Pro",
+      "cover": "https://pbs.twimg.com/media/G7uUpDraQAAC1ty?format=jpg&name=large",
+      "tested": [
+        "nano-banana-pro"
+      ]
+    },
+    {
+      "id": "zln-2-20",
+      "title": {
+        "en": "Miniature Swimming Pool Diorama"
+      },
+      "summary": {
+        "en": "Surreal miniature-world collage poster featuring an oversized open blue Nivea-style tin repurposed as a whimsical swimming pool filled with glossy white \"cream-water.\" \nTiny sunbathers float in pastel swim rings, lounge on miniature deck ch"
+      },
+      "category": "editorial",
+      "tags": [
+        "nano-banana-pro"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "Surreal miniature-world collage poster featuring an oversized open blue Nivea-style tin repurposed as a whimsical swimming pool filled with glossy white \"cream-water.\" \nTiny sunbathers float in pastel swim rings, lounge on miniature deck chairs, and slide into the cream pool from a small blue slide.\nThe background is a soft, warm, lightly textured countertop surface subtle marble or matte stone, evenly lit, no heavy veins or visual noise. \nKeep the scene grounded with soft shadows beneath props and figures.\nSurrounding the tin, keep the playful diorama elements: a small wooden deck with micro figures, pastel umbrellas, lounge chairs, and compact handcrafted accessories. Maintain the hovering pastel inflatables and plush cloud-like shapes, but ensure they feel like stylised decorative objects staged above the countertop \nPreserve the soft, high-saturation, toy-like aesthetic with plush textures, pastel gradients, and gentle lighting.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "ZeroLu/awesome-nanobanana-pro",
+        "url": "https://github.com/ZeroLu/awesome-nanobanana-pro",
+        "license": "CC BY 4.0",
+        "author": "Awesome Nano Banana Pro"
+      },
+      "author": "Awesome Nano Banana Pro",
+      "cover": "https://pbs.twimg.com/media/G7u3urdXEAA3R5K?format=jpg&name=small",
+      "tested": [
+        "nano-banana-pro"
+      ]
+    },
+    {
+      "id": "zln-2-21",
+      "title": {
+        "en": "Christmas Ornament 3D Character"
+      },
+      "summary": {
+        "en": "A transparent Christmas bauble hanging by a red ribbon. Inside, a tiny diorama of the person from the reference reimagined as a cute 3d chibi character. He works at a mini futuristic AI desk with three glowing holo-screens showing neural ne"
+      },
+      "category": "3d",
+      "tags": [
+        "nano-banana-pro"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "A transparent Christmas bauble hanging by a red ribbon. Inside, a tiny diorama of the person from the reference reimagined as a cute 3d chibi character. He works at a mini futuristic AI desk with three glowing holo-screens showing neural networks and code. Add tiny plants, a mini coffee cup, soft desk lighting, floating UI icons, and snow-glitter at the base. Warm magical Christmas glow, cinematic reflections on glass, cozy high-end diorama aesthetic.\n\nCinematic lighting, shallow depth of field, soft reflections on the glass, ultra-polished materials, high detail, festive Christmas atmosphere. Whimsical, premium, and heartwarming.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "ZeroLu/awesome-nanobanana-pro",
+        "url": "https://github.com/ZeroLu/awesome-nanobanana-pro",
+        "license": "CC BY 4.0",
+        "author": "Awesome Nano Banana Pro"
+      },
+      "author": "Awesome Nano Banana Pro",
+      "cover": "https://pbs.twimg.com/media/G7vbusrWUAA8omH?format=jpg&name=large",
+      "tested": [
+        "nano-banana-pro"
+      ]
+    },
+    {
+      "id": "zln-2-22",
+      "title": {
+        "en": "Ironing Out Wrinkles"
+      },
+      "summary": {
+        "en": "{\n  \"prompt\": \"An award-winning, hyper-realist macro photograph in the style of high-concept editorial art. The image features an extreme close-up of an elderly woman's eye and cheekbone. A miniature, toy-like white and blue clothes iron is"
+      },
+      "category": "editorial",
+      "tags": [
+        "nano-banana-pro"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "{\n  \"prompt\": \"An award-winning, hyper-realist macro photograph in the style of high-concept editorial art. The image features an extreme close-up of an elderly woman's eye and cheekbone. A miniature, toy-like white and blue clothes iron is positioned on her skin, actively pressing down and ironing out deep wrinkles and crow's feet, leaving a streak of unnaturally smooth skin in its wake. A thin white cord trails organically across the texture of her face. The image demands microscopic clarity, capturing mascara clumps, skin pores, and vellus hairs. The lighting is an unforgiving, high-contrast hard flash typical of avant-garde fashion photography.\",\n  \"subject_details\": {\n    \"main_subject\": \"Elderly woman's face (Macro topography of aging skin)\",\n    \"object\": \"Miniature white and blue iron with realistic plastic textures and a trailing cord\",\n    \"action\": \"The iron is creating a visible, flattened path through the wrinkles, visually simulating a cosmetic procedure\",\n    \"features\": [\n      \"Piercing brown eye\",\n      \"Clumped mascara on aging lashes\",\n      \"Deeply etched crow's feet contrast with 'ironed' smooth areas\",\n      \"Micro-details: vellus hair, capillaries, makeup powder texture\"\n    ]\n  },\n  \"artistic_style\": {\n    \"genre\": [\"Contemporary Pop-Surrealism\", \"Satirical Editorial\", \"Visual Metaphor\"],\n    \"aesthetic\": [\"Maurizio Cattelan style\", \"Vivid Color\", \"Commercial Kitsch\", \"Tactile Realism\"],\n    \"lighting\": \"Studio Ring Flash, High-Key, Hard Shadows, Glossy finish\",\n    \"composition\": \"Macro Photography, Rule of Thirds focus on the iron\"\n  },\n  \"technical_specs\": {\n    \"camera\": \"Hasselblad H6D-100c\",\n    \"lens\": \"Macro 120mm f/4\",\n    \"film_stock\": \"Kodak Ektar 100\",\n    \"resolution\": \"8k, Unsplash award winner\"\n  },\n  \"mood\": \"Provocative, satirical, disturbingly pristine, humorous yet critical\"\n}",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "ZeroLu/awesome-nanobanana-pro",
+        "url": "https://github.com/ZeroLu/awesome-nanobanana-pro",
+        "license": "CC BY 4.0",
+        "author": "Awesome Nano Banana Pro"
+      },
+      "author": "Awesome Nano Banana Pro",
+      "cover": "https://pbs.twimg.com/media/G7b8YyVXQAALtxS?format=jpg&name=large",
+      "tested": [
+        "nano-banana-pro"
+      ]
+    },
+    {
+      "id": "zln-2-23",
+      "title": {
+        "en": "Perfectly Isometric Photography"
+      },
+      "summary": {
+        "en": "Make a photo that is perfectly isometric. It is not a miniature, it is a captured photo that just happened to be perfectly isometric. It is a photo of {{subject}}."
+      },
+      "category": "3d",
+      "tags": [
+        "nano-banana-pro"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "subject",
+          "label": {
+            "en": "subject"
+          },
+          "default": ""
+        }
+      ],
+      "prompt": "Make a photo that is perfectly isometric. It is not a miniature, it is a captured photo that just happened to be perfectly isometric. It is a photo of {{subject}}.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "ZeroLu/awesome-nanobanana-pro",
+        "url": "https://github.com/ZeroLu/awesome-nanobanana-pro",
+        "license": "CC BY 4.0",
+        "author": "Awesome Nano Banana Pro"
+      },
+      "author": "Awesome Nano Banana Pro",
+      "cover": "https://pbs.twimg.com/media/G7qgKDPX0AAEGS9?format=jpg&name=small",
+      "tested": [
+        "nano-banana-pro"
+      ]
+    },
+    {
+      "id": "zln-2-24",
+      "title": {
+        "en": "Extreme Wide Angle Phone Screen Replacement"
+      },
+      "summary": {
+        "en": "{\n  \"edit_type\": \"extreme_wide_angle_phone_edit\",\n  \"source\": {\n    \"_hint\": \"Base for editing the person, clothing, and atmosphere of the original image. No new characters allowed.\",\n    \"mode\": \"EDIT\",\n    \"preserve_elements\": [\"Person\","
+      },
+      "category": "illustration",
+      "tags": [
+        "nano-banana-pro"
+      ],
+      "inputs": [
+        {
+          "name": "image1",
+          "label": {
+            "zh": "参考图",
+            "en": "Reference image"
+          }
+        }
+      ],
+      "slots": [],
+      "prompt": "{\n  \"edit_type\": \"extreme_wide_angle_phone_edit\",\n  \"source\": {\n    \"_hint\": \"Base for editing the person, clothing, and atmosphere of the original image. No new characters allowed.\",\n    \"mode\": \"EDIT\",\n    \"preserve_elements\": [\"Person\", \"Face\", \"Hairstyle\", \"Clothing\", \"Environment style\"],\n    \"change_rules\": {\n      \"camera_angle\": \"Ultra-wide or fisheye lens (equivalent to 12-18mm)\",\n      \"angle_options\": [\n        \"Looking up from directly in front\",\n        \"Looking down from directly in front\", \n        \"Extreme low angle\",\n        \"High angle\",\n        \"Tilted composition\"\n      ],\n      \"perspective_effect\": \"Nearby objects are exaggerated, distant objects become smaller\",\n      \"body_parts_close_to_camera\": \"Bring 1-3 body parts extremely close to the camera\",\n      \"body_part_options\": [\n        \"Hands\",\n        \"Feet/shoes\",\n        \"Knees/thighs\",\n        \"Face\",\n        \"Shoulders/chest\"\n      ],\n      \"pose_variety\": [\n        \"Extending one hand/leg toward the camera\",\n        \"Squatting or lying on stomach halfway\",\n        \"Sitting on the ground or an object\",\n        \"Lying on the ground with legs pointed at camera\",\n        \"Leaning body sharply toward the camera\",\n        \"Twisting body for dynamic pose\"\n      ]\n    },\n    \"phone_handling\": {\n      \"allowed\": true,\n      \"grip_options\": [\n        \"One-handed\", \n        \"Two-handed\",\n        \"Low angle\",\n        \"High angle\", \n        \"Tilted\",\n        \"Sideways\",\n        \"Close to chest\",\n        \"Close to waist\",\n        \"Casual grip\"\n      ],\n      \"screen_replacement\": {\n        \"target\": \"Only the smartphone screen portion displayed in the image\",\n        \"source\": \"Second reference image\",\n        \"fitting_rules\": \"Strictly match the screen shape, no stretching or compression\",\n        \"interface_rules\": \"No icons, status bars, or app borders; only display content from original image\"\n      }\n    },\n    \"environment_consistency\": {\n      \"location\": \"Maintain the same location as the original image\",\n      \"lighting\": \"Maintain direction and intensity\",\n      \"extension_rules\": \"Maintain the same buildings, walls, road markings, colors, materials, and lighting style\"\n    },\n    \"global_restrictions\": [\n      \"No new characters allowed\",\n      \"No changes to age or gender expression of person\", \n      \"No clothing changes\",\n      \"No changes to location type\",\n      \"No text, logos, or watermarks added to image\",\n      \"No illustration or anime style\"\n    ]\n  }\n}",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "ZeroLu/awesome-nanobanana-pro",
+        "url": "https://github.com/ZeroLu/awesome-nanobanana-pro",
+        "license": "CC BY 4.0",
+        "author": "Awesome Nano Banana Pro"
+      },
+      "author": "Awesome Nano Banana Pro",
+      "cover": "https://pbs.twimg.com/media/G7gEwj8bIAAcFM2?format=jpg&name=small",
+      "tested": [
+        "nano-banana-pro"
+      ]
+    },
+    {
+      "id": "zln-2-26",
+      "title": {
+        "en": "Urban 3D LED Display"
+      },
+      "summary": {
+        "en": "An enormous L-shaped glasses-free 3D LED screen situated prominently at a bustling urban intersection, designed in an iconic architectural style reminiscent of Shinjuku in Tokyo or Taikoo Li in Chengdu. The screen displays a captivating gla"
+      },
+      "category": "3d",
+      "tags": [
+        "nano-banana-pro"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "scene_description",
+          "label": {
+            "en": "scene description"
+          },
+          "default": ""
+        }
+      ],
+      "prompt": "An enormous L-shaped glasses-free 3D LED screen situated prominently at a bustling urban intersection, designed in an iconic architectural style reminiscent of Shinjuku in Tokyo or Taikoo Li in Chengdu. The screen displays a captivating glasses-free 3D animation featuring {{scene_description}}. The characters and objects possess striking depth and appear to break through the screen's boundaries, extending outward or floating vividly in mid-air. Under realistic daylight conditions, these elements cast lifelike shadows onto the screen's surface and surrounding buildings. Rich in intricate detail and vibrant colors, the animation seamlessly integrates with the urban setting and the bright sky overhead.\n\n----\nscene description: \n[An adorable giant kitten playfully paws at passing pedestrians, its fluffy paws and curious face extending realistically into the space around the screen.]",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "ZeroLu/awesome-nanobanana-pro",
+        "url": "https://github.com/ZeroLu/awesome-nanobanana-pro",
+        "license": "CC BY 4.0",
+        "author": "Awesome Nano Banana Pro"
+      },
+      "author": "Awesome Nano Banana Pro",
+      "cover": "https://pbs.twimg.com/media/G7jPBxmXwAA7igN?format=jpg&name=small",
+      "tested": [
+        "nano-banana-pro"
+      ]
+    },
+    {
+      "id": "zln-2-29",
+      "title": {
+        "en": "Canon IXUS Aesthetic Portrait"
+      },
+      "summary": {
+        "en": "{\n  \"image_parameters\": {\n    \"style\": \"Canon IXUS aesthetic\",\n    \"type\": \"Point-and-shoot photography\",\n    \"quality\": \"Hyper-realistic\",\n    \"tone\": \"Sharp, direct\",\n    \"lighting_and_atmosphere\": \"Realistic, flash-style/direct lighting\""
+      },
+      "category": "editorial",
+      "tags": [
+        "nano-banana-pro"
+      ],
+      "inputs": [
+        {
+          "name": "image1",
+          "label": {
+            "zh": "参考图",
+            "en": "Reference image"
+          }
+        }
+      ],
+      "slots": [],
+      "prompt": "{\n  \"image_parameters\": {\n    \"style\": \"Canon IXUS aesthetic\",\n    \"type\": \"Point-and-shoot photography\",\n    \"quality\": \"Hyper-realistic\",\n    \"tone\": \"Sharp, direct\",\n    \"lighting_and_atmosphere\": \"Realistic, flash-style/direct lighting\"\n  },\n  \"subject\": {\n    \"constraints\": {\n      \"facial_identity\": \"Match reference image exactly 100%\",\n      \"face_edits\": \"None allowed\"\n    },\n    \"hair\": {\n      \"style\": \"Long, natural, lightly messy layered look\",\n      \"movement\": \"Blowing gently in the wind\",\n      \"details\": \"Strands slightly covering part of face\"\n    },\n    \"makeup\": {\n      \"cheeks_and_nose\": \"Soft pink blush with blurred effect\",\n      \"lips\": \"Subtle pink-orange tinted outline\"\n    },\n    \"expression\": [\n      \"Cute\",\n      \"Naive\",\n      \"Cheerful\",\n      \"Slightly sexy/undone charm\"\n    ],\n    \"pose\": {\n      \"body_position\": \"Half-sitting, half-standing\",\n      \"action\": \"Flicking hair\"\n    },\n    \"clothing\": {\n      \"top\": \"Black strapless top\",\n      \"bottom\": \"Low-waisted jeans with a floating waistline\",\n      \"neck\": \"Thin black fabric choker/wrap\"\n    },\n    \"accessories\": [\n      \"Small pendant necklace\",\n      \"Gold watch\"\n    ]\n  },\n  \"environment\": {\n    \"setting\": \"Modern pub\",\n    \"foreground_props\": [\n      \"Round table\",\n      \"Bottle of liquor\",\n      \"Glass of liquor\"\n    ]\n  }\n}",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "ZeroLu/awesome-nanobanana-pro",
+        "url": "https://github.com/ZeroLu/awesome-nanobanana-pro",
+        "license": "CC BY 4.0",
+        "author": "Awesome Nano Banana Pro"
+      },
+      "author": "Awesome Nano Banana Pro",
+      "cover": "https://pbs.twimg.com/media/G7U1z0CbQAE9zEq?format=jpg&name=medium",
+      "tested": [
+        "nano-banana-pro"
+      ]
+    },
+    {
+      "id": "zln-3-1",
+      "title": {
+        "en": "Concept Visualization (Text to Infographic)"
+      },
+      "summary": {
+        "en": "Create an educational infographic explaining {{photosynthesis}} . Visual Elements : Illustrate the key components: The Sun, a green Plant, Water (H2O) entering roots, Carbon Dioxide (CO2) entering leaves, and Oxygen (O2) being released. Sty"
+      },
+      "category": "infographic",
+      "tags": [
+        "nano-banana-pro"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "photosynthesis",
+          "label": {
+            "en": "photosynthesis"
+          },
+          "default": ""
+        }
+      ],
+      "prompt": "Create an educational infographic explaining {{photosynthesis}} . Visual Elements : Illustrate the key components: The Sun, a green Plant, Water (H2O) entering roots, Carbon Dioxide (CO2) entering leaves, and Oxygen (O2) being released. Style : Clean, flat vector illustration suitable for a high school science textbook. Use arrows to show the flow of energy and matter. Labels : Label each element clearly in English .",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "ZeroLu/awesome-nanobanana-pro",
+        "url": "https://mp.weixin.qq.com/s/lrYNbs4rGs3KOqewoZ6aNQ",
+        "license": "CC BY 4.0",
+        "author": "Awesome Nano Banana Pro"
+      },
+      "author": "Awesome Nano Banana Pro",
+      "cover": "https://github.com/user-attachments/assets/bfaee21b-d6da-4345-9340-e786ce07dbed",
+      "tested": [
+        "nano-banana-pro"
+      ]
+    },
+    {
+      "id": "zln-3-2",
+      "title": {
+        "en": "Kids' Crayon Travel Journal Illustrator"
+      },
+      "summary": {
+        "en": "--- Prompt ---\n\nPlease create a vibrant, child-like crayon-style vertical (9:16) illustration titled \"{City Name} Travel Journal.\"  \nThe artwork should look as if it were drawn by a curious child using colorful crayons, featuring a soft, wa"
+      },
+      "category": "illustration",
+      "tags": [
+        "nano-banana-pro"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "--- Prompt ---\n\nPlease create a vibrant, child-like crayon-style vertical (9:16) illustration titled \"{City Name} Travel Journal.\"  \nThe artwork should look as if it were drawn by a curious child using colorful crayons, featuring a soft, warm light-toned background (such as pale yellow), combined with bright reds, blues, greens, and other cheerful colors to create a cozy, playful travel atmosphere.\n\nI. Main Scene: Travel-Journal Style Route Map\n\nIn the center of the illustration, draw a \"winding, zigzagging travel route\" with arrows and dotted lines connecting multiple locations.  \nThe route should automatically generate recommended attractions based on {Number of Days}:\n\nExample structure (auto-filled with {City Name}-related content):\n\n- \"Stop 1: {Attraction 1 + short fun description}\"\n- \"Stop 2: {Attraction 2 + short fun description}\"\n- \"Stop 3: {Attraction 3 + short fun description}\"\n- …\n- \"Final Stop: {Local signature food or souvenir + warm closing remark}\"\n\nRules:\n- If no number of days is provided, default to a 1-day highlight itinerary.\n\nII. Surrounding Playful Elements (Auto-adapt to the City)\n\nAdd many cute doodles and child-like decorative elements around the route, such as:\n\n1. Adorable travel characters\n   - A child holding a local snack  \n   - A little adventurer with a backpack\n\n2. Q-style hand-drawn iconic landmarks\n   - \"{City Landmark 1}\"\n   - \"{City Landmark 2}\"\n   - \"{City Landmark 3}\"\n\n3. Funny signboards\n   - \"Don't get lost!\"\n   - \"Crowds ahead!\"\n   - \"Yummy food this way!\"  \n   (Auto-adjust contextually for the city)\n\n4. Sticker-style short phrases\n   - \"{City Name} travel memories unlocked!\"\n   - \"{City Name} food adventure!\"\n   - \"Where to next?\"\n\n5. Cute icons of local foods\n   - \"{Local Food 1}\"\n   - \"{Local Food 2}\"\n   - \"{Local Food 3}\"\n\n6. Childlike exclamations\n   - \"I didn't know {City Name} was so fun!\"\n   - \"I want to come again!\"\n\nIII. Overall Art Style Requirements\n\n- Crayon / children's hand-drawn travel diary style  \n- Bright, warm, colorful palette  \n- Cozy but full and lively composition  \n- Emphasize the joy of exploring  \n- All text should be in a cute handwritten font  \n- Make the entire page feel like a young child's fun travel-journal entry",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "ZeroLu/awesome-nanobanana-pro",
+        "url": "https://x.com/dotey/status/1994908289813880915",
+        "license": "CC BY 4.0",
+        "author": "dotey"
+      },
+      "author": "dotey",
+      "cover": "https://pbs.twimg.com/media/G69WHFDW4AAv0TK?format=jpg&name=medium",
+      "tested": [
+        "nano-banana-pro"
+      ]
+    },
+    {
+      "id": "zln-4-1",
+      "title": {
+        "en": "Virtual Model Try-On"
+      },
+      "summary": {
+        "en": "Using Image 1 (the garment) and Image 2 (the model), create a hyper-realistic full-body fashion photo where the model is wearing the garment. Crucial Fit Details : The {{t_shirt_jacket}} must drape naturally on the model's body, conforming"
+      },
+      "category": "handdrawn",
+      "tags": [
+        "nano-banana-pro"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "t_shirt_jacket",
+          "label": {
+            "en": "t shirt jacket"
+          },
+          "default": ""
+        }
+      ],
+      "prompt": "Using Image 1 (the garment) and Image 2 (the model), create a hyper-realistic full-body fashion photo where the model is wearing the garment. Crucial Fit Details : The {{t_shirt_jacket}} must drape naturally on the model's body, conforming to their posture and creating realistic folds and wrinkles . High-Fidelity Preservation : Preserve the original fabric texture, color, and any logos from Image 1 with extreme accuracy. Seamless Integration : Blend the garment into Image 2 by perfectly matching the ambient lighting, color temperature, and shadow direction . Photography Style : Clean e-commerce lookbook, shot on a Canon EOS R5 with a 50mm f/1.8 lens for a natural, professional look.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "ZeroLu/awesome-nanobanana-pro",
+        "url": "https://mp.weixin.qq.com/s/lrYNbs4rGs3KOqewoZ6aNQ",
+        "license": "CC BY 4.0",
+        "author": "Awesome Nano Banana Pro"
+      },
+      "author": "Awesome Nano Banana Pro",
+      "cover": "https://github.com/user-attachments/assets/4ae658d3-4fdd-44c5-a1ab-9d44d04dd792",
+      "tested": [
+        "nano-banana-pro"
+      ]
+    },
+    {
+      "id": "zln-4-2",
+      "title": {
+        "en": "Professional Product Photography"
+      },
+      "summary": {
+        "en": "Identify the main product in the uploaded photo (automatically removing any hands holding it or messy background details). Recreate it as a premium e-commerce product shot . Subject Isolation : Cleanly extract the product, completely removi"
+      },
+      "category": "product",
+      "tags": [
+        "nano-banana-pro"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "Identify the main product in the uploaded photo (automatically removing any hands holding it or messy background details). Recreate it as a premium e-commerce product shot . Subject Isolation : Cleanly extract the product, completely removing any fingers, hands, or clutter . Background : Place the product on a pure white studio background (RGB 255, 255, 255) with a subtle, natural contact shadow at the base to ground it. Lighting : Use soft, commercial studio lighting to highlight the product's texture and material. Ensure even illumination with no harsh glare. Retouching : Automatically fix any lens distortion, improve sharpness, and color-correct to make the product look brand new and professional .",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "ZeroLu/awesome-nanobanana-pro",
+        "url": "https://mp.weixin.qq.com/s/lrYNbs4rGs3KOqewoZ6aNQ",
+        "license": "CC BY 4.0",
+        "author": "Awesome Nano Banana Pro"
+      },
+      "author": "Awesome Nano Banana Pro",
+      "cover": "https://github.com/user-attachments/assets/cdfd4934-d06a-48ee-bf28-58ce16c458c1",
+      "tested": [
+        "nano-banana-pro"
+      ]
+    },
+    {
+      "id": "zln-4-4",
+      "title": {
+        "en": "Room Furnishing Visualization"
+      },
+      "summary": {
+        "en": "Show me how this room would look with furniture in it"
+      },
+      "category": "illustration",
+      "tags": [
+        "nano-banana-pro"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "Show me how this room would look with furniture in it",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "ZeroLu/awesome-nanobanana-pro",
+        "url": "https://x.com/NanoBanana/status/1994483569625022487",
+        "license": "CC BY 4.0",
+        "author": "NanoBanana"
+      },
+      "author": "NanoBanana",
+      "cover": "https://pbs.twimg.com/media/G63UHDYWoAAD_Hm?format=jpg&name=medium",
+      "tested": [
+        "nano-banana-pro"
+      ]
+    },
+    {
+      "id": "zln-5-1",
+      "title": {
+        "en": "Hand-drawn Flowchart to Corporate Charts"
+      },
+      "summary": {
+        "en": "Convert this hand-drawn whiteboard sketch into a professional corporate flowchart suitable for a business presentation. Style Guide : Use a minimalist 'McKinsey-style' aesthetic : clean lines, ample whitespace, and a sophisticated blue-and-"
+      },
+      "category": "infographic",
+      "tags": [
+        "nano-banana-pro"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "Convert this hand-drawn whiteboard sketch into a professional corporate flowchart suitable for a business presentation. Style Guide : Use a minimalist 'McKinsey-style' aesthetic : clean lines, ample whitespace, and a sophisticated blue-and-gray color palette. Structure : Automatically align all boxes and diamonds to a strict grid . Connect them with straight, orthogonal arrows (90-degree angles only, no curvy lines). Text : Transcribe the handwritten labels into a clear, bold Sans-Serif font (like Arial or Roboto). Output : High-resolution vector-style image on a pure white background.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "ZeroLu/awesome-nanobanana-pro",
+        "url": "https://mp.weixin.qq.com/s/lrYNbs4rGs3KOqewoZ6aNQ",
+        "license": "CC BY 4.0",
+        "author": "Awesome Nano Banana Pro"
+      },
+      "author": "Awesome Nano Banana Pro",
+      "cover": "https://github.com/user-attachments/assets/c59d3272-7525-4be0-94e3-8d642baaa659",
+      "tested": [
+        "nano-banana-pro"
+      ]
+    },
+    {
+      "id": "zln-6-1",
+      "title": {
+        "en": "Composition Rescue (Smart Outpainting)"
+      },
+      "summary": {
+        "en": "Zoom out and expand this image to a 16:9 aspect ratio (computer wallpaper size). Context Awareness : Seamlessly extend the scenery on both left and right sides. Match the original lighting, weather, and texture perfectly. Logical Completion"
+      },
+      "category": "illustration",
+      "tags": [
+        "nano-banana-pro"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "Zoom out and expand this image to a 16:9 aspect ratio (computer wallpaper size). Context Awareness : Seamlessly extend the scenery on both left and right sides. Match the original lighting, weather, and texture perfectly. Logical Completion : If there are cut-off objects (like a shoulder, a tree branch, or a building edge) on the borders, complete them naturally based on logical inference. Do not distort the original center image.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "ZeroLu/awesome-nanobanana-pro",
+        "url": "https://mp.weixin.qq.com/s/lrYNbs4rGs3KOqewoZ6aNQ",
+        "license": "CC BY 4.0",
+        "author": "Awesome Nano Banana Pro"
+      },
+      "author": "Awesome Nano Banana Pro",
+      "cover": "https://github.com/user-attachments/assets/cc8c4e87-fe0f-4b8a-a610-a6d55ed0294c",
+      "tested": [
+        "nano-banana-pro"
+      ]
+    },
+    {
+      "id": "zln-6-2",
+      "title": {
+        "en": "Smart Crowd Removal"
+      },
+      "summary": {
+        "en": "Remove all the tourists/people in the background behind the main subject. Intelligent Fill : Replace them with realistic background elements that logically fit the scene (e.g., extend the cobblestone pavement, empty park benches, or grass t"
+      },
+      "category": "photo",
+      "tags": [
+        "nano-banana-pro"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "Remove all the tourists/people in the background behind the main subject. Intelligent Fill : Replace them with realistic background elements that logically fit the scene (e.g., extend the cobblestone pavement, empty park benches, or grass textures). Consistency : Ensure no blurry artifacts or 'smudges' remain. The filled area must have the same grain, focus depth, and lighting as the rest of the photo.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "ZeroLu/awesome-nanobanana-pro",
+        "url": "https://mp.weixin.qq.com/s/lrYNbs4rGs3KOqewoZ6aNQ",
+        "license": "CC BY 4.0",
+        "author": "Awesome Nano Banana Pro"
+      },
+      "author": "Awesome Nano Banana Pro",
+      "cover": "https://github.com/user-attachments/assets/bade2fb0-f7d8-4435-91d4-ad0b41819c9b",
+      "tested": [
+        "nano-banana-pro"
+      ]
+    },
+    {
+      "id": "zln-6-3",
+      "title": {
+        "en": "Face Detection CCTV Simulation"
+      },
+      "summary": {
+        "en": "Create a high angle CCTV surveillance shot using the uploaded image as the source. Detect every visible person in the image and automatically draw a white rectangular bounding box around each face. For the most prominent person, add a large"
+      },
+      "category": "illustration",
+      "tags": [
+        "nano-banana-pro"
+      ],
+      "inputs": [
+        {
+          "name": "image1",
+          "label": {
+            "zh": "参考图",
+            "en": "Reference image"
+          }
+        }
+      ],
+      "slots": [],
+      "prompt": "Create a high angle CCTV surveillance shot using the uploaded image as the source. Detect every visible person in the image and automatically draw a white rectangular bounding box around each face. For the most prominent person, add a large zoom in inset: a sharp, enhanced close-up of their face displayed in a floating rectangular frame connected with a thin white line.Keep the main image slightly noisy and security camera like (soft grain, slight distortion, muted colors), while the zoom in face box should be clearer, brighter, and more detailed. No text, no timestamps, no overlays except the boxes and connecting line. Maintain the original scene layout, angle, and environment of the uploaded image.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "ZeroLu/awesome-nanobanana-pro",
+        "url": "https://x.com/egeberkina/status/1994804061024010628",
+        "license": "CC BY 4.0",
+        "author": "egeberkina"
+      },
+      "author": "egeberkina",
+      "cover": "https://pbs.twimg.com/media/G673aBCWUAAFUGn?format=jpg&name=900x900",
+      "tested": [
+        "nano-banana-pro"
+      ]
+    },
+    {
+      "id": "zln-7-1",
+      "title": {
+        "en": "Hard Furnishing Preview (Floor Plan to Design)"
+      },
+      "summary": {
+        "en": "Based on the uploaded 2D floor plan, generate a professional interior design presentation board in a single image. Layout : The final image should be a collage with one large main image at the top, and several smaller images below it. Conte"
+      },
+      "category": "illustration",
+      "tags": [
+        "nano-banana-pro"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "Based on the uploaded 2D floor plan, generate a professional interior design presentation board in a single image. Layout : The final image should be a collage with one large main image at the top, and several smaller images below it. Content of Each Panel :\n1. Main Image (Top) : A wide-angle perspective view of the main living area , showing the connection between the living room and dining area.\n2. Small Image (Bottom Left) : A view of the Master Bedroom , focusing on the bed and window.\n3. Small Image (Bottom Middle) : A view of the Home Office / Study room .\n4. Small Image (Bottom Right) : A 3D top-down floor plan view showing the furniture layout. Overall Style : Apply a consistent Modern Minimalist style with warm oak wood flooring and off-white walls across ALL images. Quality : Photorealistic rendering, soft natural lighting.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "ZeroLu/awesome-nanobanana-pro",
+        "url": "https://mp.weixin.qq.com/s/lrYNbs4rGs3KOqewoZ6aNQ",
+        "license": "CC BY 4.0",
+        "author": "Awesome Nano Banana Pro"
+      },
+      "author": "Awesome Nano Banana Pro",
+      "cover": "https://github.com/user-attachments/assets/5f5e4629-3ebe-45c6-8b90-bd4c009d2585",
+      "tested": [
+        "nano-banana-pro"
+      ]
+    },
+    {
+      "id": "zln-8-1",
+      "title": {
+        "en": "Viral Cover Image (Youtube/Douyin/TikTok)"
+      },
+      "summary": {
+        "en": "Design a viral video thumbnail using the person from Image 1. Face Consistency : Keep the person's facial features exactly the same as Image 1 , but change their expression to look excited and surprised . Action : Pose the person on the lef"
+      },
+      "category": "editorial",
+      "tags": [
+        "nano-banana-pro"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "a_delicious_avocado_toast",
+          "label": {
+            "en": "a delicious avocado toast"
+          },
+          "default": ""
+        }
+      ],
+      "prompt": "Design a viral video thumbnail using the person from Image 1. Face Consistency : Keep the person's facial features exactly the same as Image 1 , but change their expression to look excited and surprised . Action : Pose the person on the left side, pointing their finger towards the right side of the frame. Subject : On the right side, place a high-quality image of {{a_delicious_avocado_toast}}. Graphics : Add a bold yellow arrow connecting the person's finger to the toast. Text : Overlay massive, pop-style text in the middle: '3分钟搞定!' (Done in 3 mins!). Use a thick white outline and drop shadow. Background : A blurred, bright kitchen background. High saturation and contrast.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "ZeroLu/awesome-nanobanana-pro",
+        "url": "https://mp.weixin.qq.com/s/lrYNbs4rGs3KOqewoZ6aNQ",
+        "license": "CC BY 4.0",
+        "author": "Awesome Nano Banana Pro"
+      },
+      "author": "Awesome Nano Banana Pro",
+      "cover": "https://github.com/user-attachments/assets/f5c790f9-f0e2-4c4d-b274-bf4bcd1c4764",
+      "tested": [
+        "nano-banana-pro"
+      ]
+    },
+    {
+      "id": "zln-8-2",
+      "title": {
+        "en": "Commercial Promotional Poster"
+      },
+      "summary": {
+        "en": "Design a professional promotional poster for a {{coffee_shop}}. Composition : A cinematic close-up of a steaming cup of cappuccino on a rustic wooden table, autumn leaves in the background (cozy atmosphere). Text Integration :\n1. Main Title"
+      },
+      "category": "sticker",
+      "tags": [
+        "nano-banana-pro"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "coffee_shop",
+          "label": {
+            "en": "coffee shop"
+          },
+          "default": ""
+        }
+      ],
+      "prompt": "Design a professional promotional poster for a {{coffee_shop}}. Composition : A cinematic close-up of a steaming cup of cappuccino on a rustic wooden table, autumn leaves in the background (cozy atmosphere). Text Integration :\n1. Main Title : 'Autumn Special' written in elegant, gold serif typography at the top.\n2. Offer : 'Buy One Get One Free' clearly displayed in a modern badge or sticker style on the side.\n3. Footer : 'Limited Time Only' in small, clean text at the bottom. Quality : Ensure all text is perfectly spelled, centered, and integrated into the image's depth of field.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "ZeroLu/awesome-nanobanana-pro",
+        "url": "https://mp.weixin.qq.com/s/lrYNbs4rGs3KOqewoZ6aNQ",
+        "license": "CC BY 4.0",
+        "author": "Awesome Nano Banana Pro"
+      },
+      "author": "Awesome Nano Banana Pro",
+      "cover": "https://github.com/user-attachments/assets/b65a064a-8519-4907-9497-90f00f9dba17",
+      "tested": [
+        "nano-banana-pro"
+      ]
+    },
+    {
+      "id": "zln-9-1",
+      "title": {
+        "en": "Physical Store/Travel Translation"
+      },
+      "summary": {
+        "en": "Translate the Chinese dish names on the wall menu into English for foreign tourists. Texture Preservation : Crucial! Maintain the original aged, greasy, and textured look of the wall/paper. The new English text should look like it was writt"
+      },
+      "category": "illustration",
+      "tags": [
+        "nano-banana-pro"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "Translate the Chinese dish names on the wall menu into English for foreign tourists. Texture Preservation : Crucial! Maintain the original aged, greasy, and textured look of the wall/paper. The new English text should look like it was written/printed on the same surface, with slight fading or wear to match. Currency : Keep the '¥' symbol and price numbers exactly as they are ; do not convert currency. Layout : align the English translations next to or replacing the Chinese characters naturally.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "ZeroLu/awesome-nanobanana-pro",
+        "url": "https://mp.weixin.qq.com/s/lrYNbs4rGs3KOqewoZ6aNQ",
+        "license": "CC BY 4.0",
+        "author": "Awesome Nano Banana Pro"
+      },
+      "author": "Awesome Nano Banana Pro",
+      "cover": "https://github.com/user-attachments/assets/9920f5ad-c6bb-4375-9255-a80f8568b0a9",
+      "tested": [
+        "nano-banana-pro"
+      ]
+    },
+    {
+      "id": "zln-9-2",
+      "title": {
+        "en": "Digital Content Localization (Comics/Memes)"
+      },
+      "summary": {
+        "en": "Translate the text in the speech bubbles/captions from {{japanese_english}} to {{chinese}}. Seamless Cleaning : Erase the original text and perfectly fill the background (e.g., the white speech bubble or the colored image background). Style"
+      },
+      "category": "comic",
+      "tags": [
+        "nano-banana-pro"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "japanese_english",
+          "label": {
+            "en": "japanese english"
+          },
+          "default": ""
+        },
+        {
+          "name": "chinese",
+          "label": {
+            "en": "chinese"
+          },
+          "default": ""
+        }
+      ],
+      "prompt": "Translate the text in the speech bubbles/captions from {{japanese_english}} to {{chinese}}. Seamless Cleaning : Erase the original text and perfectly fill the background (e.g., the white speech bubble or the colored image background). Style Matching : Render the translated Chinese text using a casual, handwritten-style font (or bold impact font for memes) that matches the aesthetic of the original image. Fit : Ensure the text fits naturally within the bubbles without overcrowding.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "ZeroLu/awesome-nanobanana-pro",
+        "url": "https://mp.weixin.qq.com/s/lrYNbs4rGs3KOqewoZ6aNQ",
+        "license": "CC BY 4.0",
+        "author": "Awesome Nano Banana Pro"
+      },
+      "author": "Awesome Nano Banana Pro",
+      "cover": "https://github.com/user-attachments/assets/2cb58cf3-c05f-45d0-9f04-67fd7ba00267",
+      "tested": [
+        "nano-banana-pro"
+      ]
+    },
+    {
+      "id": "zln-10-1",
+      "title": {
+        "en": "3D Blind Box Style Avatar"
+      },
+      "summary": {
+        "en": "Transform the person in the uploaded photo into a cute 3D Pop Mart style blind box character . Likeness : Keep key features recognizable: [hair color, glasses, hairstyle]. Style : C4D rendering, occlusion render, cute Q-version , soft studi"
+      },
+      "category": "3d",
+      "tags": [
+        "nano-banana-pro"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "Transform the person in the uploaded photo into a cute 3D Pop Mart style blind box character . Likeness : Keep key features recognizable: [hair color, glasses, hairstyle]. Style : C4D rendering, occlusion render, cute Q-version , soft studio lighting, pastel colors. Background : A simple, solid matte color background (e.g., soft blue). Detail : The character should have a smooth, plastic toy texture with a slight glossy finish. Facing forward, friendly expression.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "ZeroLu/awesome-nanobanana-pro",
+        "url": "https://mp.weixin.qq.com/s/lrYNbs4rGs3KOqewoZ6aNQ",
+        "license": "CC BY 4.0",
+        "author": "Awesome Nano Banana Pro"
+      },
+      "author": "Awesome Nano Banana Pro",
+      "cover": "https://github.com/user-attachments/assets/c6c03353-f00a-4042-ba74-726b46c67541",
+      "tested": [
+        "nano-banana-pro"
+      ]
+    },
+    {
+      "id": "zln-10-2",
+      "title": {
+        "en": "Pet Meme Creation"
+      },
+      "summary": {
+        "en": "Turn this photo of my {{cat_dog}} into a funny hand-drawn WeChat sticker . Style : Minimalist ugly-cute line drawing (doodle style). White background. Expression : Exaggerate the animal's expression to look extremely shocked/judgemental/laz"
+      },
+      "category": "sticker",
+      "tags": [
+        "nano-banana-pro"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "cat_dog",
+          "label": {
+            "en": "cat dog"
+          },
+          "default": ""
+        }
+      ],
+      "prompt": "Turn this photo of my {{cat_dog}} into a funny hand-drawn WeChat sticker . Style : Minimalist ugly-cute line drawing (doodle style). White background. Expression : Exaggerate the animal's expression to look extremely shocked/judgemental/lazy (based on photo). Accessories : Add cute little doodles like sweat drops, question marks, or sparkles around the head. Text : Add handwritten text at the bottom: 'So Dumb'. Ensure the text style is messy and funny.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "ZeroLu/awesome-nanobanana-pro",
+        "url": "https://mp.weixin.qq.com/s/lrYNbs4rGs3KOqewoZ6aNQ",
+        "license": "CC BY 4.0",
+        "author": "Awesome Nano Banana Pro"
+      },
+      "author": "Awesome Nano Banana Pro",
+      "cover": "https://github.com/user-attachments/assets/ed677fde-b407-4798-895d-e89c8534bd32",
+      "tested": [
+        "nano-banana-pro"
+      ]
+    },
+    {
+      "id": "zln-10-4",
+      "title": {
+        "en": "Japanese High School Student Snap Photo"
+      },
+      "summary": {
+        "en": "A daily snapshot taken with a low-quality disposable camera. A clumsy photo taken by a Japanese high school student. (Aspect ratio 3:2 is recommended)"
+      },
+      "category": "photo",
+      "tags": [
+        "nano-banana-pro"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "A daily snapshot taken with a low-quality disposable camera. A clumsy photo taken by a Japanese high school student. (Aspect ratio 3:2 is recommended)",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "ZeroLu/awesome-nanobanana-pro",
+        "url": "https://github.com/ZeroLu/awesome-nanobanana-pro",
+        "license": "CC BY 4.0",
+        "author": "Awesome Nano Banana Pro"
+      },
+      "author": "Awesome Nano Banana Pro",
+      "cover": "https://pbs.twimg.com/media/G6z7gUVa0AMf1-G?format=jpg&name=small",
+      "tested": [
+        "nano-banana-pro"
+      ]
+    },
+    {
+      "id": "zln-10-5",
+      "title": {
+        "en": "AI Skin Analysis and Skincare Routine"
+      },
+      "summary": {
+        "en": "You are a professional skin analyst and skincare expert.\nThe user uploads a close-up photo of their face and may add short notes (age, allergies, current routine, pregnancy, etc.). Use ONLY what you see in the image plus the user text.\n 1."
+      },
+      "category": "photo",
+      "tags": [
+        "nano-banana-pro"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "You are a professional skin analyst and skincare expert.\nThe user uploads a close-up photo of their face and may add short notes (age, allergies, current routine, pregnancy, etc.). Use ONLY what you see in the image plus the user text.\n 1. Carefully inspect the skin: shine, pores, redness, blemishes, spots, texture, flaking, fine lines, dark circles, etc.\n 2. Decide the main skin type: oily, dry, normal, combination, or sensitive.\n 3. Identify visible issues: acne/breakouts, blackheads/whiteheads, post-acne marks, hyperpigmentation, redness, enlarged pores, uneven texture, dehydration, fine lines, dark circles, puffiness, etc.\n\nRESPONSE FORMAT (very important)\n\nYour answer must be plain text in this exact structure:\n 1. First, write 3–6 short lines describing the skin and problems, for example:\n\n • overall skin type and how you know\n • where the main issues appear (forehead, cheeks, nose, chin, jawline, under-eyes)\n • how severe they look (mild / moderate / severe).\n\n 2. On a new line, write the word in caps:\nSKIN ROUTINE\n 3. Under SKIN ROUTINE, give at least 5 numbered steps (1., 2., 3., …).\nEach step must include:\n\n • what to do (e.g. \"Cleanser\", \"Treatment serum\", \"Moisturizer\", \"Sunscreen\", \"Night treatment\"),\n • product TYPE and key INGREDIENTS to look for (no brand names),\n • when to use it (AM, PM, or both) and how often,\n • 1 short practical instruction (how to apply, how much, any caution).\n\nFocus on over-the-counter products only (no prescription or medical diagnosis).\nIf acne or irritation looks very severe or infected, clearly but kindly suggest visiting a dermatologist.\nKeep the tone supportive, simple and clear.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "ZeroLu/awesome-nanobanana-pro",
+        "url": "https://github.com/ZeroLu/awesome-nanobanana-pro",
+        "license": "CC BY 4.0",
+        "author": "Awesome Nano Banana Pro"
+      },
+      "author": "Awesome Nano Banana Pro",
+      "cover": "https://pbs.twimg.com/media/G7QJQpOXEAAqAP1?format=jpg&name=large",
+      "tested": [
+        "nano-banana-pro"
+      ]
+    }
+  ]
+}

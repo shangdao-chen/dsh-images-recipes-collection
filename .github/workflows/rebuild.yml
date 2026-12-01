@@ -1,0 +1,94 @@
+name: Rebuild recipe indexes
+
+on:
+  schedule:
+    - cron: '0 3 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: rebuild
+  cancel-in-progress: false
+
+jobs:
+  rebuild:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Fetch upstream data
+        run: |
+          set -e
+          mkdir -p data/upstream/extra data/upstream/youmind
+          R=https://raw.githubusercontent.com
+          curl -fsSL --proto '=https' --proto-redir '=https' --max-filesize 104857600 --retry 3 --retry-delay 2 --max-time 60 "$R/yukkcat/image-prompts/main/dist/prompts.json" -o data/upstream/prompts.json
+          curl -fsSL --proto '=https' --proto-redir '=https' --max-filesize 104857600 --retry 3 --retry-delay 2 --max-time 60 "$R/yukkcat/image-prompts/main/dist/manifest.json" -o data/upstream/manifest.json
+          curl -fsSL --proto '=https' --proto-redir '=https' --max-filesize 104857600 --retry 3 --retry-delay 2 --max-time 60 "$R/yuxiaohui78/gpt4o-image-prompts/master/data/prompts.json" -o data/upstream/yuxiaohui-prompts.json
+          curl -fsSL --proto '=https' --proto-redir '=https' --max-filesize 104857600 --retry 3 --retry-delay 2 --max-time 60 "$R/Reviral-ai/gpt-image-prompts/main/data/prompts.json" -o data/upstream/extra/reviral-prompts.json
+          curl -fsSL --proto '=https' --proto-redir '=https' --max-filesize 104857600 --retry 3 --retry-delay 2 --max-time 60 "$R/gaofeng0828/awesome-gpt-image-prompts/main/data/cases.json" -o data/upstream/extra/gaofeng-cases.json
+          curl -fsSL --proto '=https' --proto-redir '=https' --max-filesize 104857600 --retry 3 --retry-delay 2 --max-time 60 "$R/erujt71i1lx/nano-banana-prompts-pt/main/prompts.json" -o data/upstream/extra/nbp-pt-prompts.json
+          curl -fsSL --proto '=https' --proto-redir '=https' --max-filesize 104857600 --retry 3 --retry-delay 2 --max-time 60 "$R/ZeroLu/awesome-nanobanana-pro/main/README.md" -o data/upstream/extra/zerolu.md
+          curl -fsSL --proto '=https' --proto-redir '=https' --max-filesize 104857600 --retry 3 --retry-delay 2 --max-time 60 "$R/jamez-bondos/awesome-gpt4o-images/main/README_en.md" -o data/upstream/extra/jamez.md
+          curl -fsSL --proto '=https' --proto-redir '=https' --max-filesize 104857600 --retry 3 --retry-delay 2 --max-time 60 "$R/PicoTrex/Awesome-Nano-Banana-images/main/README_en.md" -o data/upstream/extra/picotrex.md
+
+      - name: Build indexes
+        run: |
+          set -e
+          node scripts/build-extra.mjs
+          node scripts/convert.mjs
+          node scripts/split.mjs
+          node scripts/safety-filter.mjs
+          node scripts/build-publish.mjs
+          node scripts/verify.mjs data/recipe-format.mjs publish/public/index.json
+          for f in publish/public/by-source/*.json; do
+            [ "$(basename "$f")" = "manifest.json" ] && continue
+            node scripts/verify.mjs data/recipe-format.mjs "$f"
+          done
+
+      - name: Guard against empty or oversized public data
+        run: |
+          set -e
+          node -e '
+            const fs = require("fs");
+            const idx = JSON.parse(fs.readFileSync("publish/public/index.json", "utf8")).recipes.length;
+            if (idx < 800) { console.error("public index too small:", idx); process.exit(1); }
+            let sum = 0;
+            for (const f of fs.readdirSync("publish/public/by-source")) {
+              if (f.endsWith(".json") && f !== "manifest.json") sum += JSON.parse(fs.readFileSync("publish/public/by-source/" + f, "utf8")).recipes.length;
+            }
+            if (sum !== idx) { console.error("by-source sum mismatch:", sum, idx); process.exit(1); }
+            for (const f of fs.readdirSync("publish/public/by-source")) {
+              if (!f.endsWith(".json")) continue;
+              const size = fs.statSync("publish/public/by-source/" + f).size;
+              if (size > 20000000) { console.error("file exceeds jsDelivr limit:", f, size); process.exit(1); }
+            }
+            console.log("public", idx, "by-source", sum);
+          '
+
+      - name: Publish
+        run: |
+          set -e
+          cp publish/public/index.json index.json
+          rm -rf by-source youmind
+          cp -r publish/public/by-source by-source
+
+      - name: Commit and tag
+        run: |
+          set -e
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.json by-source README.md LICENSE.md THIRD_PARTY_LICENSES.md TAKEDOWN.md
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          TAG="v$(date -u +%Y.%m.%d-%H%M)"
+          git commit -m "Rebuild recipe indexes ($TAG)"
+          git tag "$TAG"
+          git push origin HEAD:main
+          git push origin "refs/tags/$TAG"

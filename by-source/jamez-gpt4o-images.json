@@ -1,0 +1,2670 @@
+{
+  "format": 1,
+  "title": {
+    "zh": "Awesome GPT4o Images",
+    "en": "Awesome GPT4o Images"
+  },
+  "updatedAt": "2026-12-01T10:17:23.550Z",
+  "recipes": [
+    {
+      "id": "jz-case-100",
+      "title": {
+        "en": "Creative Ad with Real Object and Hand-Drawn Doodle"
+      },
+      "summary": {
+        "en": "A minimalist and creative advertisement set on a clean white background.\nA real {{real_object}} is integrated into a hand-drawn black ink doodle, using loose, playful lines. The {{doodle_concept}} interacts with the object in a clever, imag"
+      },
+      "category": "handdrawn",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "real_object",
+          "label": {
+            "en": "real object"
+          },
+          "default": ""
+        },
+        {
+          "name": "doodle_concept",
+          "label": {
+            "en": "doodle concept"
+          },
+          "default": ""
+        },
+        {
+          "name": "ad_copy",
+          "label": {
+            "en": "ad copy"
+          },
+          "default": ""
+        },
+        {
+          "name": "brand_logo",
+          "label": {
+            "en": "brand logo"
+          },
+          "default": ""
+        }
+      ],
+      "prompt": "A minimalist and creative advertisement set on a clean white background.\nA real {{real_object}} is integrated into a hand-drawn black ink doodle, using loose, playful lines. The {{doodle_concept}} interacts with the object in a clever, imaginative way. Include bold black {{ad_copy}} text at the top or center. Place the {{brand_logo}} clearly at the bottom. The visual should be clean, fun, high-contrast, and conceptually smart.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/azed_ai/status/1923016036120658122",
+        "license": "CC BY 4.0",
+        "author": "azed_ai"
+      },
+      "author": "azed_ai",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/100/creative-ad-real-object-hand-drawn-doodle.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-98",
+      "title": {
+        "en": "Blurred Silhouette Behind Frosted Glass"
+      },
+      "summary": {
+        "en": "A black and white photograph shows the blurred silhouette of a {{subject}} behind a frosted or translucent surface. The {{part}} is sharply defined and pressed against the surface, creating a stark contrast with the rest of the hazy, indist"
+      },
+      "category": "photo",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "subject",
+          "label": {
+            "en": "subject"
+          },
+          "default": ""
+        },
+        {
+          "name": "part",
+          "label": {
+            "en": "part"
+          },
+          "default": ""
+        }
+      ],
+      "prompt": "A black and white photograph shows the blurred silhouette of a {{subject}} behind a frosted or translucent surface. The {{part}} is sharply defined and pressed against the surface, creating a stark contrast with the rest of the hazy, indistinct figure. The background is a soft gradient of gray tones, enhancing the mysterious and artistic atmosphere.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/umesh_ai/status/1921487841634156999",
+        "license": "CC BY 4.0",
+        "author": "umesh_ai"
+      },
+      "author": "umesh_ai",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/98/blurred-silhouette-frosted-glass.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-97",
+      "title": {
+        "en": "Cute and Cozy Knitted Doll"
+      },
+      "summary": {
+        "en": "A close-up, professionally composed photograph showcasing a hand-crocheted yarn doll gently cradled by two hands. The doll has a rounded shape, featuring the cute chibi image of the {{upload_image}} character, with vivid contrasting colors"
+      },
+      "category": "photo",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "upload_image",
+          "label": {
+            "en": "upload image"
+          },
+          "default": ""
+        }
+      ],
+      "prompt": "A close-up, professionally composed photograph showcasing a hand-crocheted yarn doll gently cradled by two hands. The doll has a rounded shape, featuring the cute chibi image of the {{upload_image}} character, with vivid contrasting colors and rich details. The hands holding the doll are natural and gentle, with clearly visible finger postures, and natural skin texture and light/shadow transitions, conveying a warm and realistic touch. The background is slightly blurred, depicting an indoor environment with a warm wooden tabletop and natural light streaming in from a window, creating a comfortable and intimate atmosphere. The overall image conveys a sense of exquisite craftsmanship and cherished warmth.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/ZHO_ZHO_ZHO/status/1921148024861938077",
+        "license": "CC BY 4.0",
+        "author": "ZHO_ZHO_ZHO"
+      },
+      "author": "ZHO_ZHO_ZHO",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/97/cute_cozy_knitted_doll.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-96",
+      "title": {
+        "en": "Custom Anime Figure"
+      },
+      "summary": {
+        "en": "Generate an anime-style figure photo placed on a desktop, presented from a casual, everyday snapshot perspective as if taken with a mobile phone. The figure model is based on the attached character photo, accurately reproducing the full bod"
+      },
+      "category": "photo",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "Generate an anime-style figure photo placed on a desktop, presented from a casual, everyday snapshot perspective as if taken with a mobile phone. The figure model is based on the attached character photo, accurately reproducing the full body posture, facial expression, and clothing style of the person in the photo, ensuring the entire figure is fully rendered. The overall design is exquisite and detailed, with hair and clothing featuring natural, soft gradient colors and fine textures. The style leans towards Japanese anime, rich in detail, with realistic textures and a beautiful appearance.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/dotey/status/1920851135516082246",
+        "license": "CC BY 4.0",
+        "author": "dotey"
+      },
+      "author": "dotey",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/96/custom-anime-figure-from-photo.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-95",
+      "title": {
+        "en": "Bobblehead Generator from Selfie"
+      },
+      "summary": {
+        "en": "Turn this photo into a bobblehead: enlarge the head slightly, keep the face accurate and cartoonify the body. {{place_it_on_a_bookshelf}}."
+      },
+      "category": "photo",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "place_it_on_a_bookshelf",
+          "label": {
+            "en": "place it on a bookshelf"
+          },
+          "default": ""
+        }
+      ],
+      "prompt": "Turn this photo into a bobblehead: enlarge the head slightly, keep the face accurate and cartoonify the body. {{place_it_on_a_bookshelf}}.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/thisdudelikesAI/status/1920433372243136730",
+        "license": "CC BY 4.0",
+        "author": "thisdudelikesAI"
+      },
+      "author": "thisdudelikesAI",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/95/selfie-to-bobblehead-generator.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-94",
+      "title": {
+        "en": "Three Animals Selfie at Landmark"
+      },
+      "summary": {
+        "en": "A close-up selfie of three {{animal_type}} with different expressions in front of the iconic {{landmark}}, taken at golden hour with cinematic lighting. The animals are positioned close to the camera with their heads touching, mimicking a s"
+      },
+      "category": "photo",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "animal_type",
+          "label": {
+            "en": "animal type"
+          },
+          "default": ""
+        },
+        {
+          "name": "landmark",
+          "label": {
+            "en": "landmark"
+          },
+          "default": ""
+        }
+      ],
+      "prompt": "A close-up selfie of three {{animal_type}} with different expressions in front of the iconic {{landmark}}, taken at golden hour with cinematic lighting. The animals are positioned close to the camera with their heads touching, mimicking a selfie pose, showing joyful, surprised, and calm expressions. The background features the full architectural detail of {{landmark}}, softly illuminated, with a warm ambient atmosphere. Shot in a photographic, realistic cartoon style, high detail, 1:1 aspect ratio.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/berryxia_ai/status/1920795648946782583",
+        "license": "CC BY 4.0",
+        "author": "berryxia_ai"
+      },
+      "author": "berryxia_ai",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/94/three_animals_selfie_at_landmark.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-93",
+      "title": {
+        "en": "Glass Retexturing"
+      },
+      "summary": {
+        "en": "retexture the image attached based on the JSON aesthetic below\n{\n  \"style\": \"photorealistic 3D render\",\n  \"material\": \"glass with transparent and iridescent effects\",\n  \"surface_texture\": \"smooth, polished with subtle reflections and refrac"
+      },
+      "category": "3d",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "retexture the image attached based on the JSON aesthetic below\n{\n  \"style\": \"photorealistic 3D render\",\n  \"material\": \"glass with transparent and iridescent effects\",\n  \"surface_texture\": \"smooth, polished with subtle reflections and refractive effects\",\n  \"lighting\": {\n    \"type\": \"studio HDRI\",\n    \"intensity\": \"high\",\n    \"direction\": \"angled top-left key light and ambient fill\",\n    \"accent_colors\": [\"blue\", \"green\", \"purple\"],\n    \"reflections\": true,\n    \"refractions\": true,\n    \"dispersion_effects\": true,\n    \"bloom\": true\n  },\n  \"color_scheme\": {\n    \"primary\": \"transparent with iridescent blue, green, and purple hues\",\n    \"secondary\": \"crystal-clear with subtle chromatic shifts\",\n    \"highlights\": \"soft, glowing accents reflecting rainbow-like effects\",\n    \"rim_light\": \"soft reflective light around edges\"\n  },\n  \"background\": {\n    \"color\": \"black\",\n    \"vignette\": true,\n    \"texture\": \"none\"\n  },\n  \"post_processing\": {\n    \"chromatic_aberration\": true,\n    \"glow\": true,\n    \"high_contrast\": true,\n    \"sharp_details\": true\n  }\n}",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/egeberkina/status/1920448389960909085",
+        "license": "CC BY 4.0",
+        "author": "egeberkina"
+      },
+      "author": "egeberkina",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/93/glass_retexturing.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-92",
+      "title": {
+        "en": "Perspective 3D Pop-Out Effect"
+      },
+      "summary": {
+        "en": "Hyperrealistic, top-down bird's-eye view shot, a beautiful Instagram model [Anne Hathaway / see reference image], with exquisite and beautiful makeup and fashionable styling, standing on the screen of a smartphone held up by someone. The im"
+      },
+      "category": "3d",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "Hyperrealistic, top-down bird's-eye view shot, a beautiful Instagram model [Anne Hathaway / see reference image], with exquisite and beautiful makeup and fashionable styling, standing on the screen of a smartphone held up by someone. The image creates a strong perspective illusion. Emphasize the 3D effect of the girl standing out from the phone. She wears black-rimmed glasses, high-street fashion, and strikes a cute, playful pose. The phone screen is treated as a dark floor, like a small stage. The scene uses strong forced perspective to show the proportional difference between the hand, the phone, and the girl. The background is clean gray, using soft indoor light, shallow depth of field, and the overall style is surrealistic photorealistic compositing. Very strong perspective.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/ZHO_ZHO_ZHO/status/1920355982703509588",
+        "license": "CC BY 4.0",
+        "author": "ZHO_ZHO_ZHO"
+      },
+      "author": "ZHO_ZHO_ZHO",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/92/perspective-3d-pop-out-effect.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-90",
+      "title": {
+        "en": "Branded Mechanical Keycaps"
+      },
+      "summary": {
+        "en": "ultra-realistic 3D render of four mechanical keyboard keycaps in a tight 2x2 grid, all keys touching. View from an isometric angle. One key is transparent with the word “{just}” printed in {white}. The other three colors are: {black, purple"
+      },
+      "category": "3d",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "ultra-realistic 3D render of four mechanical keyboard keycaps in a tight 2x2 grid, all keys touching. View from an isometric angle. One key is transparent with the word “{just}” printed in {white}. The other three colors are: {black, purple, and white}. One key features the {Github} logo. The other two say \"{fork}\" and \"{it}\". Realistic plastic texture, rounded sculpted keycaps, soft shadows, clean light-gray background.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/egeberkina/status/1918291652210311278",
+        "license": "CC BY 4.0",
+        "author": "egeberkina"
+      },
+      "author": "egeberkina",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/90/case.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-89",
+      "title": {
+        "en": "Chrome Emoji Pin"
+      },
+      "summary": {
+        "en": "highly detailed 3D render of a single metallic {👍} emoji pin attached to a vertical product card, ultra-glossy chrome finish, smooth rounded 3D icon, stylized futuristic design, soft reflections, clean shadows, paper card has a die-cut eur"
+      },
+      "category": "sticker",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "highly detailed 3D render of a single metallic {👍} emoji pin attached to a vertical product card, ultra-glossy chrome finish, smooth rounded 3D icon, stylized futuristic design, soft reflections, clean shadows, paper card has a die-cut euro hole at the top center, bold title “{Awesome}” above the pin, fun tagline “{Smash that ⭐ if you like it!}” below, soft gray background, soft studio lighting, minimal aesthetic",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/egeberkina/status/1919398870867440124",
+        "license": "CC BY 4.0",
+        "author": "egeberkina"
+      },
+      "author": "egeberkina",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/89/case.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-88",
+      "title": {
+        "en": "Children's Coloring Page Illustration (with Color Reference)"
+      },
+      "summary": {
+        "en": "A black and white line drawing coloring illustration, suitable for direct printing on standard size (8.5x11 inch) paper, without paper borders. The overall illustration style is fresh and simple, using clear and smooth black outline lines,"
+      },
+      "category": "illustration",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "A black and white line drawing coloring illustration, suitable for direct printing on standard size (8.5x11 inch) paper, without paper borders. The overall illustration style is fresh and simple, using clear and smooth black outline lines, without shadows, grayscale, or color filling, with a pure white background for easy coloring.\n[At the same time, for the convenience of users who are not good at coloring, please generate a complete colored version in the lower right corner as a small image for reference]\nSuitable for: [6-9 year old children]\nScene description:\n[A unicorn is walking on the grass in the forest, with bright sunshine, blue sky and white clouds]",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/dotey/status/1919522110395080838",
+        "license": "CC BY 4.0",
+        "author": "dotey"
+      },
+      "author": "dotey",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/88/case.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-87",
+      "title": {
+        "en": "Integrating Word Meaning into Letters"
+      },
+      "summary": {
+        "en": "Integrate the meaning of the word into the letters, cleverly blending graphics and letters.\nWord: {beautify}\nAdd a brief explanation of the word below."
+      },
+      "category": "illustration",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "Integrate the meaning of the word into the letters, cleverly blending graphics and letters.\nWord: {beautify}\nAdd a brief explanation of the word below.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/dotey/status/1918529055340576812",
+        "license": "CC BY 4.0",
+        "author": "dotey"
+      },
+      "author": "dotey",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/87/case.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-86",
+      "title": {
+        "en": "Double Exposure (by [rezzycheck (Sora)](https://sora.com/exp"
+      },
+      "summary": {
+        "en": "Double exposure, Midjourney style, merging, blending, overlay double exposure image, Double Exposure style, An exceptional masterpiece by Yukisakura revealing a fantastic double exposure composition of Aragorn son of Arathorn's silhouette h"
+      },
+      "category": "illustration",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "Double exposure, Midjourney style, merging, blending, overlay double exposure image, Double Exposure style, An exceptional masterpiece by Yukisakura revealing a fantastic double exposure composition of Aragorn son of Arathorn's silhouette harmoniously intertwined with the visually striking, rugged landscapes of Middle Earth during a lively spring season. Sun-bathed pine forests, mountain peaks, and a lone horse cutting through the trail echo outward through the fabric of his figure, adding layers of narrative and solitude. Beautiful tension builds as the stark monochrome background maintains razor-sharp contrast, drawing all focus to the richly layered double exposure. Characterized by its vibrant full-color scheme within Aragorn's silhouette and crisp, deliberate lines that trace every contour with emotional precision. (Detailed:1.45). (Detailed background:1.4).",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://sora.com/g/gen_01jtc9btfzef080z31v8w9rtbw",
+        "license": "CC BY 4.0",
+        "author": "Awesome GPT4o Images"
+      },
+      "author": "Awesome GPT4o Images",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/86/double_exposure.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-85",
+      "title": {
+        "en": "Surreal Interaction Scene"
+      },
+      "summary": {
+        "en": "A pencil sketch of {{subject_1}} interacting with {{subject_2}}, where {{subject_2}} is rendered as a realistic, full-color object, creating a surreal contrast against the hand-drawn style of {{subject_1}} and the background"
+      },
+      "category": "handdrawn",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "subject_1",
+          "label": {
+            "en": "subject 1"
+          },
+          "default": ""
+        },
+        {
+          "name": "subject_2",
+          "label": {
+            "en": "subject 2"
+          },
+          "default": ""
+        }
+      ],
+      "prompt": "A pencil sketch of {{subject_1}} interacting with {{subject_2}}, where {{subject_2}} is rendered as a realistic, full-color object, creating a surreal contrast against the hand-drawn style of {{subject_1}} and the background",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/umesh_ai/status/1917444534239191544",
+        "license": "CC BY 4.0",
+        "author": "umesh_ai"
+      },
+      "author": "umesh_ai",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/85/case.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-84",
+      "title": {
+        "en": "Animal Silicone Wrist Rest"
+      },
+      "summary": {
+        "en": "Create an image of a cute chibi-style silicone wrist rest based on the {🐼} emoji. The wrist rest is made of soft, food-grade silicone with a skin-friendly matte surface. The interior is filled with slow-rebound foam. Designed in a personif"
+      },
+      "category": "sticker",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "Create an image of a cute chibi-style silicone wrist rest based on the {🐼} emoji. The wrist rest is made of soft, food-grade silicone with a skin-friendly matte surface. The interior is filled with slow-rebound foam. Designed in a personified cartoon style, the expression is lively, with both arms stretched out as if hugging the user’s wrist while lying on a desk. The overall shape is round, soft, and adorable, featuring the classic {🐼} color scheme. The design is comforting and cute, suitable for office use. The background is a solid white color with soft lighting. Rendered in a product photography style, the angle is either front-facing or at a 45-degree top-down view, showcasing high-definition details and emphasizing the silicone texture and comfort functionality.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/ZHO_ZHO_ZHO/status/1918525296577327574",
+        "license": "CC BY 4.0",
+        "author": "ZHO_ZHO_ZHO"
+      },
+      "author": "ZHO_ZHO_ZHO",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/84/case.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-83",
+      "title": {
+        "en": "Glowing Lines Anatomy Diagram"
+      },
+      "summary": {
+        "en": "A digital illustration of a {{subject}}, portrayed with a network of glowing clean pristine blue lines outlining its anatomy. The image is set against a dark background, highlighting the {{subject}} form and features. A specific area such a"
+      },
+      "category": "infographic",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "subject",
+          "label": {
+            "en": "subject"
+          },
+          "default": ""
+        },
+        {
+          "name": "part",
+          "label": {
+            "en": "part"
+          },
+          "default": ""
+        }
+      ],
+      "prompt": "A digital illustration of a {{subject}}, portrayed with a network of glowing clean pristine blue lines outlining its anatomy. The image is set against a dark background, highlighting the {{subject}} form and features. A specific area such as {{part}} is emphasized with a red glow to indicate a point of interest or significance. The style is both educational and visually captivating, designed to resemble an advanced imaging technique",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/umesh_ai/status/1914644426334314545",
+        "license": "CC BY 4.0",
+        "author": "umesh_ai"
+      },
+      "author": "umesh_ai",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/83/case.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-82",
+      "title": {
+        "en": "Signature City Weather Forecast"
+      },
+      "summary": {
+        "en": "Show a clear 45-degree bird’s-eye view of an isometric miniature city scene featuring Shanghai’s iconic buildings, such as the Oriental Pearl Tower and the Bund. The weather effect—cloudy—blends softly into the city, interacting gently with"
+      },
+      "category": "3d",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "Show a clear 45-degree bird’s-eye view of an isometric miniature city scene featuring Shanghai’s iconic buildings, such as the Oriental Pearl Tower and the Bund. The weather effect—cloudy—blends softly into the city, interacting gently with the architecture. Use physically based rendering (PBR) and realistic lighting. Solid color background, crisp and clean. Centered composition to highlight the precision and detail of the 3D model. Display “Shanghai Cloudy 20°C” and a cloudy weather icon at the top of the image.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/dotey/status/1917988595228438771",
+        "license": "CC BY 4.0",
+        "author": "dotey"
+      },
+      "author": "dotey",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/82/example.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-81",
+      "title": {
+        "en": "3D Translucent Glass Transformation"
+      },
+      "summary": {
+        "en": "A soft, 3D translucent glass of the attached image with a frosty matte finish and detailed texture, original colors, centered on a light gray background, floats gently in space, soft shadows, natural lighting"
+      },
+      "category": "3d",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "A soft, 3D translucent glass of the attached image with a frosty matte finish and detailed texture, original colors, centered on a light gray background, floats gently in space, soft shadows, natural lighting",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/azed_ai/status/1917948899098243407",
+        "license": "CC BY 4.0",
+        "author": "azed_ai"
+      },
+      "author": "azed_ai",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/81/example.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-77",
+      "title": {
+        "en": "Story Scene in Crystal Ball"
+      },
+      "summary": {
+        "en": "A delicate crystal ball rests quietly on a warm, softly lit tabletop by the window. The background is blurred and hazy, with warm-toned sunlight gently passing through the crystal ball, refracting specks of golden light that softly illumina"
+      },
+      "category": "3d",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "A delicate crystal ball rests quietly on a warm, softly lit tabletop by the window. The background is blurred and hazy, with warm-toned sunlight gently passing through the crystal ball, refracting specks of golden light that softly illuminate the dim surroundings.\nInside the crystal ball, a miniature three-dimensional world themed around {Chang’e Flying to the Moon} is naturally displayed — a finely detailed, dreamlike 3D scene. All characters and objects are rendered in adorable chibi style, exquisitely crafted and visually charming, with vivid emotional interactions between them.\nThe overall atmosphere is rich with East Asian fantasy elements, full of intricate details and a surreal magical realism texture. The entire scene feels poetic and dreamy, luxurious yet elegant, radiating a gentle, comforting glow — as if imbued with life through the warm play of light and shadow.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/dotey/status/1916530529324699858",
+        "license": "CC BY 4.0",
+        "author": "dotey"
+      },
+      "author": "dotey",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/77/example_crystal_ball_chang_e.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-76",
+      "title": {
+        "en": "Nostalgic Anime Film Poster (by [photis (Sora)](https://sora"
+      },
+      "summary": {
+        "en": "{The Lord of the Rings} anime film poster, the anime is in the style of High School DXD. Visible even folds are seen across the poster as it’s been folded over time, and due to some creases over damaging the poster has caused some physical"
+      },
+      "category": "editorial",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "{The Lord of the Rings} anime film poster, the anime is in the style of High School DXD. Visible even folds are seen across the poster as it’s been folded over time, and due to some creases over damaging the poster has caused some physical damage scuffing along the creases and the color has partially faded. Indiscriminate flaps and folds and scratches all around simply from moving back and forth causing subtle yet incremental damage with the ever expanding of entropy we cannot escape, but the loving memories in our hearts will forever be whole. Making the objects we collect along the way priceless is the essence you feel when looking at this nostalgic poster.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://sora.com/g/gen_01jsfxrdpjfpebnyed8yaz42nf",
+        "license": "CC BY 4.0",
+        "author": "Awesome GPT4o Images"
+      },
+      "author": "Awesome GPT4o Images",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/76/example_anime_nostalgic_poster.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-75",
+      "title": {
+        "en": "Social Media Frame Integration"
+      },
+      "summary": {
+        "en": "Create a stylized 3D chibi character based on the attached photo, accurately preserving the subject’s facial features and clothing details. The character is making a finger heart with the left hand (with a red heart element above the finger"
+      },
+      "category": "3d",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "Create a stylized 3D chibi character based on the attached photo, accurately preserving the subject’s facial features and clothing details. The character is making a finger heart with the left hand (with a red heart element above the fingers) and playfully sitting on the edge of a giant Instagram frame, with both legs hanging outside the frame. The top of the frame displays the username “Beauty,” and various social media icons (like, comment, share) float around the scene.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/dotey/status/1917042797506662560",
+        "license": "CC BY 4.0",
+        "author": "dotey"
+      },
+      "author": "dotey",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/75/example_instagram_frame_pearl_earring.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-74",
+      "title": {
+        "en": "Creative Logo Shaped Bookshelf"
+      },
+      "summary": {
+        "en": "Create a photograph of a modern bookshelf inspired by the shape of {{logo}}. The bookshelf features flowing, interconnected curves forming multiple sections of varying sizes. It is made of sleek matte black metal with wooden shelves inside"
+      },
+      "category": "photo",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "logo",
+          "label": {
+            "en": "logo"
+          },
+          "default": ""
+        }
+      ],
+      "prompt": "Create a photograph of a modern bookshelf inspired by the shape of {{logo}}. The bookshelf features flowing, interconnected curves forming multiple sections of varying sizes. It is made of sleek matte black metal with wooden shelves inside the loops. Soft, warm LED lighting outlines the inner curves. The bookshelf is mounted on a neutral-toned wall and holds a mix of colorful books, small plants, and minimalistic art pieces. The overall vibe is creative, elegant, and slightly futuristic",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/umesh_ai/status/1916517976414495161",
+        "license": "CC BY 4.0",
+        "author": "umesh_ai"
+      },
+      "author": "umesh_ai",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/74/example_logo_bookshelves.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-73",
+      "title": {
+        "en": "Cute Chibi Keychain"
+      },
+      "summary": {
+        "en": "A close-up photo of a cute, colorful keychain held by person's hand. The keychain features a chibi-style of the {{attached_image}}. The keychain is made of soft rubber with bold black outlines and attached to a small silver keyring, neutral"
+      },
+      "category": "photo",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "attached_image",
+          "label": {
+            "en": "attached image"
+          },
+          "default": ""
+        }
+      ],
+      "prompt": "A close-up photo of a cute, colorful keychain held by person's hand. The keychain features a chibi-style of the {{attached_image}}. The keychain is made of soft rubber with bold black outlines and attached to a small silver keyring, neutral background",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/azed_ai/status/1916521742052503804",
+        "license": "CC BY 4.0",
+        "author": "azed_ai"
+      },
+      "author": "azed_ai",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/73/example_keychain_chibi.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-72",
+      "title": {
+        "en": "Gold Pendant Necklace"
+      },
+      "summary": {
+        "en": "A photorealistic close-up of a gold pendant necklace held by female hand. The pendant features a bas-relief engraving of {{image_emoji}}. The pendant hangs from a polished gold chain. The background is softly blurred with neutral beige tone"
+      },
+      "category": "sticker",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "image_emoji",
+          "label": {
+            "en": "image emoji"
+          },
+          "default": ""
+        }
+      ],
+      "prompt": "A photorealistic close-up of a gold pendant necklace held by female hand. The pendant features a bas-relief engraving of {{image_emoji}}. The pendant hangs from a polished gold chain. The background is softly blurred with neutral beige tones, and natural lighting, realistic skin tones, Product photography, 16:9 aspect ratio.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/azed_ai/status/1915770501705925106",
+        "license": "CC BY 4.0",
+        "author": "azed_ai"
+      },
+      "author": "azed_ai",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/72/gold_pendant_necklace.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-71",
+      "title": {
+        "en": "Miniature Cyberpunk Tilt-Shift Landscape (by [terry623](http"
+      },
+      "summary": {
+        "en": "A highly detailed miniature {{cyberpunk}} landscape viewed from above, using a tilt-shift lens effect. The scene is filled with toy-like elements, all rendered in high-resolution CG. Dramatic lighting creates a cinematic atmosphere, with vi"
+      },
+      "category": "illustration",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "cyberpunk",
+          "label": {
+            "en": "cyberpunk"
+          },
+          "default": ""
+        }
+      ],
+      "prompt": "A highly detailed miniature {{cyberpunk}} landscape viewed from above, using a tilt-shift lens effect. The scene is filled with toy-like elements, all rendered in high-resolution CG. Dramatic lighting creates a cinematic atmosphere, with vivid colors and strong contrast, emphasizing depth of field and a realistic micro-perspective, making the viewer feel as if overlooking a toy world. The image contains many visual jokes and details worth repeated viewing.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://github.com/jamez-bondos/awesome-gpt4o-images",
+        "license": "CC BY 4.0",
+        "author": "Awesome GPT4o Images"
+      },
+      "author": "Awesome GPT4o Images",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/71/example_cyberpunk_tilt_shift_miniature.jpg",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-70",
+      "title": {
+        "en": "Original Pokemon Creation"
+      },
+      "summary": {
+        "en": "Create an original creature inspired by this object (photo provided). The creature should look like it belongs in a fantasy monster-catching universe, with a cute or cool design influenced by retro Japanese RPG monster art. The image must i"
+      },
+      "category": "photo",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "Create an original creature inspired by this object (photo provided). The creature should look like it belongs in a fantasy monster-catching universe, with a cute or cool design influenced by retro Japanese RPG monster art. The image must include:\n– A full-body view of the creature, inspired by the shape, materials or purpose of the object.\n– A small orb or capsule (similar an a pokeball) at its feet, designed with patterns and colors matching the object’s look — not a standard Pokéball, but a custom design.\n– An invented name for the creature, displayed next to or below it. – Its elemental type (e.g., Fire, Water, Metal, Nature, Electric…), based on the object’s core properties. The illustration should look like it comes from a fantasy creature encyclopedia, with clean lines, soft shadows, and an expressive, character-driven design.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/Anima_Labs/status/1915044265895379166",
+        "license": "CC BY 4.0",
+        "author": "Anima_Labs"
+      },
+      "author": "Anima_Labs",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/70/example_pokemon_strawbit.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-69",
+      "title": {
+        "en": "Silhouette Art"
+      },
+      "summary": {
+        "en": "The silhouette of a basic outline of a {{prompt}}. The background is bright yellow, and the silhouette is solid black."
+      },
+      "category": "illustration",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "prompt",
+          "label": {
+            "en": "prompt"
+          },
+          "default": ""
+        }
+      ],
+      "prompt": "The silhouette of a basic outline of a {{prompt}}. The background is bright yellow, and the silhouette is solid black.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/umesh_ai/status/1915417277953962048",
+        "license": "CC BY 4.0",
+        "author": "umesh_ai"
+      },
+      "author": "umesh_ai",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/69/example_silhouette_art.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-67",
+      "title": {
+        "en": "Ultra-realistic 3D Game"
+      },
+      "summary": {
+        "en": "Ultra-realistic 3D rendered image that replicates the character design of Natasha from Command & Conquer: Red Alert 3 in 2008, following the original model exactly. The scene is set in a dim and cluttered bedroom from the year 2008. The cha"
+      },
+      "category": "3d",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "Ultra-realistic 3D rendered image that replicates the character design of Natasha from Command & Conquer: Red Alert 3 in 2008, following the original model exactly. The scene is set in a dim and cluttered bedroom from the year 2008. The character is sitting on the carpet, facing an old-fashioned television that is playing Command & Conquer: Red Alert 3 and a game console controller.\nThe entire room is filled with a nostalgic atmosphere of the year 2008: snack packaging bags, soda cans, posters, and tangled wires are everywhere. Natasha Volkova is captured in the moment of turning her head, looking back at the camera over her shoulder. There is an innocent smile on her iconic ethereally beautiful face. Her upper body is slightly twisted, with a natural dynamic, as if she is reacting to being startled by the flash.\nThe flash slightly overexposes her face and clothes, making her silhouette stand out more prominently in the dimly lit room. The whole photo appears raw and natural. The strong contrast between light and dark casts deep shadows behind her. The image is full of tactile feel, with a simulated texture that resembles an authentic film snapshot from 2008.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/ZHO_ZHO_ZHO/status/1913648013144137840",
+        "license": "CC BY 4.0",
+        "author": "ZHO_ZHO_ZHO"
+      },
+      "author": "ZHO_ZHO_ZHO",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/67/example_Ultra_realistic_3D_game.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-66",
+      "title": {
+        "en": "Creative Silk Universe"
+      },
+      "summary": {
+        "en": "Transform the {❄️} into a soft 3D object with a silk texture. The entire surface of the object is wrapped in smooth and flowing silk fabric, featuring surreal wrinkle details, soft highlights, and shadows. The object gently floats in the ce"
+      },
+      "category": "3d",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "Transform the {❄️} into a soft 3D object with a silk texture. The entire surface of the object is wrapped in smooth and flowing silk fabric, featuring surreal wrinkle details, soft highlights, and shadows. The object gently floats in the center of a clean light gray background, creating a light and elegant atmosphere. The overall style is surreal, tactile, and modern, conveying a sense of comfort and refined playfulness. Studio lighting, high-resolution rendering.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/ZHO_ZHO_ZHO/status/1914864217867608175",
+        "license": "CC BY 4.0",
+        "author": "ZHO_ZHO_ZHO"
+      },
+      "author": "ZHO_ZHO_ZHO",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/66/example_silk_creation_universe.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-65",
+      "title": {
+        "en": "Surreal Underwater Scene Popsicle"
+      },
+      "summary": {
+        "en": "Tilt POV shot of a hand holding a surreal popsicle with a transparent blue exterior, revealing an underwater scene inside: a tiny scuba diver with tiny fish floating with bubbles, ocean waves crashing, and a green popsicle stick running thr"
+      },
+      "category": "product",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "Tilt POV shot of a hand holding a surreal popsicle with a transparent blue exterior, revealing an underwater scene inside: a tiny scuba diver with tiny fish floating with bubbles, ocean waves crashing, and a green popsicle stick running through the center. The popsicle is melting slightly, with a wooden stick at the bottom, hand is holding it by the wooden stick, soft focus new york street background, premium product photography",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/madpencil_/status/1920037538372128998",
+        "license": "CC BY 4.0",
+        "author": "madpencil_"
+      },
+      "author": "madpencil_",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/65/surreal-underwater-scene-popsicle.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-64",
+      "title": {
+        "en": "Steampunk Mechanical Fish"
+      },
+      "summary": {
+        "en": "A steampunk-style mechanical fish with a brass body and clearly visible gear mechanisms when in motion.\nIts mechanical teeth can be slightly seen, neatly arranged and closed, with both upper and lower teeth visible. Each tooth is triangular"
+      },
+      "category": "illustration",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "A steampunk-style mechanical fish with a brass body and clearly visible gear mechanisms when in motion.\nIts mechanical teeth can be slightly seen, neatly arranged and closed, with both upper and lower teeth visible. Each tooth is triangular in shape and made of diamond material.\nThe tail fin has a metal wire mesh structure, while other fins are made of semi-transparent amber-colored glass with some subtle bubbles inside.\nThe eyes are multi-faceted rubies, with clearly visible reflective shine.\nThe fish has \"f-is-h\" text clearly visible on its body, with all lowercase letters and careful attention to the hyphen placement.\nThe image is square, showing the entire fish in the center of the frame, with its head pointing to the right. There is adequate white space around the fish, with more space on the left and right sides. The background has subtle steampunk-style gear patterns.\nThe entire fish looks very cool. This is a high-definition image with extremely rich details and unique texture and aesthetics. The image should not be too dark.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://github.com/f-is-h/f-is-h/blob/main/images/streampank-fish-4.png",
+        "license": "CC BY 4.0",
+        "author": "f-is-h"
+      },
+      "author": "f-is-h",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/64/example_steampunk_fish.jpg",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-63",
+      "title": {
+        "en": "Emoji Cream Popsicle"
+      },
+      "summary": {
+        "en": "Generate an image: Transform the [🍓] into a creamy ice cream bar, with cream flowing in curved swirls on top, making it look delicious and tempting. The ice cream is floating at a 45-degree angle in mid-air, rendered in a cute chibi-style"
+      },
+      "category": "sticker",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "Generate an image: Transform the [🍓] into a creamy ice cream bar, with cream flowing in curved swirls on top, making it look delicious and tempting. The ice cream is floating at a 45-degree angle in mid-air, rendered in a cute chibi-style 3D aesthetic, set against a solid color background with a unified color palette.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/ZHO_ZHO_ZHO/status/1914574278911000967",
+        "license": "CC BY 4.0",
+        "author": "ZHO_ZHO_ZHO"
+      },
+      "author": "ZHO_ZHO_ZHO",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/63/example_ice_cream_emoji_strawberry.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-62",
+      "title": {
+        "en": "Kawaii Enamel Pin"
+      },
+      "summary": {
+        "en": "Turn the subject in the attached image into a kawaii enamel pin. Use glossy metal outlines and vibrant enamel fill. No extra added features. Square mockup format. White background."
+      },
+      "category": "product",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "Turn the subject in the attached image into a kawaii enamel pin. Use glossy metal outlines and vibrant enamel fill. No extra added features. Square mockup format. White background.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/gnrlyxyz/status/1914303110853583302",
+        "license": "CC BY 4.0",
+        "author": "gnrlyxyz"
+      },
+      "author": "gnrlyxyz",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/62/example_enamel_pins_einstein.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-60",
+      "title": {
+        "en": "Emoji Tufted Rug"
+      },
+      "summary": {
+        "en": "Create an image of a colorful, hand-tufted rug in the shape of 🦖 emoji, placed on a simple floor background. The rug has a bold, playful design with soft, fluffy texture and thick yarn details. Shot from above, in natural daylight, with a"
+      },
+      "category": "sticker",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "Create an image of a colorful, hand-tufted rug in the shape of 🦖 emoji, placed on a simple floor background. The rug has a bold, playful design with soft, fluffy texture and thick yarn details. Shot from above, in natural daylight, with a slightly quirky, DIY aesthetic. Vibrant colors, cartoonish outlines, and tactile, cozy material—similar to handmade tufted art rugs.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/gizakdag/status/1913925062568144924",
+        "license": "CC BY 4.0",
+        "author": "gizakdag"
+      },
+      "author": "gizakdag",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/60/example_tufted_rug_star_emoji.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-59",
+      "title": {
+        "en": "Colorful Vector Art Poster"
+      },
+      "summary": {
+        "en": "Barcelona Spain colourful summer vector art poster with big \"BARCELONA\" title at the top and smaller \"SPAIN\" title under"
+      },
+      "category": "editorial",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "Barcelona Spain colourful summer vector art poster with big \"BARCELONA\" title at the top and smaller \"SPAIN\" title under",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/michaelrabone/status/1913865394139316291",
+        "license": "CC BY 4.0",
+        "author": "michaelrabone"
+      },
+      "author": "michaelrabone",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/59/example_vector_poster_london.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-58",
+      "title": {
+        "en": "Cloud Art"
+      },
+      "summary": {
+        "en": "Generate image: A photograph captures a daytime scene with a {{subject_object}} formed by scattered clouds in the sky, positioned above a {{location}}"
+      },
+      "category": "photo",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "subject_object",
+          "label": {
+            "en": "subject object"
+          },
+          "default": ""
+        },
+        {
+          "name": "location",
+          "label": {
+            "en": "location"
+          },
+          "default": ""
+        }
+      ],
+      "prompt": "Generate image: A photograph captures a daytime scene with a {{subject_object}} formed by scattered clouds in the sky, positioned above a {{location}}",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/umesh_ai/status/1913628737872027805",
+        "license": "CC BY 4.0",
+        "author": "umesh_ai"
+      },
+      "author": "umesh_ai",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/58/example_cloud_art_dragon_great_wall.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-57",
+      "title": {
+        "en": "8-Bit Pixel Icon"
+      },
+      "summary": {
+        "en": "Create a minimalist 8-bit pixel logo of [🍔], centered on a pure white background. Use a limited retro color palette with pixelated detailing, sharp edges, and clean blocky forms. The logo should be simple, iconic, and clearly recognizable"
+      },
+      "category": "illustration",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "Create a minimalist 8-bit pixel logo of [🍔], centered on a pure white background. Use a limited retro color palette with pixelated detailing, sharp edges, and clean blocky forms. The logo should be simple, iconic, and clearly recognizable in pixel art style — inspired by classic arcade game aesthetics.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/egeberkina/status/1913654508330058064",
+        "license": "CC BY 4.0",
+        "author": "egeberkina"
+      },
+      "author": "egeberkina",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/57/example_8bit_pixel_beer.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-56",
+      "title": {
+        "en": "Miniature 3D Building"
+      },
+      "summary": {
+        "en": "3D chibi-style miniature design of a whimsical Starbucks café, shaped like an oversized takeaway coffee cup complete with a lid and straw. The building has two floors, with large glass windows that clearly reveal a cozy and refined interior"
+      },
+      "category": "3d",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "3D chibi-style miniature design of a whimsical Starbucks café, shaped like an oversized takeaway coffee cup complete with a lid and straw. The building has two floors, with large glass windows that clearly reveal a cozy and refined interior: wooden furniture, warm lighting, and busy baristas at work. On the street, cute little figurines are strolling or sitting, surrounded by benches, street lamps, and potted plants, creating a charming corner of the city. The overall aesthetic follows a detailed and realistic miniature cityscape style, with soft lighting that evokes a relaxing afternoon atmosphere.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/dotey/status/1913759515700285569",
+        "license": "CC BY 4.0",
+        "author": "dotey"
+      },
+      "author": "dotey",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/56/example_miniature_starbucks_cup_building.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-55",
+      "title": {
+        "en": "Cute Plant Planter"
+      },
+      "summary": {
+        "en": "A high-quality photo of a cute ceramic {{object_animal}}-shaped planter with a glossy finish, filled with a variety of vibrant succulents and greenery including a spiky Haworthia, a rosette-shaped Echeveria, and delicate white flowers. The"
+      },
+      "category": "photo",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "object_animal",
+          "label": {
+            "en": "object animal"
+          },
+          "default": ""
+        }
+      ],
+      "prompt": "A high-quality photo of a cute ceramic {{object_animal}}-shaped planter with a glossy finish, filled with a variety of vibrant succulents and greenery including a spiky Haworthia, a rosette-shaped Echeveria, and delicate white flowers. The planter has a friendly face and sits on a soft, neutral background with diffused natural lighting, showcasing fine textures and color contrast in a clean, minimalistic composition",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/azed_ai/status/1923739813414568075",
+        "license": "CC BY 4.0",
+        "author": "azed_ai"
+      },
+      "author": "azed_ai",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/55/cute_plant_planter.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-53",
+      "title": {
+        "en": "Emoji Inflatable Cushion"
+      },
+      "summary": {
+        "en": "Create a high-resolution 3D render of [🥹] designed as an inflatable, puffy object. The shape should appear soft, rounded, and air-filled — like a plush balloon or blow-up toy. Use a smooth, matte texture with subtle fabric creases and stit"
+      },
+      "category": "sticker",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "Create a high-resolution 3D render of [🥹] designed as an inflatable, puffy object. The shape should appear soft, rounded, and air-filled — like a plush balloon or blow-up toy. Use a smooth, matte texture with subtle fabric creases and stitching to emphasize the inflatable look. The form should be slightly irregular and squishy, with gentle shadows and soft lighting that highlight volume and realism. Place it on a clean, minimal background (light gray or pale blue), and maintain a playful, sculptural aesthetic.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/gizakdag/status/1912858535643197927",
+        "license": "CC BY 4.0",
+        "author": "gizakdag"
+      },
+      "author": "gizakdag",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/53/example_emoji_cushion_pleading.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-52",
+      "title": {
+        "en": "Paper Craft Style Emoji Icon"
+      },
+      "summary": {
+        "en": "A paper craft-style \"🔥\" floating on a pure white background. The emoji is handcrafted from colorful cut paper with visible textures, creases, and layered shapes. It casts a soft drop shadow beneath, giving a sense of lightness and depth. T"
+      },
+      "category": "sticker",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "A paper craft-style \"🔥\" floating on a pure white background. The emoji is handcrafted from colorful cut paper with visible textures, creases, and layered shapes. It casts a soft drop shadow beneath, giving a sense of lightness and depth. The design is minimal, playful, and clean — centered in the frame with lots of negative space. Use soft studio lighting to highlight the paper texture and edges.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/egeberkina/status/1912521263085482464",
+        "license": "CC BY 4.0",
+        "author": "egeberkina"
+      },
+      "author": "egeberkina",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/52/example_paper_craft_emoji_fire.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-50",
+      "title": {
+        "en": "Physical Destruction Effect Card (Lara Croft)"
+      },
+      "summary": {
+        "en": "An ultra-photorealistic, cinematic-style illustration depicting Lara Croft dynamically bursting through the frame of an “Archaeological Adventure” trading card. She is caught mid-jump or swinging on a rope, wearing her iconic adventurer out"
+      },
+      "category": "photo",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "An ultra-photorealistic, cinematic-style illustration depicting Lara Croft dynamically bursting through the frame of an “Archaeological Adventure” trading card. She is caught mid-jump or swinging on a rope, wearing her iconic adventurer outfit and possibly firing dual pistols. The muzzle flashes help shatter the card’s ancient stone-carved border, creating a visible dimensional rupture with energy cracks and spatial distortions, scattering dust and debris outward.\n\nHer body lunges forward with powerful momentum, breaking through the card’s flat plane, emphasizing strong motion depth. Inside the card (the background) is a depiction of dense jungle ruins or a trap-filled ancient tomb. The shattered card fragments mix with crumbling stone, flying vines, broken ancient coins, and spent shell casings.\n\nThe title “Archaeological Adventure” and the name “Lara Croft” (accompanied by a stylized artifact icon) remain visible on the remaining cracked and weathered parts of the card. The scene is lit with adventurous, dynamic lighting that emphasizes her agility and the perilous environment.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://github.com/jamez-bondos/awesome-gpt4o-images",
+        "license": "CC BY 4.0",
+        "author": "op7418"
+      },
+      "author": "op7418",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/50/example_lara_croft_card_break.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-49",
+      "title": {
+        "en": "Fashion Magazine Cover Style"
+      },
+      "summary": {
+        "en": "A beautiful woman wearing a pink qipao, adorned with delicate floral accessories on her head and colorful blossoms woven into her hair. Around her neck is an elegant white lace collar. One of her hands gently holds several large butterflies"
+      },
+      "category": "editorial",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "A beautiful woman wearing a pink qipao, adorned with delicate floral accessories on her head and colorful blossoms woven into her hair. Around her neck is an elegant white lace collar. One of her hands gently holds several large butterflies. The overall photography style features high-definition detail and texture, resembling a fashion magazine cover. The word “FASHION DESIGN” is placed at the top center of the image. The background is a minimalist light gray, designed to highlight the subject.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/dotey/status/1912536019905233194",
+        "license": "CC BY 4.0",
+        "author": "dotey"
+      },
+      "author": "dotey",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/49/example_fashion_design_cover.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-48",
+      "title": {
+        "en": "Voxel Style 3D Icon Conversion"
+      },
+      "summary": {
+        "en": "Take the icon on the right and transform it into a voxel 3d icon like the icons in the left image. Octane render. 8k."
+      },
+      "category": "3d",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "Take the icon on the right and transform it into a voxel 3d icon like the icons in the left image. Octane render. 8k.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://github.com/jamez-bondos/awesome-gpt4o-images",
+        "license": "CC BY 4.0",
+        "author": "BrettFromDJ"
+      },
+      "author": "BrettFromDJ",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/48/example_voxel_icon.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-47",
+      "title": {
+        "en": "ESC Keycap Miniature Diorama"
+      },
+      "summary": {
+        "en": "A hyper-realistic isometric 3D render of a miniature computer setup inside a translucent mechanical keyboard keycap, specifically placed on the ESC key of a real matte-finished mechanical keyboard. Inside the keycap, a tiny figure sits in a"
+      },
+      "category": "3d",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "A hyper-realistic isometric 3D render of a miniature computer setup inside a translucent mechanical keyboard keycap, specifically placed on the ESC key of a real matte-finished mechanical keyboard. Inside the keycap, a tiny figure sits in a modern ergonomic chair, wearing a cozy textured hoodie, working at a glowing ultra-realistic computer screen. The environment is packed with lifelike miniature tech accessories: real-material desk lamps, monitors with reflections, tiny speaker grills, tangled cables, and ceramic mugs. The base of the scene is made of soil, rocks, and moss, with photorealistic textures and imperfections. The lighting inside the cap mimics natural morning sun, casting soft shadows and warm tones, while the outside has cold ambient reflections from the surrounding keyboard. The word “ESC” is subtly etched onto the top of the translucent keycap with a faint frosted glass effect — just barely visible depending on the angle. The surrounding keyboard keys like F1, Q, Shift, and CTRL are crisp, textured, and photorealistically lit. Shot as if taken with a high-end mobile phone camera, with shallow depth of field, perfect white balance, and cinematic detail.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/egeberkina/status/1911368319212408926",
+        "license": "CC BY 4.0",
+        "author": "egeberkina"
+      },
+      "author": "egeberkina",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/47/example_esc_keycap_diorama.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-46",
+      "title": {
+        "en": "Happy Capsule Creation"
+      },
+      "summary": {
+        "en": "Title (large text): Fast-Acting Happiness Capsule\nA capsule pill with a green top in Starbucks green and a transparent bottom, printed with the Starbucks logo. Inside the capsule are numerous coffee beans.\nDescription (small text): Take whe"
+      },
+      "category": "illustration",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "Title (large text): Fast-Acting Happiness Capsule\nA capsule pill with a green top in Starbucks green and a transparent bottom, printed with the Starbucks logo. Inside the capsule are numerous coffee beans.\nDescription (small text): Take when feeling sad or down. Three times a day, two capsules per dose.\nBuy button: Same color as the capsule.\nBelow the button, display the price: $9.\nPlease follow medical advice and purchase as needed.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/ZHO_ZHO_ZHO/status/1911724629460455896",
+        "license": "CC BY 4.0",
+        "author": "ZHO_ZHO_ZHO"
+      },
+      "author": "ZHO_ZHO_ZHO",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/46/example_happy_capsule.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-45",
+      "title": {
+        "en": "3D Chibi-style University Anthropomorphic Mascot"
+      },
+      "summary": {
+        "en": "Create a personified 3D chibi-style anime girl character representing {Northwestern Polytechnical University}, embodying the school’s distinctive strengths in {aeronautics, astronautics, and marine engineering}."
+      },
+      "category": "3d",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "Create a personified 3D chibi-style anime girl character representing {Northwestern Polytechnical University}, embodying the school’s distinctive strengths in {aeronautics, astronautics, and marine engineering}.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/dotey/status/1911988003729203648",
+        "license": "CC BY 4.0",
+        "author": "dotey"
+      },
+      "author": "dotey",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/45/example_university_mascot_npu.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-44",
+      "title": {
+        "en": "RPG-Style Character Card Creation"
+      },
+      "summary": {
+        "en": "Create a digital character card in RPG collectible style.\nThe subject is a {Programmer}, standing confidently with tools or symbols relevant to their job.\nRender it in 3D cartoon style, soft lighting, vivid personality.\nInclude skill bars o"
+      },
+      "category": "3d",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "Create a digital character card in RPG collectible style.\nThe subject is a {Programmer}, standing confidently with tools or symbols relevant to their job.\nRender it in 3D cartoon style, soft lighting, vivid personality.\nInclude skill bars or stats like [Skill1 +x], [Skill2 +x, e.g., Creativity +10, UI/UX +8].\nAdd a title banner on top and a nameplate on the bottom.\nFrame the card with clean edges like a real figure box.\nMake the background fit the profession's theme.\nColors: warm highlights, profession-matching hues.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/berryxia_ai/status/1911334046724165905",
+        "license": "CC BY 4.0",
+        "author": "berryxia_ai"
+      },
+      "author": "berryxia_ai",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/44/example_rpg_card_designer.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-43",
+      "title": {
+        "en": "Cute Chibi Matryoshka Dolls (Girl with a Pearl Earring)"
+      },
+      "summary": {
+        "en": "Transform the person in the image into a set of cute chibi-style Russian nesting dolls (🪆), with a total of five dolls arranged from largest to smallest. Place them on an elegant wooden table. Horizontal aspect ratio: 3:2."
+      },
+      "category": "illustration",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "Transform the person in the image into a set of cute chibi-style Russian nesting dolls (🪆), with a total of five dolls arranged from largest to smallest. Place them on an elegant wooden table. Horizontal aspect ratio: 3:2.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/ZHO_ZHO_ZHO/status/1911669883315818497",
+        "license": "CC BY 4.0",
+        "author": "ZHO_ZHO_ZHO"
+      },
+      "author": "ZHO_ZHO_ZHO",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/43/example_matryoshka_pearl_earring.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-42",
+      "title": {
+        "en": "3D Q-version Couple Snow Globe"
+      },
+      "summary": {
+        "en": "Transform the person in the attached image into a snow globe scene.\nOverall environment: The snow globe is placed on a tabletop by the window, with a blurred, warm-toned background. Sunlight passes through the globe, casting golden sparkles"
+      },
+      "category": "3d",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "Transform the person in the attached image into a snow globe scene.\nOverall environment: The snow globe is placed on a tabletop by the window, with a blurred, warm-toned background. Sunlight passes through the globe, casting golden sparkles that gently illuminate the surrounding darkness.\nInside the globe: The characters are in a cute chibi-style 3D design, gazing at each other with eyes full of love.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/balconychy/status/1909908568129655248",
+        "license": "CC BY 4.0",
+        "author": "balconychy"
+      },
+      "author": "balconychy",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/42/example_3d_q_snowglobe_couple.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-41",
+      "title": {
+        "en": "Miniature Three-dimensional Scene Presentation"
+      },
+      "summary": {
+        "en": "Miniature three-dimensional scene presentation using tilt-shift photography techniques, depicting a chibi-style version of the scene {Sun Wukong’s Three Battles with the White Bone Demon}"
+      },
+      "category": "photo",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "Miniature three-dimensional scene presentation using tilt-shift photography techniques, depicting a chibi-style version of the scene {Sun Wukong’s Three Battles with the White Bone Demon}",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/dotey/status/1911609122547449886",
+        "license": "CC BY 4.0",
+        "author": "dotey"
+      },
+      "author": "dotey",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/41/example_miniature_journey_west.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-40",
+      "title": {
+        "en": "Japanese-style Two-Panel Manga (Angry Girl President)"
+      },
+      "summary": {
+        "en": "Create a two-panel vertical manga in a cute Japanese anime style, theme: “The Daily Work Life of a Girl President.”\n\nCharacter Design:\nTransform the person in the uploaded image into a cute, moe-style anime girl while preserving all key det"
+      },
+      "category": "comic",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "Create a two-panel vertical manga in a cute Japanese anime style, theme: “The Daily Work Life of a Girl President.”\n\nCharacter Design:\nTransform the person in the uploaded image into a cute, moe-style anime girl while preserving all key details from the photo — including the outfit (a suit), hairstyle (bright golden-yellow), and facial features.\n\nPanel 1:\n- Expression: Pouting, disappointed, resting her cheek on one hand\n- Text box: “What do I dooo?! He won’t take my call! (；´д｀)”\n- Scene: Warm-toned office, with the U.S. flag in the background. On the desk: a pile of hamburgers and a vintage red rotary phone. The character is on the left side of the frame, the phone on the right.\n\nPanel 2:\n- Expression: Furious, face red with anger, gritting teeth\n- Action: Slams the desk hard, making the hamburgers jump\n- Speech bubble: “Hmph! Double the tariffs! Ignoring me is their loss! ( `д´ )”\n- Scene: Same office, now a complete mess\n\nAdditional Notes:\n- Use a cute, casual handwritten font for all text\n- Keep the composition full and expressive, with adequate space for dialogue and intentional white space\n- Aspect ratio: 2:3\n- The overall visual tone should be colorful and energetic, with a distinctly cartoony style",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/hellokaton/status/1910900979194646959",
+        "license": "CC BY 4.0",
+        "author": "hellokaton"
+      },
+      "author": "hellokaton",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/40/example_two_panel_manga_president.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-39",
+      "title": {
+        "en": "Fantasy Cartoon Illustration"
+      },
+      "summary": {
+        "en": "A cartoon-style character with a smiling computer monitor as its head, wearing gloves and boots, happily jumping through a glowing, blue, circular portal in a lush, fantasy forest landscape. The forest is detailed with large trees, mushroom"
+      },
+      "category": "illustration",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "A cartoon-style character with a smiling computer monitor as its head, wearing gloves and boots, happily jumping through a glowing, blue, circular portal in a lush, fantasy forest landscape. The forest is detailed with large trees, mushrooms, flowers, a serene river, floating islands, and an atmospheric starry night sky with multiple moons. Bright, vibrant colors with soft lighting, fantasy illustration style.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/dotey/status/1905103477879267823",
+        "license": "CC BY 4.0",
+        "author": "dotey"
+      },
+      "author": "dotey",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/39/example_fantasy_computer_head_portal.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-38",
+      "title": {
+        "en": "Hand-drawn Infographic Card"
+      },
+      "summary": {
+        "en": "Create a hand-drawn style infographic card in a 9:16 vertical format. The card should have a clear theme, with a beige or off-white paper-textured background. The overall design should reflect a simple, warm, and handmade aesthetic.\n\nAt the"
+      },
+      "category": "infographic",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "Create a hand-drawn style infographic card in a 9:16 vertical format. The card should have a clear theme, with a beige or off-white paper-textured background. The overall design should reflect a simple, warm, and handmade aesthetic.\n\nAt the top of the card, use large, eye-catching brush-style Chinese cursive calligraphy in red and black for the title, creating strong visual contrast. All text should be in Chinese cursive script. The layout should be divided into 2 to 4 clear sections, each conveying a core idea through concise and refined Chinese phrases. The calligraphy should maintain a fluid, rhythmic style that is both legible and artistically expressive. Leave appropriate blank space around the text.\n\nThe card should be accented with simple and fun hand-drawn illustrations or icons — such as figures or symbolic elements — to enhance visual appeal and spark thought or emotional resonance. The overall layout should emphasize visual balance and include ample whitespace, ensuring the design is clean, clear, and easy to read.\n\n“Building a personal brand (IP) is long-term compounding.\nKeep updating daily, and results will come — because 99% of people can’t keep it up!”",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/dotey/status/1907870919852179850",
+        "license": "CC BY 4.0",
+        "author": "dotey"
+      },
+      "author": "dotey",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/38/example_hand_drawn_infographic.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-37",
+      "title": {
+        "en": "Pastel Power 3D ADS"
+      },
+      "summary": {
+        "en": "a soft 3D cartoon-style sculpture of {{brand_product}}, made of smooth clay-like textures and vibrant pastel colors, placed in a minimalist isometric scene that complements the product’s nature, clean composition, gentle lighting, subtle sh"
+      },
+      "category": "3d",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "brand_product",
+          "label": {
+            "en": "brand product"
+          },
+          "default": ""
+        }
+      ],
+      "prompt": "a soft 3D cartoon-style sculpture of {{brand_product}}, made of smooth clay-like textures and vibrant pastel colors, placed in a minimalist isometric scene that complements the product’s nature, clean composition, gentle lighting, subtle shadows, with the product’s logo and a 3-word slogan displayed clearly below",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/aziz4ai/status/1925301120252924356",
+        "license": "CC BY 4.0",
+        "author": "aziz4ai"
+      },
+      "author": "aziz4ai",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/37/pastel_power_3d_ads.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-35",
+      "title": {
+        "en": "Fluffy Jack-o'-lantern (by [gizakdag](https://x.com/gizakdag"
+      },
+      "summary": {
+        "en": "Transform a simple flat vector icon of [🎃] into a soft, 3D fluffy object. The shape is fully covered in fur, with hyperrealistic hair texture and soft shadows. The object is centered on a clean, light gray background and floats gently in s"
+      },
+      "category": "3d",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "Transform a simple flat vector icon of [🎃] into a soft, 3D fluffy object. The shape is fully covered in fur, with hyperrealistic hair texture and soft shadows. The object is centered on a clean, light gray background and floats gently in space. The style is surreal, tactile, and modern, evoking a sense of comfort and playfulness. Studio lighting, high-resolution render.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://github.com/jamez-bondos/awesome-gpt4o-images",
+        "license": "CC BY 4.0",
+        "author": "Awesome GPT4o Images"
+      },
+      "author": "Awesome GPT4o Images",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/35/example_fluffy_pumpkin.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-34",
+      "title": {
+        "en": "Hand-drawn Infographic Card (Cognition)"
+      },
+      "summary": {
+        "en": "Create a hand-drawn style infographic card in vertical 9:16 ratio. The card should have a clear theme, with a beige or off-white paper-textured background. The overall design should convey a rustic, friendly, and handmade aesthetic.\n\nAt the"
+      },
+      "category": "infographic",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "Create a hand-drawn style infographic card in vertical 9:16 ratio. The card should have a clear theme, with a beige or off-white paper-textured background. The overall design should convey a rustic, friendly, and handmade aesthetic.\n\nAt the top of the card, feature a bold, eye-catching title in large Chinese cursive brush calligraphy using contrasting red and black colors. All text content should be in Chinese cursive script, and the layout should be divided into 2 to 4 clear sections. Each section expresses a core idea with brief and concise Chinese phrases. The cursive font should retain a smooth, rhythmic flow, remaining legible while carrying artistic appeal.\n\nThe card should include simple, playful hand-drawn illustrations or icons, such as figures or symbolic elements, to enhance visual interest and spark reader reflection or emotional resonance.\n\nThe overall layout should maintain visual balance, with ample white space reserved to ensure clarity, simplicity, and ease of reading and understanding.\n<h1><span style=\"color:red\">“Cognition”</span> defines your ceiling  \n<span style=\"color:red\">“Circle”</span> defines your opportunities</h1>  \n– You can’t earn money beyond your level of cognition,  \n– Nor encounter opportunities beyond your social circle.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/dotey/status/1907903480678985784",
+        "license": "CC BY 4.0",
+        "author": "dotey"
+      },
+      "author": "dotey",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/34/example_hand_drawn_infographic_cognition.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-33",
+      "title": {
+        "en": "Family Wedding Photo (Q-version)"
+      },
+      "summary": {
+        "en": "Transform the people in the photo into chibi-style 3D characters. The parents are dressed in Western wedding attire — the father in a formal suit, the mother in a wedding gown. The child is a beautiful flower girl holding a bouquet.\n\nThe ba"
+      },
+      "category": "3d",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "Transform the people in the photo into chibi-style 3D characters. The parents are dressed in Western wedding attire — the father in a formal suit, the mother in a wedding gown. The child is a beautiful flower girl holding a bouquet.\n\nThe background features a colorful floral arch.\nThe characters are in 3D chibi style, while the environment is photorealistic.\nThe entire scene is placed inside a photo frame.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/balconychy/status/1909426314643222595",
+        "license": "CC BY 4.0",
+        "author": "balconychy"
+      },
+      "author": "balconychy",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/33/example_family_wedding_photo_q.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-32",
+      "title": {
+        "en": "3D Papercraft Pop-up Book"
+      },
+      "summary": {
+        "en": "Multi-layered foldable paper sculpture pop-up book, placed on a desk, with a clean background highlighting the main subject. The book presents a 3D flip-book style, with a 2:3 vertical aspect ratio. The open pages display the scene of [Nezh"
+      },
+      "category": "3d",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "Multi-layered foldable paper sculpture pop-up book, placed on a desk, with a clean background highlighting the main subject. The book presents a 3D flip-book style, with a 2:3 vertical aspect ratio. The open pages display the scene of [Nezha Demon Child version battling Ao Bing]. All elements are finely foldable and assembled, showcasing a realistic and delicate texture of folded paper. The composition uniformly adopts a frontal perspective, with an overall dreamy and beautiful visual style, vibrant and gorgeous colors, full of a fantastical and lively story atmosphere.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/dotey/status/1923264349050675329",
+        "license": "CC BY 4.0",
+        "author": "dotey"
+      },
+      "author": "dotey",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/32/3d_papercraft_popup_book.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-30",
+      "title": {
+        "en": "35mm Film Style Flying Island"
+      },
+      "summary": {
+        "en": "35 mm photo of Moscow floating in the sky on a flying islands."
+      },
+      "category": "photo",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "35 mm photo of Moscow floating in the sky on a flying islands.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/dotey/status/1905020833451348283",
+        "license": "CC BY 4.0",
+        "author": "dotey"
+      },
+      "author": "dotey",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/30/example_35mm_moscow_flying_island.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-29",
+      "title": {
+        "en": "Famous Painting Character OOTD"
+      },
+      "summary": {
+        "en": "Generate a Q-style 3D C4D-rendered character based on the person in the photo, dressed in a fashion-forward “outfit of the day” (OOTD) inspired by a specific profession.\nProfession: Fashion Designer\n– Keep the original facial features and c"
+      },
+      "category": "3d",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "Generate a Q-style 3D C4D-rendered character based on the person in the photo, dressed in a fashion-forward “outfit of the day” (OOTD) inspired by a specific profession.\nProfession: Fashion Designer\n– Keep the original facial features and character pose\n– Stylize the character with a cute, long-legged chibi proportion\n– Outfit and accessories should reflect the profession, including trendy designer wear, glasses, sketchbook or tablet, and stylish shoes\n– Match the outfit with fashion accessories to complete the look\n– Use a solid background color that complements the character’s overall color palette (no gradients or textures)\n\nComposition: Aspect ratio: 9:16\nTop text: “OOTD”\nLeft side: the full-body chibi character wearing the complete outfit\nRight side: individual clothing items and accessories laid out separately, as if in a style breakdown",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/ZHO_ZHO_ZHO/status/1909892294217781714",
+        "license": "CC BY 4.0",
+        "author": "ZHO_ZHO_ZHO"
+      },
+      "author": "ZHO_ZHO_ZHO",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/29/example_pearl_earring_ootd.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-28",
+      "title": {
+        "en": "Flat Sticker Design"
+      },
+      "summary": {
+        "en": "Turn this photo into a chibi-style sticker illustration in a minimalist flat design.\n– Keep the character’s recognizable features\n– Use a cute, simplified aesthetic\n– The sticker should have a thick white border\n– The character should break"
+      },
+      "category": "sticker",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "Turn this photo into a chibi-style sticker illustration in a minimalist flat design.\n– Keep the character’s recognizable features\n– Use a cute, simplified aesthetic\n– The sticker should have a thick white border\n– The character should break out of the circular frame, adding a playful touch\n– The circular base should be a solid flat color (no 3D or gradients)\n– Background should be transparent\nThe overall style should be clean, modern, and visually appealing for use as a fun Q-version sticker.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/ZHO_ZHO_ZHO/status/1908044836953108490",
+        "license": "CC BY 4.0",
+        "author": "ZHO_ZHO_ZHO"
+      },
+      "author": "ZHO_ZHO_ZHO",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/28/example_flat_sticker_pearl_earring.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-27",
+      "title": {
+        "en": "Q-version Emoji Sticker Pack Creation"
+      },
+      "summary": {
+        "en": "Create a brand-new set of chibi-style stickers featuring the user as the main character, with six unique poses:\n  1.\tMaking a playful peace sign with both hands and winking.\n  2.\tTearful eyes and slightly trembling lips, showing a cute cryi"
+      },
+      "category": "sticker",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "Create a brand-new set of chibi-style stickers featuring the user as the main character, with six unique poses:\n  1.\tMaking a playful peace sign with both hands and winking.\n  2.\tTearful eyes and slightly trembling lips, showing a cute crying expression.\n  3.\tArms wide open in a warm, enthusiastic hug pose.\n  4.\tLying on their side asleep, resting on a tiny pillow with a sweet smile.\n  5.\tPointing forward with confidence, surrounded by shining visual effects.\n  6.\tBlowing a kiss, with heart symbols floating around.\nMaintain the chibi aesthetic:\n– Exaggerated, expressive big eyes\n– Soft facial lines\n– Playful, short black hairstyle\n– A white outfit with a bold neckline design\nBackground: Vibrant red with star or colorful confetti elements for decoration. Leave some clean white space around each sticker.\nAspect ratio: 9:16",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/dotey/status/1909800530739679488",
+        "license": "CC BY 4.0",
+        "author": "dotey"
+      },
+      "author": "dotey",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/27/example_chibi_emoji_pack.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-26",
+      "title": {
+        "en": "Famous Painting Character Cereal Ad"
+      },
+      "summary": {
+        "en": "“Master Oats”: Based on the visual features of the person in the uploaded photo, generate a custom oatmeal mix that reflects their personality traits — for example, using vegetables, fruits, yogurt, whole grains, etc.\n\nDesign a unique cerea"
+      },
+      "category": "3d",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "“Master Oats”: Based on the visual features of the person in the uploaded photo, generate a custom oatmeal mix that reflects their personality traits — for example, using vegetables, fruits, yogurt, whole grains, etc.\n\nDesign a unique cereal box and package aesthetic that aligns with this tailored mix.\n\nThen, create an advertising cover featuring the person as the mascot on the cereal box. The character should retain their recognizable features but be transformed into a cute chibi-style 3D figure with a C4D-quality rendering.\n\nThe oatmeal and packaging should be presented in a setting that matches the mood — such as a minimalist kitchen, a sleek supermarket display, or a clean design counter.\n\nThe process includes:\n– Character analysis and oat mix pairing\n– Cereal box concept and design\n– Display environment selection\n– Final image with mascot figure, packaging, and styled scene composition\n\nAll visuals should be balanced, modern, and appealing, reflecting a premium and fun oat brand identity.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/ZHO_ZHO_ZHO/status/1909542765857587310",
+        "license": "CC BY 4.0",
+        "author": "ZHO_ZHO_ZHO"
+      },
+      "author": "ZHO_ZHO_ZHO",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/26/example_master_oats_ad.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-25",
+      "title": {
+        "en": "Minimalist 3D Illustration"
+      },
+      "summary": {
+        "en": "Generate a toilet with the following JSON profile:\n{\n  \"art_style_profile\": {\n    \"style_name\": \"Minimalist 3D Illustration\",\n    \"visual_elements\": {\n      \"shape_language\": \"Rounded edges, smooth and soft forms with simplified geometry\","
+      },
+      "category": "3d",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "Generate a toilet with the following JSON profile:\n{\n  \"art_style_profile\": {\n    \"style_name\": \"Minimalist 3D Illustration\",\n    \"visual_elements\": {\n      \"shape_language\": \"Rounded edges, smooth and soft forms with simplified geometry\",\n      \"colors\": {\n        \"primary_palette\": [\"Soft beige, light gray, warm orange\"],\n        \"accent_colors\": [\"Warm orange for focal elements\"],\n        \"shading\": \"Soft gradients with smooth transitions, avoiding harsh shadows or highlights\"\n      },\n      \"lighting\": {\n        \"type\": \"Soft, diffused lighting\",\n        \"source_direction\": \"Above and slightly to the right\",\n        \"shadow_style\": \"Subtle and diffused, no sharp or high-contrast shadows\"\n      },\n      \"materials\": {\n        \"surface_texture\": \"Matte, smooth surfaces with subtle shading\",\n        \"reflectivity\": \"Low to none, avoiding glossiness\"\n      },\n      \"composition\": {\n        \"object_presentation\": \"Single, central object displayed in isolation with ample negative space\",\n        \"perspective\": \"Slightly angled, giving a three-dimensional feel without extreme depth\",\n        \"background\": \"Solid, muted color that complements the object without distraction\"\n      },\n      \"typography\": {\n        \"font_style\": \"Minimalistic, sans-serif\",\n        \"text_placement\": \"Bottom-left corner with small, subtle text\",\n        \"color\": \"Gray, low-contrast against the background\"\n      },\n      \"rendering_style\": {\n        \"technique\": \"3D render with simplified, low-poly aesthetics\",\n        \"detail_level\": \"Medium detail, focusing on form and color over texture or intricacy\"\n      }\n    },\n    \"purpose\": \"To create clean, aesthetically pleasing visuals that emphasize simplicity, approachability, and modernity.\"\n  }\n}",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/0xdlk/status/1906843247432929642",
+        "license": "CC BY 4.0",
+        "author": "0xdlk"
+      },
+      "author": "0xdlk",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/25/example_minimalist_3d_toilet.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-24",
+      "title": {
+        "en": "Funko Pop Figure Creation"
+      },
+      "summary": {
+        "en": "Transform the person in the photo into the style of a Funko Pop figure box, presented in isometric view.\nThe packaging is labeled with the title “JAMES BOND.”\nInside the box, display a chibi-style figure based on the person in the photo, al"
+      },
+      "category": "3d",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "Transform the person in the photo into the style of a Funko Pop figure box, presented in isometric view.\nThe packaging is labeled with the title “JAMES BOND.”\nInside the box, display a chibi-style figure based on the person in the photo, along with their essential accessories: a pistol, a wristwatch, a suit, and other signature items.\nNext to the box, show a realistic rendering of the actual figure outside the packaging, with detailed textures and lighting to achieve a lifelike product display.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/dotey/status/1909047283485671924",
+        "license": "CC BY 4.0",
+        "author": "dotey"
+      },
+      "author": "dotey",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/24/funko-pop-james-bond-figure-and-box.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-23",
+      "title": {
+        "en": "\"Titanic\" Pose Parody"
+      },
+      "summary": {
+        "en": "Transform the person in the attached image into a cute chibi-style 3D character.\nScene: On the pointed bow of a luxurious cruise ship.\nThe man stands behind the woman at the bow, holding her waist with both hands. The woman is wearing a dre"
+      },
+      "category": "3d",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "Transform the person in the attached image into a cute chibi-style 3D character.\nScene: On the pointed bow of a luxurious cruise ship.\nThe man stands behind the woman at the bow, holding her waist with both hands. The woman is wearing a dress, arms spread wide, facing the wind, with a joyful and liberated expression on her face—just like the iconic scene from Titanic.\nThe sky is painted in warm sunset tones, and the vast ocean stretches beneath the ship.\nOnly the characters should be in chibi 3D style; the rest of the environment should be realistic.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/balconychy/status/1909916265067557299",
+        "license": "CC BY 4.0",
+        "author": "balconychy"
+      },
+      "author": "balconychy",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/23/example_titanic_q_realistic.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-22",
+      "title": {
+        "en": "Xiaohongshu Cover Image"
+      },
+      "summary": {
+        "en": "Draw an image: Create a cover for a Xiaohongshu (RED) post.\n\nRequirements:\n– It must be visually compelling enough to attract user clicks.\n– Use bold, characterful fonts.\n– Vary font sizes to reflect the hierarchy of information; emphasize"
+      },
+      "category": "editorial",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "Draw an image: Create a cover for a Xiaohongshu (RED) post.\n\nRequirements:\n– It must be visually compelling enough to attract user clicks.\n– Use bold, characterful fonts.\n– Vary font sizes to reflect the hierarchy of information; emphasize the structure of the copy.\n– The main title should be at least twice the size of regular text.\n– Leave white space between text sections.\n– Only use bright accent colors to highlight key words and draw attention.\n– The background should feature an eye-catching pattern (such as paper texture, notebook, or a WeChat chat window—choose one).\n– Add appropriate icons or illustrations to enhance visual layers, but avoid visual clutter.\n\nCopy text:\nBREAKING: ChatGPT just got even better!\n– Superior multitasking ✨\n– Stronger coding ability 💪\n– Creativity off the charts 🎨\nTry it now!\n\nImage aspect ratio: 9:16",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/balconychy/status/1905507936526627078",
+        "license": "CC BY 4.0",
+        "author": "balconychy"
+      },
+      "author": "balconychy",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/22/example_notebook_promo.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-20",
+      "title": {
+        "en": "Action Figure and Real Person in the Same Frame"
+      },
+      "summary": {
+        "en": "In a casual, everyday style as if shot on a mobile phone, an anime figure of {{jackie_chan}} is placed on a desk, striking an exaggerated and cool pose, fully equipped. Simultaneously, the corresponding real-life person also appears in the"
+      },
+      "category": "illustration",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "jackie_chan",
+          "label": {
+            "en": "jackie chan"
+          },
+          "default": ""
+        }
+      ],
+      "prompt": "In a casual, everyday style as if shot on a mobile phone, an anime figure of {{jackie_chan}} is placed on a desk, striking an exaggerated and cool pose, fully equipped. Simultaneously, the corresponding real-life person also appears in the frame, striking a similar pose to the figure, creating an interesting visual contrast with the figure and the real person in the same frame. The overall composition is harmonious and natural, delivering a warm and vibrant, true-to-life visual experience.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/dotey/status/1920994118580183316",
+        "license": "CC BY 4.0",
+        "author": "dotey"
+      },
+      "author": "dotey",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/20/action_figure_and_real_person_in_frame.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-19",
+      "title": {
+        "en": "Country Diorama in a Toy Box"
+      },
+      "summary": {
+        "en": "An ultra-realistic top-down photograph of a 3D-printed diorama inside a beige cardboard box, with the lid being held open by two human hands. The interior of the box reveals a miniature landscape of {{country_name}}, featuring iconic landma"
+      },
+      "category": "3d",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "country_name",
+          "label": {
+            "en": "country name"
+          },
+          "default": ""
+        }
+      ],
+      "prompt": "An ultra-realistic top-down photograph of a 3D-printed diorama inside a beige cardboard box, with the lid being held open by two human hands. The interior of the box reveals a miniature landscape of {{country_name}}, featuring iconic landmarks, terrain, buildings, rivers, vegetation, and crowds of tiny, detailed human figures. The diorama is filled with vibrant, geographically appropriate elements, all crafted in a tactile, toy-like style using matte 3D-printed textures with visible layer lines. At the top, the inside of the box lid displays the phrase “{{country_name}}” in large, colorful, raised plastic letters—each letter in a different bright color. The lighting is warm and cinematic, highlighting the textures and shadows to evoke a sense of realism and charm, as if the viewer is opening a magical miniature version of the nation",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/TheRelianceAI/status/1925223613055017251",
+        "license": "CC BY 4.0",
+        "author": "TheRelianceAI"
+      },
+      "author": "TheRelianceAI",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/19/country_diorama_in_toy_box.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-17",
+      "title": {
+        "en": "Retro CRT Computer Boot Screen"
+      },
+      "summary": {
+        "en": "Retro CRT computer boot screen that resolves into ASCII-art of {{shape_or_logo}}"
+      },
+      "category": "illustration",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "shape_or_logo",
+          "label": {
+            "en": "shape or logo"
+          },
+          "default": ""
+        }
+      ],
+      "prompt": "Retro CRT computer boot screen that resolves into ASCII-art of {{shape_or_logo}}",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/Gdgtify/status/1925176250626159053",
+        "license": "CC BY 4.0",
+        "author": "Gdgtify"
+      },
+      "author": "Gdgtify",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/17/retro_crt_computer_boot_screen.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-16",
+      "title": {
+        "en": "Anime-style Badge"
+      },
+      "summary": {
+        "en": "Based on the person in the attachment, generate a photo of an anime-style badge. Requirements:\nMaterial: Tassel\nShape: Circular\nMain subject: A hand holding the badge"
+      },
+      "category": "photo",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "Based on the person in the attachment, generate a photo of an anime-style badge. Requirements:\nMaterial: Tassel\nShape: Circular\nMain subject: A hand holding the badge",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/Alittlefatwhale/status/1922512847030124905",
+        "license": "CC BY 4.0",
+        "author": "Alittlefatwhale"
+      },
+      "author": "Alittlefatwhale",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/16/anime_style_badge.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-15",
+      "title": {
+        "en": "Satirical Poster Generation"
+      },
+      "summary": {
+        "en": "Satirical Poster Text (English):\nGPT-4o is taking over.\nForget working in image AI\nmaybe it’s time to deliver takeout instead."
+      },
+      "category": "editorial",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "Satirical Poster Text (English):\nGPT-4o is taking over.\nForget working in image AI\nmaybe it’s time to deliver takeout instead.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/ZHO_ZHO_ZHO/status/1905287637084274742",
+        "license": "CC BY 4.0",
+        "author": "ZHO_ZHO_ZHO"
+      },
+      "author": "ZHO_ZHO_ZHO",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/15/example_gpt_involution_poster.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-13",
+      "title": {
+        "en": "Photo to 3D Q-version Style"
+      },
+      "summary": {
+        "en": "Transform the characters in the scene into 3D chibi-style figures, while keeping the original scene layout and their clothing exactly the same."
+      },
+      "category": "3d",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "Transform the characters in the scene into 3D chibi-style figures, while keeping the original scene layout and their clothing exactly the same.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/dotey/status/1908194518345678865",
+        "license": "CC BY 4.0",
+        "author": "dotey"
+      },
+      "author": "dotey",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/13/example_photo_to_3d_q.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-12",
+      "title": {
+        "en": "3D Couple Jewelry Box Figurine"
+      },
+      "summary": {
+        "en": "Create a finely crafted, adorably charming 3D-rendered collectible figure based on the subjects in the photo, displayed inside a pastel-toned, warm and romantic presentation box. The box is designed in a soft cream color with gentle gold ac"
+      },
+      "category": "3d",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "Create a finely crafted, adorably charming 3D-rendered collectible figure based on the subjects in the photo, displayed inside a pastel-toned, warm and romantic presentation box. The box is designed in a soft cream color with gentle gold accents, resembling an elegant portable jewelry case.\n\nWhen opened, the box reveals a heartwarming romantic scene: two chibi-style characters gazing sweetly at each other. The lid is engraved with the words “FOREVER TOGETHER,” surrounded by delicate star and heart motifs.\n\nInside the box stands the female from the photo, holding a small bouquet of white flowers. Beside her is her partner, the male from the photo. Both characters have large, expressive, sparkling eyes and soft, warm smiles that radiate affection and charm.\n\nBehind them is a round window, through which a sunny skyline of a traditional Chinese town can be seen, along with gently drifting clouds. The interior is softly lit with warm ambient lighting, and petals float in the background to enhance the atmosphere.\n\nThe overall color scheme of both the display box and the characters is elegant and harmonious, creating a luxurious and dreamlike miniature keepsake.\n\nAspect ratio: 9:16",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/dotey/status/1909332895115714835",
+        "license": "CC BY 4.0",
+        "author": "dotey"
+      },
+      "author": "dotey",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/12/example_3d_collectible_couple_box.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-11",
+      "title": {
+        "en": "PS2 Game Cover (GTA x Shrek)"
+      },
+      "summary": {
+        "en": "Can you create a PS2 video game case of \"Grand Theft Auto: Far Far Away\" a GTA based in the Shrek Universe."
+      },
+      "category": "editorial",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "Can you create a PS2 video game case of \"Grand Theft Auto: Far Far Away\" a GTA based in the Shrek Universe.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/dotey/status/1904978767090524372",
+        "license": "CC BY 4.0",
+        "author": "dotey"
+      },
+      "author": "dotey",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/11/example_ps2_gta_shrek.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-10",
+      "title": {
+        "en": "Satirical Cartoon Generation"
+      },
+      "summary": {
+        "en": "An illustration in satirical comic style, rendered in a vintage American comic aesthetic. The background features a multi-tiered shelf stocked entirely with identical red baseball caps. The caps have a bold slogan on the front: “MAKE AMERIC"
+      },
+      "category": "comic",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "An illustration in satirical comic style, rendered in a vintage American comic aesthetic. The background features a multi-tiered shelf stocked entirely with identical red baseball caps. The caps have a bold slogan on the front: “MAKE AMERICA GREAT AGAIN,” while a white side tag on each reads “MADE IN CHINA.” The composition uses a close-up perspective focusing on one specific red cap.\nAt the bottom of the image, a price label is shown: the original price “$50.00” is crossed out with a thick black X and replaced with “$77.00.” The overall color palette uses nostalgic ochre and deep red tones, with shading that mimics the textured print style of 1990s retro comics.\nThe composition is exaggerated and satirical, carrying a strong critique of political consumerism.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/dotey/status/1910514811756065159",
+        "license": "CC BY 4.0",
+        "author": "dotey"
+      },
+      "author": "dotey",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/10/example_maga_hat_cartoon.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-7",
+      "title": {
+        "en": "Personalized Room Design"
+      },
+      "summary": {
+        "en": "Design a cozy bedroom in a cute 3D style with C4D-quality rendering, presented in an isometric view. The room includes a bed, bookshelf, sofa, green plants, a computer desk, and a computer setup. A framed painting hangs on the wall. Outside"
+      },
+      "category": "3d",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "Design a cozy bedroom in a cute 3D style with C4D-quality rendering, presented in an isometric view. The room includes a bed, bookshelf, sofa, green plants, a computer desk, and a computer setup. A framed painting hangs on the wall. Outside the window, a nighttime cityscape is visible with glowing buildings and a dark sky. All furniture and objects should have a soft, rounded, stylized design to match the cute 3D aesthetic. Lighting should be warm and inviting, creating a comfortable nighttime indoor atmosphere.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/ZHO_ZHO_ZHO/status/1910698005193515370",
+        "license": "CC BY 4.0",
+        "author": "ZHO_ZHO_ZHO"
+      },
+      "author": "ZHO_ZHO_ZHO",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/7/example_personalized_room.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-6",
+      "title": {
+        "en": "Character Stepping Through Portal"
+      },
+      "summary": {
+        "en": "A 3D chibi-style version of the person in the photo is stepping through a glowing portal, reaching out and holding the viewer’s hand. As the character pulls the viewer forward, they turn back with a dynamic glance, inviting the viewer into"
+      },
+      "category": "3d",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "A 3D chibi-style version of the person in the photo is stepping through a glowing portal, reaching out and holding the viewer’s hand. As the character pulls the viewer forward, they turn back with a dynamic glance, inviting the viewer into their world.\nBehind the portal is the viewer’s real-life environment: a typical programmer’s study with a desk, monitor, and laptop, rendered in realistic detail. Inside the portal lies the character’s 3D chibi world, inspired by the photo, with a cool blue color scheme that sharply contrasts with the real-world surroundings.\nThe portal itself is a perfectly elliptical frame glowing with mysterious blue and purple light, positioned at the center of the image as a gateway between the two worlds.\nThe scene is captured from a third-person perspective, clearly showing the viewer’s hand being pulled into the character’s world. Use a 2:3 aspect ratio.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/dotey/status/1908910838636765204",
+        "license": "CC BY 4.0",
+        "author": "dotey"
+      },
+      "author": "dotey",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/6/example_portal_crossing_handhold.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-4",
+      "title": {
+        "en": "3D Chibi Chinese Wedding Scene"
+      },
+      "summary": {
+        "zh": "Transform the two people in the photo into chibi-style 3D cartoon characters, dressed in traditional Chinese wedding attire. The overall theme is a festive red Chinese-style wedding. The background features a decorative “囍” (double happines"
+      },
+      "category": "3d",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "Transform the two people in the photo into chibi-style 3D cartoon characters, dressed in traditional Chinese wedding attire. The overall theme is a festive red Chinese-style wedding. The background features a decorative “囍” (double happiness) paper-cut pattern in a classic folk style. \nClothing (realistic texture, traditional details):\nMale: Wearing a red changpao and magua (traditional robe and jacket) embroidered with golden dragon motifs, symbolizing nobility and grandeur. A large red flower is tied on his chest, representing celebration and good fortune.\nFemale: Dressed in a red xiuhe wedding gown adorned with exquisite golden floral and phoenix embroidery, showcasing elegance and luxury. She wears delicate floral hair ornaments to enhance her gentle and graceful appearance.\nHeadwear:\nMale: A traditional red zhuangyuan (scholar) hat with golden patterns and a refined golden ornament at the top, exuding classic scholarly dignity.\nFemale: A phoenix crown adorned with a central red flower, gold 3D decorative elements, and hanging tassels—luxurious and full of classical charm.\nThis image should reflect the joy and blessing of a traditional Chinese wedding, with realistic textures for costumes and accessories, combined with stylized 3D chibi characters.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/balconychy/status/1909418699150237917",
+        "license": "CC BY 4.0",
+        "author": "balconychy"
+      },
+      "author": "balconychy",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/4/example_q_chinese_wedding.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-3",
+      "title": {
+        "en": "Retro Style Promotional Poster"
+      },
+      "summary": {
+        "en": "A retro-style promotional poster emphasizing bold Chinese text. The background features a red-and-yellow radial burst pattern. In the center of the composition is a beautiful young woman illustrated in a refined vintage art style—she smiles"
+      },
+      "category": "editorial",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "A retro-style promotional poster emphasizing bold Chinese text. The background features a red-and-yellow radial burst pattern. In the center of the composition is a beautiful young woman illustrated in a refined vintage art style—she smiles warmly with a graceful, approachable presence. The poster advertises GPT’s latest AI image generation service with key slogans in Chinese, such as: “Shocking price: 9.9 per image”, “Supports all scenes, image blending, partial redrawing”, “3 revisions per image”, and “Direct AI output with no need for manual edits”. At the bottom, prominently display the call-to-action: “If you’re interested, click ‘I want this’ in the bottom-right corner”. Illustrate a hand pressing a button in the bottom-right, and place the OpenAI logo in the bottom-left.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/dotey/status/1905251524248248650",
+        "license": "CC BY 4.0",
+        "author": "dotey"
+      },
+      "author": "dotey",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/3/example_vintage_poster.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-2",
+      "title": {
+        "en": "3D Polaroid Breakout Effect"
+      },
+      "summary": {
+        "en": "Convert the character in the scene into a 3D chibi-style figure, placed inside a Polaroid photo. The photo paper is being held by a human hand. The character is stepping out of the Polaroid frame, creating a visual effect of breaking throug"
+      },
+      "category": "3d",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "Convert the character in the scene into a 3D chibi-style figure, placed inside a Polaroid photo. The photo paper is being held by a human hand. The character is stepping out of the Polaroid frame, creating a visual effect of breaking through the two-dimensional photo border and entering the real-world 3D space.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/dotey/status/1908238003169903060",
+        "license": "CC BY 4.0",
+        "author": "dotey"
+      },
+      "author": "dotey",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/2/example_polaroid_breakout.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    }
+  ]
+}
