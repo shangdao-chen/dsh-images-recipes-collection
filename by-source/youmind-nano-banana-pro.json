@@ -4,7 +4,7 @@
     "zh": "YouMind Nano Banana Pro",
     "en": "YouMind Nano Banana Pro"
   },
-  "updatedAt": "2026-12-01T10:17:23.550Z",
+  "updatedAt": "2026-12-01T10:20:22.481Z",
   "recipes": [
     {
       "id": "ymn-bc421cca0e220342",
@@ -415,7 +415,7 @@
       "summary": {
         "zh": "一个用于生成写实照片的详细提示词，描绘了一位女性在日落时分的海边观景台回眸的场景，并使用参考图片以保持面部和服装的一致性。该推文对比了 ChatGPT、Muse、Seedream 和 Gemini (Nano Banana 2) 的输出结果。"
       },
-      "category": "sticker",
+      "category": "photo",
       "tags": [
         "nano-banana-pro",
         "个人资料 / 头像",
@@ -538,7 +538,7 @@
       "summary": {
         "zh": "一份详细的图生图提示词，对比 ChatGPT、Gemini（Nano Banana）和 Seedream。该提示词要求模型在办公室场景中，为用户的面部添加搞笑表情，并呈现其紧贴玻璃的效果。"
       },
-      "category": "sticker",
+      "category": "photo",
       "tags": [
         "nano-banana-pro",
         "个人资料 / 头像",
@@ -784,7 +784,7 @@
       "summary": {
         "zh": "一张趣味十足的特写人像提示词，展示一位女子将带有糖粒的巧克力甜甜圈遮住一只眼睛，并在四个不同的 AI 图像模型中进行对比分享。"
       },
-      "category": "sticker",
+      "category": "photo",
       "tags": [
         "nano-banana-pro",
         "个人资料 / 头像",
@@ -907,7 +907,7 @@
       "summary": {
         "zh": "用于生成逼真街头快照的详细提示词，画面中一位女士牵着玩具贵宾犬自拍。该提示词明确了拍摄角度、光线及服装细节，并要求提供面部和穿搭的参考图片。"
       },
-      "category": "sticker",
+      "category": "photo",
       "tags": [
         "nano-banana-pro",
         "个人资料 / 头像",
@@ -948,7 +948,7 @@
       "summary": {
         "zh": "一个详细的提示词，用于生成穿着校服的女孩的写实肖像，旨在利用上传的面部照片作为参考，同时保持特定的光线和构图细节。"
       },
-      "category": "sticker",
+      "category": "photo",
       "tags": [
         "nano-banana-pro",
         "个人资料 / 头像",
@@ -2055,7 +2055,7 @@
       "summary": {
         "zh": "一个结构化的文本提示词，用于生成一张 1990 年代黑色动作风格的人像照片，画面中一位健美的金发女性在工业环境中持枪瞄准。"
       },
-      "category": "sticker",
+      "category": "photo",
       "tags": [
         "nano-banana-pro",
         "youtube 缩略图",
@@ -2383,7 +2383,7 @@
       "summary": {
         "zh": "一个全面的图像转换提示词，用于创建超逼真的摄影棚级特写肖像，并能精确控制面部特征和光影效果。"
       },
-      "category": "sticker",
+      "category": "photo",
       "tags": [
         "nano-banana-pro",
         "youtube 缩略图",
@@ -4269,7 +4269,7 @@
       "summary": {
         "zh": "一份详细的提示词，用于使用 Nano Banana Pro (GPT Image 2) 生成身着红色时尚服饰的女性逼真影棚肖像，重点在于光影、姿态和质感。"
       },
-      "category": "sticker",
+      "category": "product",
       "tags": [
         "nano-banana-pro",
         "电商主图",
@@ -5048,7 +5048,7 @@
       "summary": {
         "zh": "一个融合了经典绘画写实主义与精致电影感角色插画的高级概念艺术设计提示词。"
       },
-      "category": "sticker",
+      "category": "handdrawn",
       "tags": [
         "nano-banana-pro",
         "游戏素材",

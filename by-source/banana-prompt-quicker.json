@@ -4,7 +4,7 @@
     "zh": "Banana Prompt Quicker",
     "en": "Banana Prompt Quicker"
   },
-  "updatedAt": "2026-12-01T10:17:23.550Z",
+  "updatedAt": "2026-12-01T10:20:22.481Z",
   "recipes": [
     {
       "id": "bnq-c52427c7a1ca20a8",
@@ -586,7 +586,7 @@
       "summary": {
         "zh": "保持上传图片中人物的面部特征完全一致。\n风格：一张使用柯达Portra 400胶片拍摄的电影感、情绪化人像。\n场景：黄金时段（日落时分）的城市街边咖啡馆窗边。温暖、怀旧的光线打在脸的一侧。\n氛围：应用微妙的胶片颗粒和柔焦，营造出梦幻、有故事感的氛围。\n动作：主体略微移开视线，不看镜头，手持咖啡杯，表情轻松、自然。\n细节：高画质，有景深，背景是散景的城市灯光。"
       },
-      "category": "sticker",
+      "category": "photo",
       "tags": [
         "生活",
         "滤镜",
@@ -719,7 +719,7 @@
       "summary": {
         "zh": "将输入图像中人物的服装替换为参考图像中显示的目标服装。保持人物的姿势、面部表情、背景和整体真实感不变。让新服装看起来自然、合身，并与光线和阴影保持一致。不要改变人物的身份或环境——只改变衣服"
       },
-      "category": "sticker",
+      "category": "illustration",
       "tags": [
         "生活",
         "穿搭",
@@ -746,7 +746,7 @@
       "summary": {
         "zh": "请仔细分析我提供的照片。你的任务是为照片中的主要人物更换一个新的发型，同时必须严格遵守以下规则：\n1.  **身份保持**：必须完整保留人物的面部特征、五官、皮肤纹理和表情，确保看起来是同一个人。\n2.  **背景不变**：人物所处的背景、环境和光线条件必须保持原样，不做任何改动。\n3.  **身体姿态不变**：人物的头部姿态、身体姿势和穿着的衣物必须保持不变。\n4.  **无缝融合**：新的发型需要根据人物的头型、脸型和现场光照进行智能调整，确保发丝的质感、光泽和阴影都与原"
       },
-      "category": "sticker",
+      "category": "photo",
       "tags": [
         "生活",
         "穿搭",
@@ -1385,7 +1385,7 @@
       "summary": {
         "zh": "使用图1中的人物设计一个爆款视频缩略图。\n面部一致性：保持人物的面部特征与图1完全相同，但将他们的表情改为兴奋和惊讶。\n动作：将人物摆在左侧，用手指指向画面的右侧。\n主体：在右侧放置一张高质量的[美味的牛油果吐司]图片。\n图形：添加一个粗大的黄色箭头，连接人物的手指和吐司。\n文字：在中间叠加巨大的波普风格文字：'3分钟搞定!'。使用粗白色轮廓和投影。\n背景：一个模糊、明亮的厨房背景。高饱和度和对比度。"
       },
-      "category": "sticker",
+      "category": "editorial",
       "tags": [
         "工作",
         "封面",
@@ -1572,7 +1572,7 @@
       "summary": {
         "zh": "将上传照片中的人物变成一个可爱的3D泡泡玛特（Pop Mart）风格的盲盒角色。\n相似度：保持关键特征可识别：[发色、眼镜、发型]。\n风格：C4D渲染，环境光遮蔽渲染，可爱的Q版，柔和的影棚灯光，柔和的色彩。\n背景：一个简单、纯色的哑光背景（例如，柔和的蓝色）。\n细节：角色应具有光滑的塑料玩具质感，并带有轻微的光泽。面朝前方，表情友好。"
       },
-      "category": "sticker",
+      "category": "3d",
       "tags": [
         "生活",
         "头像",
@@ -1782,7 +1782,7 @@
       "summary": {
         "zh": "横图，创作如图人物的A-pose设计图（不要照搬图中的动作），米白色底。\n有种初期设计的感觉。\n有各个部位拆分。\n要表情差分，多角度表情\n物品拆分，细节特写。\n并且使用手写体文字进行标注说明，最好使用中文。\n角色：保持好角色本体的现有特征，例如脸型、发色、身材等归属于人体特征的内容\n着装、图片的构成务必按照以下要求：\n以下是对人物着装细节的提取以及图片各部分\n二、 图片各部分内容详解\n整张设计图被清晰地划分为四个主要区域：\n左侧区域：三视图展示\n中上区域：各个部位拆分\n中下区"
       },
-      "category": "sticker",
+      "category": "illustration",
       "tags": [
         "有趣",
         "linuxdo@thesmallhancat"
@@ -1912,7 +1912,7 @@
       "summary": {
         "zh": "一个电影般的汽车摄影棚拍摄我，保持我的真实面部不变。场景由三个视角组成：1. 上方面板：内部特写：我坐在车内，穿着合身的黑色 polo 衫，在侧视镜反射中显示。我的面部严肃而专注，目光坚定向前。角度仅捕捉侧视图轮廓，干净地框在镜子中，强调强度和精确性。2. 中间面板：我自信地站在光滑的黑色福特野马旁边。我的姿势放松但强壮：双臂交叉在胸前，左腿直立，右腿膝盖略弯，脚随意靠在车上。目光略微偏离相机，表情平静而自信。穿着合身的黑色 polo 衫，带有微妙细节，修身灰色牛仔裤，干净剪"
       },
-      "category": "sticker",
+      "category": "photo",
       "tags": [
         "生活",
         "@songguoxiansen"
@@ -2224,7 +2224,7 @@
       "summary": {
         "zh": "图一人物参考/换成图二人物的表情"
       },
-      "category": "sticker",
+      "category": "illustration",
       "tags": [
         "工作",
         "@zho_zho_zho"
@@ -2410,7 +2410,7 @@
       "summary": {
         "zh": "基于参考图像人物。三张图垂直排列，呈连续性肖像摄影的视觉叙事。环境是温暖、生活化的宜家风室内空间，背景有厨房、灯饰与家居物件，带有日常感与柔和自然光的氛围。光线从侧前方照射，亮度柔和，使皮肤质感呈现出细腻、自然的光泽。\n整体色调偏冷白色，营造出轻快、清新且柔软的情绪。\n人物姿态与表情变化\n三张图记录了同一个人物在不同瞬间的表情变化，整体呈现：\n1.第一张：表情略带可爱与调皮，冲镜头飞吻。肩膀自然放松，呈正面角度。\n2.第二张：人物略侧身，头微微倾斜，眼神柔软而带有轻微情绪暗示"
       },
-      "category": "sticker",
+      "category": "3d",
       "tags": [
         "生活",
         "@zho_zho_zho"
@@ -2462,7 +2462,7 @@
       "summary": {
         "zh": "创建一个照片现实场景，一个男人在明亮热带海滩上的吊床上放松。使用上传照片替换男人，保持相同的姿势、角度、照明和心情。\n主体\n创建一个照片现实场景，一个男人在明亮热带海滩上的吊床上放松。使用上传照片替换男人，保持相同的姿势、角度、照明和心情。\n主体\n一个男人向后躺在由米色绳索编织的吊床上，吊床侧边有长穗。他休息时双手放在头后。他穿着带有绿色和黄色棕榈印花的浅热带衬衫、卡其短裤、深圆太阳镜和浅草帽。他的腿伸出，脚放在吊床内。\n构图\n从低眼水平角度拍摄的宽镜头。男人坐在中心。吊床对"
       },
-      "category": "sticker",
+      "category": "photo",
       "tags": [
         "生活",
         "@nanobanana_labs"
@@ -2514,7 +2514,7 @@
       "summary": {
         "zh": "生成一个照片现实街头风格肖像，上传的男人从中跨步捕捉，同时走过安静的城市人行横道在高端住宅区。相机以全身、眼水平镜头框住他，从正面略微角度。他看起来放松，平静的表情，一只手轻轻调整头发。\n主体与服装\n男人穿着长驼棕色羊毛大衣，带有可见纹理。大衣下，他穿着奶油或米白色针织毛衣和匹配直剪针织裤子，随着行走自然移动。他携带一个棕色皮革斜挎包，放在臀部附近。他的鞋子是干净白色运动鞋。他的头发自然造型，随着行走运动略微移动。\n动作与姿势\n他从中步捕捉，向前走。他的姿势直立但轻松。一只手"
       },
-      "category": "sticker",
+      "category": "photo",
       "tags": [
         "生活",
         "@nanobanana_labs"
@@ -2566,7 +2566,7 @@
       "summary": {
         "zh": "一个坦率的街头肖像，上传参考图像中附带的男人（保持参考图像中人物的面部100%准确）穿着复杂、彩色拼布夹克，图案黄色、红色、蓝色和橙色，上面是深色绗缝背心和灰色羊毛高领毛衣。他直视镜头，带有严肃表情。背景有雪覆盖地面和远处山脉在晴朗天空下。照明明亮且自然，暗示日光。颜色丰富且温暖。"
       },
-      "category": "sticker",
+      "category": "illustration",
       "tags": [
         "生活",
         "@nanobanana_labs"
@@ -2618,7 +2618,7 @@
       "summary": {
         "zh": "一个肖像照片，上传参考图像中附带的男人（保持参考图像中人物的面部100%准确），保持他的自然面部特征、面部形状、胡须风格、眉毛、眼睛、鼻子，以及参考中的确切拍摄角度。他不戴手套。\n场景与动作：\n男人半蹲并向下倾斜在高耸松树森林中间。他的右手向下扫，开着，并指向镜头。镜头从极端低角度（虫眼视图）拍摄，强调男人的身形和树木的巨大高度。稠密松树树冠形成戏剧性垂直线图案向上引导，从这个视角似乎包围男人，树木之间可见明亮蓝天补丁。\n服装：\n他穿着军绿色夹克，上面是纯浅灰T恤，和橄榄绿色"
       },
-      "category": "sticker",
+      "category": "photo",
       "tags": [
         "生活",
         "@nanobanana_labs"
@@ -2644,7 +2644,7 @@
       "summary": {
         "zh": "上传参考图像中附带的男人（保持参考图像中人物的面部100%准确）在巴西里约热内卢的救世主基督雕像前微笑摆姿势。他靠在石头栏杆上，双臂轻轻交叉，表情宁静。他穿着带有热带叶印花的黄色衬衫。左腕有一个银色智能手表，脖子上一个精致银项链，带有圆形吊坠。设置阳光明媚且明亮，充满活力、无云蓝天。在背景中，突出的救世主基督张开手臂，在科科瓦多山顶。下面，糖面包山和里约热内卢的山区城市景观部分可见，略微失焦。游客在背景中行走，添加现实且自然触感。照明是自然中午光，温暖且柔和色调增强他的皮肤和"
       },
-      "category": "sticker",
+      "category": "illustration",
       "tags": [
         "生活",
         "@nanobanana_labs"
@@ -2670,7 +2670,7 @@
       "summary": {
         "zh": "一个超现实电影肖像，参考图像中的人（保持脸100%准确，相同表情、皮肤色调和比例）。人在晴朗蓝天下跪在严酷沙漠环境中。他们的身体覆盖干尘和沙子，穿着磨损部落风格服装，由撕裂织物、绳子和粗糙层组成，看起来阳光暴晒且风化。编织头发带有松散缕落在脸周围，大胆深蓝战争颜料条纹跨眼睛和额头。\n两个人身后坐着两只狮子——一只成年雄狮带有厚金色鬃毛，一只年轻狮子幼崽。两只狮子平静但警惕表情直视镜头。它们的毛有温暖沙色调匹配沙漠光。柔和阴影在干燥裂缝地面上形成在它们身体下。\n一个大型漂白动物"
       },
-      "category": "sticker",
+      "category": "illustration",
       "tags": [
         "生活",
         "@nanobanana_labs"
@@ -2696,7 +2696,7 @@
       "summary": {
         "zh": "一个时尚和生活方式照片，带有粗犷、冒险美学，捕捉一个男性人物随意坐在定制摩托车旁边。主体坐在粗糙地面上，重重靠在自行车后轮和框架上，双腿伸展，手臂放松。他的目光指向侧面，走出框架，传达沉思且疲惫但满足冒险的表情。他的手显示污垢和油渍，略微紧握，摆弄他的戒指。\n他穿着单色、实用服装在深色调：合身黑色罗纹背心，敞开黑色帆布无袖夹克（背心），肩部有褪色补丁，深色、粗糙工装裤膝部尘土飞扬。一副复古飞行员太阳镜挂在脖子上皮绳。\n添加他的外观：脖子周围，部分塞在背心下，是磨损银圣克里斯托"
       },
-      "category": "sticker",
+      "category": "photo",
       "tags": [
         "生活",
         "@nanobanana_labs"
@@ -2774,7 +2774,7 @@
       "summary": {
         "zh": "一张模糊、高颗粒的快照，在东京地铁楼梯间拍摄，充满运动、湿度和原始的城市能量。空气感觉厚重且荧光，头顶管灯投射出冷绿蓝色的色调。胶片颗粒、色差和镜头畸变增加了触觉的混乱感——一个瞬间悬挂在中途奔跑中。\n\n在中心，一个年轻女子穿着系结的白衬衫和短格子裙，被捕捉在中途台阶上。她的运动模糊，裙子微微张开，头发被运动扫过。焦点在彼女和背景之间漂移，给镜头一种梦幻的迷失感，仿佛通过记忆或肾上腺素看到的。\n\n她的表情将整个框架连在一起——眼睛睁开，嘴唇微微分开，脸颊潮红，仿佛在警觉和脆弱"
       },
-      "category": "sticker",
+      "category": "photo",
       "tags": [
         "有趣",
         "@cheerselflin"
@@ -3580,7 +3580,7 @@
       "summary": {
         "zh": "3D皮克斯风格渲染。一只戴着厚眼镜的橘猫正坐在电脑前疯狂敲代码，表情崩溃。它的电脑屏幕背后贴着一张显眼的便利贴，写着：“需求改了八百遍，甲方说还是第一版好”。桌子上散落的咖啡杯上印着：“代码写得好，头发掉得早”。背景是乱糟糟的服务器机房。"
       },
-      "category": "sticker",
+      "category": "3d",
       "tags": [
         "有趣",
         "@songguoxiansen"
@@ -3710,7 +3710,7 @@
       "summary": {
         "zh": "2160x3840像素（4K）超现实数字照片杰作三联画。图像为垂直画布，分为三个相等的水平面板。主体人物的脸部必须与参考照片100%相同，她是一位年轻女性，长发飘逸，表情平淡而怀旧，拥有深邃聪慧的眼睛。她的服装是宽松的冬季黑色羽绒套装，宽腿裤和黑色围巾。整体氛围是忧郁与孤独，设定在雪覆盖的白色景观中，使用柔和的色调。\n面板1（肖像镜头）：人物手持透明雨伞，回头凝视温暖的火光，背景模糊（散景），包括松树、强烈的北极光和深白雪。\n面板2（全身镜头）：从高角度俯视的全身镜头，人物独"
       },
-      "category": "sticker",
+      "category": "photo",
       "tags": [
         "生活",
         "@yaseenk7212"
@@ -4932,7 +4932,7 @@
       "summary": {
         "en": "Character emotions sheet, multiple expressions of the provided character, featuring happy, sad, angry, surprised, shy, confused, playful, disgusted, thoughtful, crying, and embarrassed. Full set of emotions, clear and distinct expressions,"
       },
-      "category": "sticker",
+      "category": "illustration",
       "tags": [
         "生活",
         "@gorden_sun"
@@ -5036,7 +5036,7 @@
       "summary": {
         "zh": "将用户提供的2D图片生成一张高品质、照片级的3D模型手办图片。手办应制作精良，细致入微地捕捉2D角色插画中的精髓和设计。\n\n**手办细节：**\n\n-   **姿势：** 手办的姿势应动态化，反映2D图片中原始角色的动作或标志性姿态。\n-   **服饰与配件：** 忠实地以三维形式再现2D角色的所有服饰、盔甲、配饰（如武器、首饰、头饰）以及复杂的图案，并赋予其逼真的纹理（如布料的褶皱、金属的光泽、皮革的纹理）。\n-   **头发：** 头发应塑造成具有流动感和真实感的造型，与角"
       },
-      "category": "sticker",
+      "category": "3d",
       "tags": [
         "生活",
         "linuxdo@dt2025"
@@ -5077,8 +5077,7 @@
         "url": "https://glidea.github.io/banana-prompt-quicker/",
         "author": "@dotey"
       },
-      "author": "@dotey",
-      "cover": "https://camo.githubusercontent.com/d8ee52518aa3db45867fbaac63b4b57f6ad2e24e96a7519bab0c306747c0da21/68747470733a2f2f626962696770742d617070732e636861747669642e61692f63686174696d672f67656d696e692d74685a656a4d675830504752316e50796a315a33742e706e673f763d31"
+      "author": "@dotey"
     },
     {
       "id": "bnq-90393941dec61995",
@@ -5088,7 +5087,7 @@
       "summary": {
         "zh": "生成一张摆放于桌面上的动漫风格手办照片，以日常随手用手机拍摄的轻松休闲视角呈现。手办模型以附件中人物照片为基础，精确还原照片中人物的全身姿势、面部表情以及服装造型，确保手办全身完整呈现。整体设计精致细腻，头发与服饰采用自然柔和的渐变色彩与细腻质感，风格偏向日系动漫风，细节丰富，质感真实，观感精美。"
       },
-      "category": "sticker",
+      "category": "3d",
       "tags": [
         "生活",
         "@dotey"
@@ -5103,8 +5102,7 @@
         "url": "https://glidea.github.io/banana-prompt-quicker/",
         "author": "@dotey"
       },
-      "author": "@dotey",
-      "cover": "https://camo.githubusercontent.com/db8e5dc52a7c7d814c573877ee03225c4d4e761d0d987fbec05f1c8f3be8ebe2/68747470733a2f2f626962696770742d617070732e636861747669642e61692f63686174696d672f67656d696e692d71564b36666d2d66503861342d4c7870614e374a692e706e673f763d31"
+      "author": "@dotey"
     },
     {
       "id": "bnq-4313da49e52fcdb3",
@@ -5129,8 +5127,7 @@
         "url": "https://glidea.github.io/banana-prompt-quicker/",
         "author": "@azed_ai"
       },
-      "author": "@azed_ai",
-      "cover": "https://camo.githubusercontent.com/0749f414a01d6b6e053e86e0edd1877d1c7a5666683b04071da0115cf7830653/68747470733a2f2f626962696770742d617070732e636861747669642e61692f63686174696d672f67656d696e692d424f4877686d6b2d482d4c785133393865706b50702e706e673f763d31"
+      "author": "@azed_ai"
     },
     {
       "id": "bnq-3fc917e80e504480",
@@ -5155,8 +5152,7 @@
         "url": "https://glidea.github.io/banana-prompt-quicker/",
         "author": "@Anima_Labs"
       },
-      "author": "@Anima_Labs",
-      "cover": "https://camo.githubusercontent.com/c4a11a7e1012e9f7b1c0a9da081507a923ebc5d9f2a1f02e1b552a6f398d3060/68747470733a2f2f626962696770742d617070732e636861747669642e61692f63686174696d672f67656d696e692d306679596f3764325663337566486e5855306678682e706e673f763d31"
+      "author": "@Anima_Labs"
     },
     {
       "id": "bnq-1ecacea2b88defae",
@@ -5181,8 +5177,7 @@
         "url": "https://glidea.github.io/banana-prompt-quicker/",
         "author": "@dotey"
       },
-      "author": "@dotey",
-      "cover": "https://camo.githubusercontent.com/a4ec79c77aa9d82a3ac05572963439535987464070ab3a0f18f05b6cf28a1484/68747470733a2f2f626962696770742d617070732e636861747669642e61692f63686174696d672f67656d696e692d4a6e687479666157524c4a34387079314673324c382e706e673f763d31"
+      "author": "@dotey"
     },
     {
       "id": "bnq-91c79527b1d1ef5c",
@@ -5207,8 +5202,7 @@
         "url": "https://glidea.github.io/banana-prompt-quicker/",
         "author": "@umesh_ai"
       },
-      "author": "@umesh_ai",
-      "cover": "https://camo.githubusercontent.com/cb6e5f986b2031c8eb3953f29fa01733c18907ef1a2828e72674d9c28bbe5b2f/68747470733a2f2f626962696770742d617070732e636861747669642e61692f63686174696d672f67656d696e692d72657472792d576e46454552544a4a626e4470636a4b64623335552e706e673f763d31"
+      "author": "@umesh_ai"
     },
     {
       "id": "bnq-59f2372001f48d1d",
@@ -5233,8 +5227,7 @@
         "url": "https://glidea.github.io/banana-prompt-quicker/",
         "author": "@umesh_ai"
       },
-      "author": "@umesh_ai",
-      "cover": "https://camo.githubusercontent.com/39b333bbe057c8bfbbec026f843b2cfb9d7a399ae63eef6121839731786ecb0c/68747470733a2f2f626962696770742d617070732e636861747669642e61692f63686174696d672f67656d696e692d7044736142346f5f6f694e496a75645f6a357970702e706e673f763d31"
+      "author": "@umesh_ai"
     },
     {
       "id": "bnq-7383005af8d94dc7",
@@ -5259,8 +5252,7 @@
         "url": "https://glidea.github.io/banana-prompt-quicker/",
         "author": "@thisdudelikesAI"
       },
-      "author": "@thisdudelikesAI",
-      "cover": "https://camo.githubusercontent.com/65210cc20d1ddd967e05e0cc20805dccceda04f3d30991e2e1925a8f86b54b1c/68747470733a2f2f626962696770742d617070732e636861747669642e61692f63686174696d672f67656d696e692d654a7a7761703765374b7353774a6f665933696a382e706e673f763d31"
+      "author": "@thisdudelikesAI"
     },
     {
       "id": "bnq-07945f1bc3b84cfb",
@@ -5296,7 +5288,7 @@
       "summary": {
         "zh": "一个情绪化的、高分辨率编辑肖像，上传照片中的男人（保持他的脸100%准确）。他坐在一个复古电吉他前面，而不是放大器。他的手臂随意靠在吉他的身体和脖子上。吉他具有磨损的经典摇滚外观——深色木纹、金属硬件和微妙的划痕，赋予它个性。\n他穿着宽松的彩色针织毛衣，带有混合条纹和拼布纹理。他的头发凌乱且波浪状，有完整的胡须。他的表情严肃，直视镜头。\n背景是纯浅灰色工作室墙。柔和的工作室照明在他的脸、吉他和毛衣上创造温和的阴影，赋予平静的电影心情。框架聚焦于他的上身、手和吉他的细节。一切锐"
       },
-      "category": "sticker",
+      "category": "editorial",
       "tags": [
         "生活",
         "@nanobanana_labs"
@@ -5374,7 +5366,7 @@
       "summary": {
         "zh": "超现实的电影低调中等肖像，一只狗将它的吻部压在主体的耳朵上，仿佛在低语秘密；狗抬起一只前爪覆盖自己的嘴，强调秘密。主体保持静止，直视镜头，眼睛睁大，眉毛轻轻抬起，给出自然、现实的震惊或惊讶的表情，同时完全保留他们的确切面部结构。两者都框在纯黑色背景上。主体从胸部向上可见，穿着纯黑色短袖衬衫。\n使用提供的自拍确切的脸——无编辑、无修饰、无平滑。狗必须复制附带于提示的那个，匹配它的标记、比例和现实毛纹理。照明装置：相机左侧45°的柔和主光，带有大型扩散器，对侧柔和填充–1.5档，"
       },
-      "category": "sticker",
+      "category": "illustration",
       "tags": [
         "生活",
         "@nanobanana_labs"
@@ -5400,7 +5392,7 @@
       "summary": {
         "zh": "一个超现实的广角自拍照片，上传参考图像中附带的男人（附带照片中，100%保留脸部）在快速流动的白水激流中漂流。这个人穿着亮红色救生衣和安全头盔，用双手拿着桨。他的头发从头盔下流出，她脸上有欢乐和冒险的表情。救生衣和安全装备的带子清晰可见在她周围。下面和后面，可充气船在泡沫激流中弹跳，周围是岩石河岸和郁郁葱葱的绿色树木，在晴朗的蓝天下"
       },
-      "category": "sticker",
+      "category": "photo",
       "tags": [
         "生活",
         "@nanobanana_labs"
@@ -5452,7 +5444,7 @@
       "summary": {
         "zh": "创建一个附带人的肖像，作为一级方程式赛车手在赛道上摆姿势，坐在经典法拉利赛车的侧面。\n他穿着红色法拉利赛车服，肩部和手臂有黑色细节，覆盖着赞助商如红牛、壳牌、本田、甲骨文和BYBT。他拿着一个红色和白色头盔，带有法拉利标志和镜面护目镜，将它放在右膝上。汽车是历史一级方程式模型，红色，侧面和前端涂有数字16，RayBan和Santander标志，宽赛车轮胎，和带有IBM名称的黄色后翼。\n设置是阳光明媚的赛道，浅蓝色天空和少量云彩。沥青平滑且红棕色，周围有绿色草地。在背景中，有低"
       },
-      "category": "sticker",
+      "category": "photo",
       "tags": [
         "生活",
         "@nanobanana_labs"
@@ -5504,7 +5496,7 @@
       "summary": {
         "zh": "一个高角度、动作镜头，一支狗拉雪橇队在覆盖雪的路径上奔跑，通过光秃秃的森林。上传参考图像中附带的男人（保持参考图像中人物的面部100%准确），戴着黑色针织帽、黑色滑雪夹克、黑色裤子和白色手套，站在雪橇后部。他略微向前倾，带有强烈的、嘴巴张开的努力或兴奋表情。他戴着带有数字的比赛围兜，似乎是'20'。雪橇上有一个红色和黑色袋子或防水布。队伍由四只西伯利亚哈士奇组成，成对奔跑。两个领头狗，左侧一只黑白毛和醒目的浅蓝眼睛，右侧一只黑、白和灰毛，拉向前方，舌头伸出。第二对狗有灰白毛。"
       },
-      "category": "sticker",
+      "category": "illustration",
       "tags": [
         "生活",
         "@nanobanana_labs"
@@ -5608,7 +5600,7 @@
       "summary": {
         "zh": "创建一个照片现实奢侈时尚活动场景，上传参考图像中附带的男人遛六只斑点狗在高端城市公园中。男人的脸和身体应匹配上传的照片。\n主体\n一个自信、时尚的男人上传参考图像中附带的（保持参考图像中人物的面部100%准确）站在框架中心，用一只手放松握着六根狗绳。他穿着光滑米色调的奢侈设计师风衣，完美剪裁，带有锐利肩部和长直剪裁。风衣略微敞开。下面，他穿着精纺黑色高领毛衣。他的裤子是修身黑色正装裤，带有干净折痕。他的鞋子是光滑黑色皮靴。他的头发整洁且现代，匹配用户的上传照片。\n六只斑点狗围绕"
       },
-      "category": "sticker",
+      "category": "editorial",
       "tags": [
         "生活",
         "@nanobanana_labs"
@@ -5660,7 +5652,7 @@
       "summary": {
         "zh": "三只[动物类型]在标志性[地标]前的特写自拍照，它们表情各异，拍摄于黄金时刻，采用电影般的灯光。动物们靠近镜头，头挨着头，模仿自拍姿势，展现出喜悦、惊讶和平静的表情。背景展示了[地标]完整的建筑细节，光线柔和，氛围温暖。采用摄影感、写实卡通风格拍摄，高细节，1:1 宽高比。"
       },
-      "category": "sticker",
+      "category": "photo",
       "tags": [
         "有趣",
         "@berryxia_ai"
@@ -5675,8 +5667,7 @@
         "url": "https://glidea.github.io/banana-prompt-quicker/",
         "author": "@berryxia_ai"
       },
-      "author": "@berryxia_ai",
-      "cover": "https://camo.githubusercontent.com/fb16e65d547095227d221354766db4c0ee775c9d5247e6337fe1397f0ee42d3b/68747470733a2f2f626962696770742d617070732e636861747669642e61692f63686174696d672f67656d696e692d794164365071514d7438365658364e68315146436c2e706e673f763d31"
+      "author": "@berryxia_ai"
     },
     {
       "id": "bnq-55c6d8658c7c9388",
@@ -5701,8 +5692,7 @@
         "url": "https://glidea.github.io/banana-prompt-quicker/",
         "author": "@ZHO_ZHO_ZHO"
       },
-      "author": "@ZHO_ZHO_ZHO",
-      "cover": "https://camo.githubusercontent.com/ff60c97d59ac8dcf08130db0dc8dc94f22222cee56f80800d4950e53170facd6/68747470733a2f2f626962696770742d617070732e636861747669642e61692f63686174696d672f67656d696e692d72657472792d5a775834584a427a3542714d63764f585963656e302e706e673f763d31"
+      "author": "@ZHO_ZHO_ZHO"
     },
     {
       "id": "bnq-2e4bf2603bfaf9dd",
@@ -5727,8 +5717,7 @@
         "url": "https://glidea.github.io/banana-prompt-quicker/",
         "author": "@umesh_ai"
       },
-      "author": "@umesh_ai",
-      "cover": "https://camo.githubusercontent.com/2b53ef31557db7f68efd49a9b95e6cf04e40863e7bfc5878ab654ec7056283fa/68747470733a2f2f626962696770742d617070732e636861747669642e61692f63686174696d672f67656d696e692d72657472792d6a5058363570464c424d54767a56614367536a6c7a2e706e673f763d31"
+      "author": "@umesh_ai"
     },
     {
       "id": "bnq-1c15755a8de56af4",
@@ -5753,8 +5742,7 @@
         "url": "https://glidea.github.io/banana-prompt-quicker/",
         "author": "@egeberkina"
       },
-      "author": "@egeberkina",
-      "cover": "https://camo.githubusercontent.com/08cd326bf7298cec0e74668e927df19988dd715cbe5968a82583554bf8a8fd1b/68747470733a2f2f626962696770742d617070732e636861747669642e61692f63686174696d672f67656d696e692d712d35377a6149545362376435593231596136526b2e706e673f763d31"
+      "author": "@egeberkina"
     },
     {
       "id": "bnq-9235bc4e4b445e77",
@@ -5779,8 +5767,7 @@
         "url": "https://glidea.github.io/banana-prompt-quicker/",
         "author": "@terry623"
       },
-      "author": "@terry623",
-      "cover": "https://camo.githubusercontent.com/e10a8da63bb593ebe441a539072aee82de9a2a03dea0420002133fe0a23980eb/68747470733a2f2f626962696770742d617070732e636861747669642e61692f63686174696d672f67656d696e692d72657472792d64346d7443793244755a6b32626b5869444d6f4f532e706e673f763d31"
+      "author": "@terry623"
     },
     {
       "id": "bnq-c81f4ca94d7ea5ca",
@@ -5805,8 +5792,7 @@
         "url": "https://glidea.github.io/banana-prompt-quicker/",
         "author": "@egeberkina"
       },
-      "author": "@egeberkina",
-      "cover": "https://camo.githubusercontent.com/4a973f06b0fc116ae1f42b5a5ec370f08ae0606212cd5f5e1b6e2fd5e1724b06/68747470733a2f2f626962696770742d617070732e636861747669642e61692f63686174696d672f67656d696e692d72657472792d2d51577a495941744f374b433348746868736a48302e706e673f763d31"
+      "author": "@egeberkina"
     },
     {
       "id": "bnq-d695694ca620fc16",
@@ -5831,8 +5817,7 @@
         "url": "https://glidea.github.io/banana-prompt-quicker/",
         "author": "@dotey"
       },
-      "author": "@dotey",
-      "cover": "https://camo.githubusercontent.com/77d141c0b20a88c50ae0f517d829f92e0743f32220e023b795eba354669d6167/68747470733a2f2f626962696770742d617070732e636861747669642e61692f63686174696d672f67656d696e692d76566f56516b367256514246326247554d47664f722e706e673f763d31"
+      "author": "@dotey"
     },
     {
       "id": "bnq-7f1f66d278ef053c",
@@ -5857,8 +5842,7 @@
         "url": "https://glidea.github.io/banana-prompt-quicker/",
         "author": "@dotey"
       },
-      "author": "@dotey",
-      "cover": "https://camo.githubusercontent.com/ab4ecc5f919ae1f59f23dd6dbc42cb6e75aaecc7369943cc4346a2958d2efbc7/68747470733a2f2f626962696770742d617070732e636861747669642e61692f63686174696d672f67656d696e692d646b335630734c4c54443966515730444d3970786e2e706e673f763d31"
+      "author": "@dotey"
     },
     {
       "id": "bnq-c9e5cc188ffce487",
@@ -5883,8 +5867,7 @@
         "url": "https://glidea.github.io/banana-prompt-quicker/",
         "author": "rezzycheck"
       },
-      "author": "rezzycheck",
-      "cover": "https://camo.githubusercontent.com/6e87a6abd6bce57d9e0e9fa763e8172920e3a99769b32314adcbe60f1dccb5a4/68747470733a2f2f626962696770742d617070732e636861747669642e61692f63686174696d672f67656d696e692d72657472792d7557417442794a353434636452356e426a4d4d33482e706e673f763d31"
+      "author": "rezzycheck"
     },
     {
       "id": "bnq-04c2a29bd258f494",
@@ -5909,8 +5892,7 @@
         "url": "https://glidea.github.io/banana-prompt-quicker/",
         "author": "@umesh_ai"
       },
-      "author": "@umesh_ai",
-      "cover": "https://camo.githubusercontent.com/cd6872f458c49d960a9995a18d66d631fc7ca4c4725ffdde68c1ff3b631ee6b4/68747470733a2f2f626962696770742d617070732e636861747669642e61692f63686174696d672f67656d696e692d72657472792d6e76414571617876736c446e2d703268434b62484e2e706e673f763d31"
+      "author": "@umesh_ai"
     },
     {
       "id": "bnq-d7af9742c3d6e2a1",
@@ -5920,7 +5902,7 @@
       "summary": {
         "zh": "创建图片 一个可爱Q版的硅胶护腕托，外形基于【🐼】表情，采用柔软的食品级硅胶材质，表面为亲肤哑光质感，内部填充慢回弹棉，拟人化卡通风格，表情生动，双手张开趴在桌面上，呈现出拥抱手腕的姿势，整体造型圆润软萌，颜色为【🐼】配色，风格治愈可爱，适合办公使用，背景为白色纯色，柔和布光，产品摄影风格，前视角或45度俯视，高清细节，突出硅胶质感与舒适功能"
       },
-      "category": "sticker",
+      "category": "product",
       "tags": [
         "有趣",
         "@zho_zho_zho"
@@ -5935,8 +5917,7 @@
         "url": "https://glidea.github.io/banana-prompt-quicker/",
         "author": "@ZHO_ZHO_ZHO"
       },
-      "author": "@ZHO_ZHO_ZHO",
-      "cover": "https://camo.githubusercontent.com/f047543ae11e9311c97619f4c0f4c6e85e8f755fa54860efc75cbe9806c6c0f6/68747470733a2f2f626962696770742d617070732e636861747669642e61692f63686174696d672f67656d696e692d72657472792d4e567365347a566867596f4b5347764e5f5f792d6d2e706e673f763d31"
+      "author": "@ZHO_ZHO_ZHO"
     },
     {
       "id": "bnq-4205f6a596c52cd3",
@@ -5961,8 +5942,7 @@
         "url": "https://glidea.github.io/banana-prompt-quicker/",
         "author": "@umesh_ai"
       },
-      "author": "@umesh_ai",
-      "cover": "https://camo.githubusercontent.com/8270aa4a29f6ff2256fd4130a1fceb7b54e6df26269c91001ece8e6d705e6450/68747470733a2f2f626962696770742d617070732e636861747669642e61692f63686174696d672f67656d696e692d72657472792d756b6e5f617a747a413479544e474e46315143546c2e706e673f763d31"
+      "author": "@umesh_ai"
     },
     {
       "id": "bnq-d8ad1580788924df",
@@ -5987,8 +5967,7 @@
         "url": "https://glidea.github.io/banana-prompt-quicker/",
         "author": "@dotey"
       },
-      "author": "@dotey",
-      "cover": "https://camo.githubusercontent.com/9253d5b1312c7723cb62b2f0e889cb567cbc1175eb82a5d30895e8cb2b30f123/68747470733a2f2f626962696770742d617070732e636861747669642e61692f63686174696d672f67656d696e692d786c397a45753772335644584f5f4f5a474d3161372e706e673f763d31"
+      "author": "@dotey"
     },
     {
       "id": "bnq-f7552bb40c52e307",
@@ -6013,8 +5992,7 @@
         "url": "https://glidea.github.io/banana-prompt-quicker/",
         "author": "@dotey"
       },
-      "author": "@dotey",
-      "cover": "https://camo.githubusercontent.com/f95d2fab4d47abf6501175038b12d57649e46ff0599cb3ed96ae45bedde81eed/68747470733a2f2f626962696770742d617070732e636861747669642e61692f63686174696d672f67656d696e692d72657472792d4e632d7641686149487148697369637a69525551352e706e673f763d31"
+      "author": "@dotey"
     },
     {
       "id": "bnq-c03375fc3edef422",
@@ -6039,8 +6017,7 @@
         "url": "https://glidea.github.io/banana-prompt-quicker/",
         "author": "@azed_ai"
       },
-      "author": "@azed_ai",
-      "cover": "https://camo.githubusercontent.com/21c44f84989b1176b77bf9bda731611c7b9f7081db4be73c0d67d10bcc9a4d5f/68747470733a2f2f626962696770742d617070732e636861747669642e61692f63686174696d672f67656d696e692d4b4d76665a6b4c4675764d457a437a4254387977722e706e673f763d31"
+      "author": "@azed_ai"
     },
     {
       "id": "bnq-762c1802cbb62d2a",
@@ -6065,8 +6042,7 @@
         "url": "https://glidea.github.io/banana-prompt-quicker/",
         "author": "@egeberkina"
       },
-      "author": "@egeberkina",
-      "cover": "https://camo.githubusercontent.com/f6ea76545847586388ceb6dc749054b2a91be35fe42c51eb9f2e3cdd31337ebc/68747470733a2f2f626962696770742d617070732e636861747669642e61692f63686174696d672f67656d696e692d72657472792d51436453414e324979696779485656706c7058474c2e706e673f763d31"
+      "author": "@egeberkina"
     },
     {
       "id": "bnq-4ea44cec28e84000",
@@ -6091,8 +6067,7 @@
         "url": "https://glidea.github.io/banana-prompt-quicker/",
         "author": "@dotey"
       },
-      "author": "@dotey",
-      "cover": "https://camo.githubusercontent.com/1a623fc0c48774dd44d9ac8749b5ecc2eb91f3b1911eb47f2bc58e08f0442491/68747470733a2f2f626962696770742d617070732e636861747669642e61692f63686174696d672f67656d696e692d7463504a594a71576853694c42742d4b4d6e7579442e706e673f763d31"
+      "author": "@dotey"
     },
     {
       "id": "bnq-e306533437ed4c66",
@@ -6143,8 +6118,7 @@
         "url": "https://glidea.github.io/banana-prompt-quicker/",
         "author": "@dotey"
       },
-      "author": "@dotey",
-      "cover": "https://camo.githubusercontent.com/fd39233256cad07cd22688a18d7d24d73c81ae825e4571c7d48faaa374bfe4a9/68747470733a2f2f626962696770742d617070732e636861747669642e61692f63686174696d672f67656d696e692d386b66617335364a63332d6631354f3839707a4b4e2e706e673f763d31"
+      "author": "@dotey"
     },
     {
       "id": "bnq-30ab8d0f480809a5",
@@ -6169,8 +6143,7 @@
         "url": "https://glidea.github.io/banana-prompt-quicker/",
         "author": "@umesh_ai"
       },
-      "author": "@umesh_ai",
-      "cover": "https://camo.githubusercontent.com/48ab315960b037955aaa2349972ef99a880c791d9bcc1ada88692691e7b85538/68747470733a2f2f626962696770742d617070732e636861747669642e61692f63686174696d672f67656d696e692d75664b5152552d307a58586c4143745f415f444e642e706e673f763d31"
+      "author": "@umesh_ai"
     },
     {
       "id": "bnq-c25fd653c4b78d97",
@@ -6195,8 +6168,7 @@
         "url": "https://glidea.github.io/banana-prompt-quicker/",
         "author": "@egeberkina"
       },
-      "author": "@egeberkina",
-      "cover": "https://camo.githubusercontent.com/83e38ad7752cde79777020605aac1e000faec10e8b77ee4dc27a177f30032d6f/68747470733a2f2f626962696770742d617070732e636861747669642e61692f63686174696d672f67656d696e692d4830453845715131306a72626530643871373133372e706e673f763d31"
+      "author": "@egeberkina"
     },
     {
       "id": "bnq-dd8a6cfd5c18c6d9",
@@ -6221,8 +6193,7 @@
         "url": "https://glidea.github.io/banana-prompt-quicker/",
         "author": "@egeberkina"
       },
-      "author": "@egeberkina",
-      "cover": "https://camo.githubusercontent.com/b7a7c89709c5637e3dc6c5f53aa869c009d14009a01057e4862bf055495f18fa/68747470733a2f2f626962696770742d617070732e636861747669642e61692f63686174696d672f67656d696e692d72657472792d536f5a50325a773148435258474f4e46645a5344732e706e673f763d31"
+      "author": "@egeberkina"
     },
     {
       "id": "bnq-e5364b831174b4f4",
@@ -6247,8 +6218,7 @@
         "url": "https://glidea.github.io/banana-prompt-quicker/",
         "author": "@dotey"
       },
-      "author": "@dotey",
-      "cover": "https://camo.githubusercontent.com/f06bcee6af14975b53382123ac726fe714fa531b3378e9838a316a62cee318e7/68747470733a2f2f626962696770742d617070732e636861747669642e61692f63686174696d672f67656d696e692d4b2d7a4d526c7a753379396245724a68356f4444652e706e673f763d31"
+      "author": "@dotey"
     },
     {
       "id": "bnq-c94e46fea77a3186",
@@ -6273,8 +6243,7 @@
         "url": "https://glidea.github.io/banana-prompt-quicker/",
         "author": "@berryxia_ai"
       },
-      "author": "@berryxia_ai",
-      "cover": "https://camo.githubusercontent.com/8ff51afd35ba86f0e12ce304f0c651059f5b8ac1bb549150d1fa15bcef58fbcb/68747470733a2f2f63646e2e6a7364656c6976722e6e65742f67682f6a616d657a2d626f6e646f732f617765736f6d652d677074346f2d696d616765732f63617365732f34342f6578616d706c655f7270675f636172645f64657369676e65722e706e67"
+      "author": "@berryxia_ai"
     },
     {
       "id": "bnq-bf496f869e8494f4",
@@ -6299,8 +6268,7 @@
         "url": "https://glidea.github.io/banana-prompt-quicker/",
         "author": "@ZHO_ZHO_ZHO"
       },
-      "author": "@ZHO_ZHO_ZHO",
-      "cover": "https://camo.githubusercontent.com/0a83915cad66e1b1f35aed3e0e0a65addaa92c82be9373b4df115ed458114b11/68747470733a2f2f63646e2e6a7364656c6976722e6e65742f67682f6a616d657a2d626f6e646f732f617765736f6d652d677074346f2d696d616765732f63617365732f34332f6578616d706c655f6d617472796f73686b615f706561726c5f65617272696e672e706e67"
+      "author": "@ZHO_ZHO_ZHO"
     },
     {
       "id": "bnq-6741b3fe1bf46f0c",
@@ -6325,8 +6293,7 @@
         "url": "https://glidea.github.io/banana-prompt-quicker/",
         "author": "@balconychy"
       },
-      "author": "@balconychy",
-      "cover": "https://camo.githubusercontent.com/1f0fae059d027f42d34cf2832eb804d73431e1e98ec118a01395e4ba6f8817a8/68747470733a2f2f626962696770742d617070732e636861747669642e61692f63686174696d672f67656d696e692d5a6848674b6b727951655f653632674a794d706a382e706e673f763d31"
+      "author": "@balconychy"
     },
     {
       "id": "bnq-fc84da7992ce20ec",
@@ -6351,8 +6318,7 @@
         "url": "https://glidea.github.io/banana-prompt-quicker/",
         "author": "@balconychy"
       },
-      "author": "@balconychy",
-      "cover": "https://camo.githubusercontent.com/e99ef2df7acf4c797fadaba52718b901e2634460ac545482fe91b27f9fa62fec/68747470733a2f2f63646e2e6a7364656c6976722e6e65742f67682f6a616d657a2d626f6e646f732f617765736f6d652d677074346f2d696d616765732f63617365732f34322f6578616d706c655f33645f715f736e6f77676c6f62655f636f75706c652e706e67"
+      "author": "@balconychy"
     },
     {
       "id": "bnq-ace567690651ce00",
@@ -6403,8 +6369,7 @@
         "url": "https://glidea.github.io/banana-prompt-quicker/",
         "author": "@azed_ai"
       },
-      "author": "@azed_ai",
-      "cover": "https://camo.githubusercontent.com/2b6307f6e906fced7e675614c25fbed6a5e49d47544a050e8e6793a7c2bf0543/68747470733a2f2f626962696770742d617070732e636861747669642e61692f63686174696d672f67656d696e692d4274303535695734374f557152444f682d4b30675a2e706e673f763d31"
+      "author": "@azed_ai"
     },
     {
       "id": "bnq-085965e3c0680f64",
@@ -6429,8 +6394,7 @@
         "url": "https://glidea.github.io/banana-prompt-quicker/",
         "author": "@hellokaton"
       },
-      "author": "@hellokaton",
-      "cover": "https://camo.githubusercontent.com/f183d55c3ec78ff3aa0b8ad162592e76660fd6eded824c09ac32ec090e5d3222/68747470733a2f2f63646e2e6a7364656c6976722e6e65742f67682f6a616d657a2d626f6e646f732f617765736f6d652d677074346f2d696d616765732f63617365732f34302f6578616d706c655f74776f5f70616e656c5f6d616e67615f707265736964656e742e706e67"
+      "author": "@hellokaton"
     },
     {
       "id": "bnq-e0d1c5838b19ee8e",
@@ -6455,8 +6419,7 @@
         "url": "https://glidea.github.io/banana-prompt-quicker/",
         "author": "@dotey"
       },
-      "author": "@dotey",
-      "cover": "https://camo.githubusercontent.com/d50b0d3392e3a7feb4acd0453f8543edaa8ce5823c8287b22980df1bd55b7305/68747470733a2f2f63646e2e6a7364656c6976722e6e65742f67682f6a616d657a2d626f6e646f732f617765736f6d652d677074346f2d696d616765732f63617365732f33392f6578616d706c655f66616e746173795f636f6d70757465725f686561645f706f7274616c2e706e67"
+      "author": "@dotey"
     },
     {
       "id": "bnq-523467ea59ebe757",
@@ -6481,8 +6444,7 @@
         "url": "https://glidea.github.io/banana-prompt-quicker/",
         "author": "@dotey"
       },
-      "author": "@dotey",
-      "cover": "https://camo.githubusercontent.com/2c1ecd488ccc8f41ef612de8d22b7e4a38f159c8c8d49a8fee944c136c8b87eb/68747470733a2f2f63646e2e6a7364656c6976722e6e65742f67682f6a616d657a2d626f6e646f732f617765736f6d652d677074346f2d696d616765732f63617365732f33382f6578616d706c655f68616e645f647261776e5f696e666f677261706869632e706e67"
+      "author": "@dotey"
     },
     {
       "id": "bnq-74460d6526652886",
@@ -6507,8 +6469,7 @@
         "url": "https://glidea.github.io/banana-prompt-quicker/",
         "author": "@op7418"
       },
-      "author": "@op7418",
-      "cover": "https://camo.githubusercontent.com/d710da544912283c5f4da3e226e61b8ecd5b639442b98572a8df2593ee1decbb/68747470733a2f2f63646e2e6a7364656c6976722e6e65742f67682f6a616d657a2d626f6e646f732f617765736f6d652d677074346f2d696d616765732f63617365732f33372f70617374656c5f706f7765725f33645f6164732e706e67"
+      "author": "@op7418"
     },
     {
       "id": "bnq-73f7d21fec66a2da",
@@ -6533,8 +6494,7 @@
         "url": "https://glidea.github.io/banana-prompt-quicker/",
         "author": "@dotey"
       },
-      "author": "@dotey",
-      "cover": "https://camo.githubusercontent.com/3652508db41807adb2fb9055856eb874eb67f8e82ad880ea1fbfb005d0e04340/68747470733a2f2f63646e2e6a7364656c6976722e6e65742f67682f6a616d657a2d626f6e646f732f617765736f6d652d677074346f2d696d616765732f63617365732f33362f6578616d706c655f6d696e696d616c6973745f33645f746f696c65745f7478742e706e67"
+      "author": "@dotey"
     },
     {
       "id": "bnq-4035fc702361610e",
@@ -6559,8 +6519,7 @@
         "url": "https://glidea.github.io/banana-prompt-quicker/",
         "author": "@gizakdag"
       },
-      "author": "@gizakdag",
-      "cover": "https://camo.githubusercontent.com/add591fcb6adacc9f7250f90ab93e04dc7306ee90b82eab91906246856447465/68747470733a2f2f63646e2e6a7364656c6976722e6e65742f67682f6a616d657a2d626f6e646f732f617765736f6d652d677074346f2d696d616765732f63617365732f33352f6578616d706c655f666c756666795f70756d706b696e2e706e67"
+      "author": "@gizakdag"
     },
     {
       "id": "bnq-35c572ae9ef467bb",
@@ -6585,8 +6544,7 @@
         "url": "https://glidea.github.io/banana-prompt-quicker/",
         "author": "@balconychy"
       },
-      "author": "@balconychy",
-      "cover": "https://camo.githubusercontent.com/3fb5da55ac7d69ecaeb5ffb1c2faba189479a5f43b06dea7e42f0cdb16e8ed42/68747470733a2f2f63646e2e6a7364656c6976722e6e65742f67682f6a616d657a2d626f6e646f732f617765736f6d652d677074346f2d696d616765732f63617365732f33332f6578616d706c655f66616d696c795f77656464696e675f70686f746f5f712e706e67"
+      "author": "@balconychy"
     },
     {
       "id": "bnq-31bee4b0c7398788",
@@ -6611,8 +6569,7 @@
         "url": "https://glidea.github.io/banana-prompt-quicker/",
         "author": "@balconychy"
       },
-      "author": "@balconychy",
-      "cover": "https://camo.githubusercontent.com/5d29d42b32f595ff9ae827149d4fc057e99488ec9e777dc2f78eefa761a04167/68747470733a2f2f626962696770742d617070732e636861747669642e61692f63686174696d672f67656d696e692d72657472792d70564470535231634c61366b376d6649626d6d4f352e706e673f763d31"
+      "author": "@balconychy"
     },
     {
       "id": "bnq-8539da72ed023630",
@@ -6637,8 +6594,7 @@
         "url": "https://glidea.github.io/banana-prompt-quicker/",
         "author": "@dotey"
       },
-      "author": "@dotey",
-      "cover": "https://camo.githubusercontent.com/8bb13880a0cd25a353c4765d6b8310c5bf348914a9d06634328c8e77a9a69a40/68747470733a2f2f63646e2e6a7364656c6976722e6e65742f67682f6a616d657a2d626f6e646f732f617765736f6d652d677074346f2d696d616765732f63617365732f33322f33645f706170657263726166745f706f7075705f626f6f6b2e706e67"
+      "author": "@dotey"
     },
     {
       "id": "bnq-0fc126ab845e4a74",
@@ -6663,8 +6619,7 @@
         "url": "https://glidea.github.io/banana-prompt-quicker/",
         "author": "@richardchang"
       },
-      "author": "@richardchang",
-      "cover": "https://camo.githubusercontent.com/bbd003c3b5e1edffb792e0d7a8260362459d71788fc94beff3f84546ebb23f77/68747470733a2f2f63646e2e6a7364656c6976722e6e65742f67682f6a616d657a2d626f6e646f732f617765736f6d652d677074346f2d696d616765732f63617365732f33312f6578616d706c655f6e617275746f5f737469636b6572732e706e67"
+      "author": "@richardchang"
     },
     {
       "id": "bnq-6c6e37b68e172d79",
@@ -6689,8 +6644,7 @@
         "url": "https://glidea.github.io/banana-prompt-quicker/",
         "author": "@dotey"
       },
-      "author": "@dotey",
-      "cover": "https://camo.githubusercontent.com/7d1e1876e70093cc7f306d54d1b034c442975d333584d174a8a5966b9b9673ca/68747470733a2f2f63646e2e6a7364656c6976722e6e65742f67682f6a616d657a2d626f6e646f732f617765736f6d652d677074346f2d696d616765732f63617365732f33302f6578616d706c655f33356d6d5f6d6f73636f775f666c79696e675f69736c616e642e706e67"
+      "author": "@dotey"
     },
     {
       "id": "bnq-67c199abae59ee6f",
@@ -6715,8 +6669,7 @@
         "url": "https://glidea.github.io/banana-prompt-quicker/",
         "author": "@ZHO_ZHO_ZHO"
       },
-      "author": "@ZHO_ZHO_ZHO",
-      "cover": "https://camo.githubusercontent.com/d6a72c9c6f8ef4b074b05edf851d91a6d3a6ee654fd7091305ab1d9e565cf4b5/68747470733a2f2f63646e2e6a7364656c6976722e6e65742f67682f6a616d657a2d626f6e646f732f617765736f6d652d677074346f2d696d616765732f63617365732f32392f6578616d706c655f706561726c5f65617272696e675f6f6f74642e706e67"
+      "author": "@ZHO_ZHO_ZHO"
     },
     {
       "id": "bnq-77f76b853ccd3f1d",
@@ -6741,8 +6694,7 @@
         "url": "https://glidea.github.io/banana-prompt-quicker/",
         "author": "@ZHO_ZHO_ZHO"
       },
-      "author": "@ZHO_ZHO_ZHO",
-      "cover": "https://camo.githubusercontent.com/34be2f188d2d9b0d1f406d790ec7ad9fa1db2e095bb43cc3d34bd5886f25536e/68747470733a2f2f63646e2e6a7364656c6976722e6e65742f67682f6a616d657a2d626f6e646f732f617765736f6d652d677074346f2d696d616765732f63617365732f32382f6578616d706c655f666c61745f737469636b65725f706561726c5f65617272696e672e706e67"
+      "author": "@ZHO_ZHO_ZHO"
     },
     {
       "id": "bnq-e136709610e6f148",
@@ -6767,8 +6719,7 @@
         "url": "https://glidea.github.io/banana-prompt-quicker/",
         "author": "@dotey"
       },
-      "author": "@dotey",
-      "cover": "https://camo.githubusercontent.com/7ac18e599a35eba0e9691633130e689c83ae6623d38baff293521fc4a85d2cc1/68747470733a2f2f626962696770742d617070732e636861747669642e61692f63686174696d672f67656d696e692d7a3156305a55566f386f6d626b2d4f443134496e4e2e706e673f763d31"
+      "author": "@dotey"
     },
     {
       "id": "bnq-ee134e2dec6cc4da",
@@ -6793,8 +6744,7 @@
         "url": "https://glidea.github.io/banana-prompt-quicker/",
         "author": "@ZHO_ZHO_ZHO"
       },
-      "author": "@ZHO_ZHO_ZHO",
-      "cover": "https://camo.githubusercontent.com/59fa9dc7aacd8eae0a665dd4788cab4e67fcded679534808e64b4316d073da12/68747470733a2f2f626962696770742d617070732e636861747669642e61692f63686174696d672f67656d696e692d417775655a65342d4b35546d7346546467574549562e706e673f763d31"
+      "author": "@ZHO_ZHO_ZHO"
     },
     {
       "id": "bnq-4ca38eefda02c353",
@@ -6819,8 +6769,7 @@
         "url": "https://glidea.github.io/banana-prompt-quicker/",
         "author": "@0xdlk"
       },
-      "author": "@0xdlk",
-      "cover": "https://camo.githubusercontent.com/2f92af00226c047c8a6af7d7fa71b7bffc866f30ae5678134b97fbf9a7bc4f60/68747470733a2f2f626962696770742d617070732e636861747669642e61692f63686174696d672f67656d696e692d466d6e58795f4649413374326f324a4d31416377372e706e673f763d31"
+      "author": "@0xdlk"
     },
     {
       "id": "bnq-5fa18a37ba5f9861",
@@ -6845,8 +6794,7 @@
         "url": "https://glidea.github.io/banana-prompt-quicker/",
         "author": "@dotey"
       },
-      "author": "@dotey",
-      "cover": "https://camo.githubusercontent.com/da84e6bb2aa563892aaf37d5c824abd5325d4224231f530dc78c025fb1f0ce02/68747470733a2f2f626962696770742d617070732e636861747669642e61692f63686174696d672f67656d696e692d72657472792d6a437534756d4b5f66356e586d49624a43586838552e706e673f763d31"
+      "author": "@dotey"
     },
     {
       "id": "bnq-4b071c5666cce858",
@@ -6871,8 +6819,7 @@
         "url": "https://glidea.github.io/banana-prompt-quicker/",
         "author": "@balconychy"
       },
-      "author": "@balconychy",
-      "cover": "https://camo.githubusercontent.com/45b01396b09d1b97bab11b9d4b2c4e332c99365f452fef25d4b10c2fb706f5e9/68747470733a2f2f626962696770742d617070732e636861747669642e61692f63686174696d672f67656d696e692d72657472792d4a726f686e4e795552354e31496e4c525a36692d2d2e706e673f763d31"
+      "author": "@balconychy"
     },
     {
       "id": "bnq-8f4a3efb0de02670",
@@ -6897,8 +6844,7 @@
         "url": "https://glidea.github.io/banana-prompt-quicker/",
         "author": "@leon_yuan2001"
       },
-      "author": "@leon_yuan2001",
-      "cover": "https://camo.githubusercontent.com/22abf72726920d35002e4036762f2202ca332d2055564e76dade4d2e6eebc8b5/68747470733a2f2f626962696770742d617070732e636861747669642e61692f63686174696d672f67656d696e692d624f39614531575976686f397843385845466954582e706e673f763d31"
+      "author": "@leon_yuan2001"
     },
     {
       "id": "bnq-ffcd3f42a7dec792",
@@ -6923,8 +6869,7 @@
         "url": "https://glidea.github.io/banana-prompt-quicker/",
         "author": "@dotey"
       },
-      "author": "@dotey",
-      "cover": "https://camo.githubusercontent.com/02ca170c19bd1e53e2042d9f64da3e8f0d60892087d0627aa411a6a19b57165d/68747470733a2f2f626962696770742d617070732e636861747669642e61692f63686174696d672f67656d696e692d72657472792d6254544e6171486d487a4d4d70773849594d4d34512e706e673f763d31"
+      "author": "@dotey"
     },
     {
       "id": "bnq-740d8ed5e8edeb55",
@@ -6949,8 +6894,7 @@
         "url": "https://glidea.github.io/banana-prompt-quicker/",
         "author": "@TheRelianceAI"
       },
-      "author": "@TheRelianceAI",
-      "cover": "https://camo.githubusercontent.com/1215f2453257e121f2bfa0776ac7b3660740a279a05a0f2f117559939ab5ef5c/68747470733a2f2f626962696770742d617070732e636861747669642e61692f63686174696d672f67656d696e692d72657472792d727a4d546f3838353478763348533368565338384d2e706e673f763d31"
+      "author": "@TheRelianceAI"
     },
     {
       "id": "bnq-9ba52feef21fd8e6",
@@ -6975,8 +6919,7 @@
         "url": "https://glidea.github.io/banana-prompt-quicker/",
         "author": "@Gdgtify"
       },
-      "author": "@Gdgtify",
-      "cover": "https://camo.githubusercontent.com/adae0abfb4da4e7ab95e1d34e8d2bd2fa8a82bd76da4a7fe1f1db110e31e1886/68747470733a2f2f626962696770742d617070732e636861747669642e61692f63686174696d672f67656d696e692d4b425365574a4a4231456574514e755641427367312e706e673f763d31"
+      "author": "@Gdgtify"
     },
     {
       "id": "bnq-71778ac32ca3de87",
@@ -7001,8 +6944,7 @@
         "url": "https://glidea.github.io/banana-prompt-quicker/",
         "author": "@Alittlefatwhale"
       },
-      "author": "@Alittlefatwhale",
-      "cover": "https://camo.githubusercontent.com/09dc9c6a5bc182d9a4f1d38668afd09cb1fb100436a1e9d2c476b2ea163b34fb/68747470733a2f2f626962696770742d617070732e636861747669642e61692f63686174696d672f67656d696e692d72657472792d43612d35594a3436793461397373634e61785945752e706e673f763d31"
+      "author": "@Alittlefatwhale"
     },
     {
       "id": "bnq-127fa9862d4ba7be",
@@ -7027,8 +6969,7 @@
         "url": "https://glidea.github.io/banana-prompt-quicker/",
         "author": "@balconychy"
       },
-      "author": "@balconychy",
-      "cover": "https://camo.githubusercontent.com/7f61e4301bcbc9eb3a7dcbbe569ed2233690a754bf7c704116bee4a79447cf1d/68747470733a2f2f626962696770742d617070732e636861747669642e61692f63686174696d672f67656d696e692d784c734937614b347a7956576352774a34366132452e706e673f763d31"
+      "author": "@balconychy"
     },
     {
       "id": "bnq-6dcf4fd19867ff26",
@@ -7053,8 +6994,7 @@
         "url": "https://glidea.github.io/banana-prompt-quicker/",
         "author": "@ZHO_ZHO_ZHO"
       },
-      "author": "@ZHO_ZHO_ZHO",
-      "cover": "https://camo.githubusercontent.com/8196596a8cd42fb558ff6d837c11acc9b045ed52950018f48aecd6f9baea1660/68747470733a2f2f626962696770742d617070732e636861747669642e61692f63686174696d672f67656d696e692d72657472792d78476d4e673168674a59307579467433727a32634b2e706e673f763d31"
+      "author": "@ZHO_ZHO_ZHO"
     },
     {
       "id": "bnq-2bccca4ff0555489",
@@ -7079,8 +7019,7 @@
         "url": "https://glidea.github.io/banana-prompt-quicker/",
         "author": "@dotey"
       },
-      "author": "@dotey",
-      "cover": "https://camo.githubusercontent.com/b4bcf766d8e48c5bc7c4182b3139eb084bb7cec7acf2742456f94167dac6170c/68747470733a2f2f626962696770742d617070732e636861747669642e61692f63686174696d672f67656d696e692d44543877756b783266484863727858516f7361524C2e706e673f763d31"
+      "author": "@dotey"
     },
     {
       "id": "bnq-0a00907ed339e8f6",
@@ -7105,8 +7044,7 @@
         "url": "https://glidea.github.io/banana-prompt-quicker/",
         "author": "@dotey"
       },
-      "author": "@dotey",
-      "cover": "https://camo.githubusercontent.com/df1beca498c52bcfa41327ebeb14c56763c588c716300d8613539074147d8ebf/68747470733a2f2f626962696770742d617070732e636861747669642e61692f63686174696d672f67656d696e692d72657472792d595758586c5344524d3956547a69512d49413257532e706e673f763d31"
+      "author": "@dotey"
     },
     {
       "id": "bnq-725c491497c52f75",
@@ -7131,8 +7069,7 @@
         "url": "https://glidea.github.io/banana-prompt-quicker/",
         "author": "@dotey"
       },
-      "author": "@dotey",
-      "cover": "https://camo.githubusercontent.com/b450db45bb2cffbb6e6f42516630155401b25208160f6af68336aa31f2719db3/68747470733a2f2f626962696770742d617070732e636861747669642e61692f63686174696d672f67656d696e692d72657472792d5a383347426f555433447763766f4e3573486d30732e706e673f763d31"
+      "author": "@dotey"
     },
     {
       "id": "bnq-6cddf1a76825389b",
@@ -7157,8 +7094,7 @@
         "url": "https://glidea.github.io/banana-prompt-quicker/",
         "author": "@ZHO_ZHO_ZHO"
       },
-      "author": "@ZHO_ZHO_ZHO",
-      "cover": "https://camo.githubusercontent.com/cc9df32f0e08a8453b0b6868196e4ff16b75452235dadc8447b1a6b74b127ddf/68747470733a2f2f626962696770742d617070732e636861747669642e61692f63686174696d672f67656d696e692d2d4766547a64575162454d4c44694a69524c5a30542e706e673f763d31"
+      "author": "@ZHO_ZHO_ZHO"
     },
     {
       "id": "bnq-9c28f946532272a4",
@@ -7209,8 +7145,7 @@
         "url": "https://glidea.github.io/banana-prompt-quicker/",
         "author": "@ZHO_ZHO_ZHO"
       },
-      "author": "@ZHO_ZHO_ZHO",
-      "cover": "https://camo.githubusercontent.com/f86750e53827b3ce50daf102593abaa544806ce443edccdc54e759ef06c05977/68747470733a2f2f626962696770742d617070732e636861747669642e61692f63686174696d672f67656d696e692d676a6577334e754467686a4364544e34684e6341642e706e673f763d31"
+      "author": "@ZHO_ZHO_ZHO"
     },
     {
       "id": "bnq-41712ffc77ba0c7e",
@@ -7235,8 +7170,7 @@
         "url": "https://glidea.github.io/banana-prompt-quicker/",
         "author": "@dotey"
       },
-      "author": "@dotey",
-      "cover": "https://camo.githubusercontent.com/297007cc08e969ba065b44308e454075552508bbcf677faf519d46619d4e8cd0/68747470733a2f2f626962696770742d617070732e636861747669642e61692f63686174696d672f67656d696e692d5f4e4b77475857726e766e326c6b547964394263572e706e673f763d31"
+      "author": "@dotey"
     },
     {
       "id": "bnq-c266db8b6dba515f",
@@ -7261,8 +7195,7 @@
         "url": "https://glidea.github.io/banana-prompt-quicker/",
         "author": "@egeberkina"
       },
-      "author": "@egeberkina",
-      "cover": "https://camo.githubusercontent.com/9f0c33dd9099b066abdd4c0ac9576849e8e19aeef0abce2d7e7f68b0155d5f7f/68747470733a2f2f626962696770742d617070732e636861747669642e61692f63686174696d672f67656d696e692d4f6473416132526b67336555376162616b47664e5a2e706e673f763d31"
+      "author": "@egeberkina"
     },
     {
       "id": "bnq-d5f6694c58a9ab93",
@@ -7313,8 +7246,7 @@
         "url": "https://glidea.github.io/banana-prompt-quicker/",
         "author": "@madpencil_"
       },
-      "author": "@madpencil_",
-      "cover": "https://camo.githubusercontent.com/1aa5213feeea6cc3523485a64ad969460b11922621efc8983854ef0f3f19489a/68747470733a2f2f626962696770742d617070732e636861747669642e61692f63686174696d672f67656d696e692d736c654d554a47305f736d665968554a3078397a6b2e706e673f763d31"
+      "author": "@madpencil_"
     },
     {
       "id": "bnq-702fad93ca93748f",
@@ -7339,8 +7271,7 @@
         "url": "https://glidea.github.io/banana-prompt-quicker/",
         "author": "@dotey"
       },
-      "author": "@dotey",
-      "cover": "https://camo.githubusercontent.com/7f362f5b4cf2ada98d76ee033f5fa18226c5ab99c5a2188ae8c897039d654bfa/68747470733a2f2f626962696770742d617070732e636861747669642e61692f63686174696d672f67656d696e692d5f6372464d6f353774544a317474506b50437465312e706e673f763d31"
+      "author": "@dotey"
     }
   ]
 }

@@ -141,7 +141,11 @@ const httpsUrl = (v) => {
 const coverRef = (v) => {
   const s = str(v, LIMITS.url);
   if (s === '') return '';
-  if (/^https:\/\//i.test(s)) return httpsUrl(s);
+  if (/^https:\/\//i.test(s)) {
+    // GitHub camo 代理的签名链接已确定失效，直接丢弃
+    if (/^https:\/\/camo\.githubusercontent\.com\//i.test(s)) return '';
+    return httpsUrl(s);
+  }
   if (/^[A-Za-z0-9._/-]+$/.test(s) && !s.split('/').includes('..') && !s.startsWith('/')) return s;
   return '';
 };
@@ -161,7 +165,7 @@ const titleFrom = (prompt) => {
 const CAT_RULES = [
   [/信息图|infographic|图表|知识卡|知识图|diagram|chart|数据可视化/, 'infographic'],
   [/漫画|comic|manga|连环画|条漫|四格|日漫/, 'comic'],
-  [/贴纸|表情包|表情|sticker|emoji|动图|gif|动画帧/, 'sticker'],
+  [/贴纸|表情包|sticker|emoji|动图|gif|动画帧/, 'sticker'],
   [/3d|手办|盲盒|立体|figurine|isometric|毛绒|粘土/, '3d'],
   [/产品|电商|产品图|product|e-?commerce|mockup|主图|详情图|包装|包装设计/, 'product'],
   [/海报|poster|杂志|封面|cover|editorial|杂志风|广告|横幅|banner/, 'editorial'],

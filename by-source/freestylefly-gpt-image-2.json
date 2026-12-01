@@ -4,7 +4,7 @@
     "zh": "Freestylefly GPT Image 2",
     "en": "Freestylefly GPT Image 2"
   },
-  "updatedAt": "2026-12-01T10:17:23.550Z",
+  "updatedAt": "2026-12-01T10:20:22.481Z",
   "recipes": [
     {
       "id": "ffg-f89f8d0e735a91c5",
@@ -1344,7 +1344,7 @@
       "summary": {
         "zh": "主題：\n花風のまどろみ\n\n主体：\n縦長4:5の写真風ポートレート。白と黄色のマーガレット、オレンジ色の小花が密に咲く夏の草花畑に、成熟した大人の女性が仰向けで静かに横たわっている。人物は画面下部から中央にかけて大きく入り、顔は中央やや右、胸元から肩までは画面下側に収まる。周囲の花が画面全体を埋め、対角線方向に流れる花のモーションブラーが前景を横切る。\n\n人物・表情：\n自然で現実感のある日系ポートレート。暗めのブラウンロングヘアに、薄い前髪と顔まわりのやわらかな毛束。目を閉じ、"
       },
-      "category": "sticker",
+      "category": "photo",
       "tags": [
         "gpt-image-2",
         "photography & realism",
@@ -1386,7 +1386,7 @@
       "summary": {
         "zh": "主題：\n氷越しの夏\n\n主体：\n縦長2:3のリアル写真。透明な大型プラスチックカップの内側から見上げるような超広角フィッシュアイ構図。画面下半分いっぱいに赤いいちご果肉とクラッシュアイスが迫り、中央から太いグリーンのストローが奥へ一直線に伸びる。丸く歪んだカップの開口部の向こうに、女性の顔が中央に大きく収まる。\n\n人物・表情：\n自然で現実感のある若い女性。黒髪に近いダークブラウンの髪を高めのお団子にまとめ、薄い前髪と顔まわりの後れ毛が日差しで細く光っている。透明感のあるナチュラ"
       },
-      "category": "sticker",
+      "category": "product",
       "tags": [
         "gpt-image-2",
         "products & e-commerce",
@@ -1727,7 +1727,7 @@
       "summary": {
         "zh": "俯拍镜头，高角度顶机位，自上而下俯瞰一位年轻的东亚裔女性，她有着精致的东亚五官和柔顺的黑发。她蹲在花园小径上，轻轻逗弄一只毛茸茸的橘猫。头顶密密的枝叶滤过阳光，形成灵动的“木漏日”效果——跃动、圆形的光斑在她的肌肤和猫毛上流转舞动。空气中悬浮着淡淡的潮湿薄雾，捕捉住光束，营造出柔和可见的立体光柱（丁达尔效应）。当她仰头朝向镜头时，一层轻雾柔化了画面边缘，增添梦幻氛围。她的表情从略带俏皮的轻噘嘴，渐渐转为眼角堆起细纹的真挚笑容，斑驳的光线恰好勾勒出她肌肤的细腻纹理和眼中盈盈的水"
       },
-      "category": "sticker",
+      "category": "3d",
       "tags": [
         "gpt-image-2",
         "photography & realism",
@@ -1810,7 +1810,7 @@
       "summary": {
         "zh": "围绕具体主题内容生成一张明亮清爽的图文合成视觉：画面以大面积高明度纯净色场承托主体，背景平整、通风、没有复杂景深，视觉重心由下方被大胆裁切的人像或真实主体建立，只露出最有记忆点的局部，使主体像从画面边缘进入。主体上方叠放一个极简图形符号或拟物角色，它要像轻轻坐在主体头顶或贴合轮廓生长出来，形体圆润、边缘干净、表情或结构由少量粗线完成，兼具标识感和亲近感。文字是画面的主动角色：顶部使用大号手写感标题，字距松、笔画柔软，像一句轻声招呼；中心用更强的竖向或轴向标题建立层级；边缘安放"
       },
-      "category": "sticker",
+      "category": "editorial",
       "tags": [
         "gpt-image-2",
         "posters & typography",
@@ -1970,6 +1970,49 @@
       },
       "author": "@AiwithLariab",
       "cover": "https://cdn.jsdelivr.net/gh/freestylefly/awesome-gpt-image-2@main/data/images/case503.jpg",
+      "tested": [
+        "gpt-image-2"
+      ]
+    },
+    {
+      "id": "ffg-5344c4110f483793",
+      "title": {
+        "zh": "黑桃国王递归扑克牌"
+      },
+      "summary": {
+        "en": "Use my uploaded face image as the primary identity reference. Preserve my exact facial identity with extremely high fidelity: identical facial structure, jawline, cheekbones, eye shape, eyebrows, nose, lips, beard pattern, hairstyle, hair t"
+      },
+      "category": "editorial",
+      "tags": [
+        "gpt-image-2",
+        "characters & people",
+        "ui",
+        "poster",
+        "realistic",
+        "tech"
+      ],
+      "inputs": [
+        {
+          "name": "image1",
+          "label": {
+            "zh": "参考图",
+            "en": "Reference image"
+          }
+        }
+      ],
+      "slots": [],
+      "prompt": "Use my uploaded face image as the primary identity reference. Preserve my exact facial identity with extremely high fidelity: identical facial structure, jawline, cheekbones, eye shape, eyebrows, nose, lips, beard pattern, hairstyle, hair texture, skin tone, skin texture, and overall recognizable appearance. Do not beautify, alter, or reinterpret my face. Maintain realistic anatomy and authentic likeness.\n\nCreate an ultra-detailed, cinematic, surreal luxury playing-card artwork.\n\nThe main subject is me as the King of Spades, occupying the full design of a magnificent, royal Ace-quality playing card. I wear elaborate black-and-silver spade-themed regalia, a crown forged from obsidian and polished steel, intricate embroidered armor, and flowing royal garments decorated with subtle spade symbols. My expression is calm, intelligent, and powerful.\n\nIn my right hand, I am holding a pristine Ace of Spades card.\n\nThe creative twist: the Ace of Spades I am holding is not a normal card. It contains another complete playing-card illustration. Inside that card, I again appear as the King of Spades, and that entire card is being elegantly held between the fingers of a majestic Queen of Hearts. The Queen is graceful, regal, and visually striking, dressed in rich crimson and gold royal attire adorned with heart motifs.\n\nThe illusion continues with subtle recursive storytelling: the Queen of Hearts appears to be examining the card with fascination, creating a “card within a card” visual paradox. The composition should feel like a legendary tale of power, strategy, love, and destiny intertwined.\n\nAdd impossible Escher-inspired visual design elements:\n•Infinite recursion effect\n•Card-world folding into itself\n•Floating spade and heart symbols transforming into ravens and rose petals\n•Ornate golden borders extending beyond physical card edges\n•Royal chess pieces suspended in midair\n•Fractal patterns hidden within the card engravings\n•Elegant smoke forming suit symbols\n•Dimensional portals emerging from card corners\n\nStyle: ultra-realistic fantasy realism mixed with luxury casino art, Renaissance royal portraiture, and modern cinematic concept art.\n\nLighting: dramatic chiaroscuro, volumetric god rays, rich contrast, glowing metallic highlights, subtle magical energy around the Ace of Spades.\n\nColor palette:\n•Deep blacks\n•Silver chrome\n•Ivory white\n•Crimson red\n•Antique gold accents\n\nComposition:\n•Vertical masterpiece\n•Museum-quality detail\n•Hyper-realistic textures\n•Intricate card engravings\n•Perfectly symmetrical playing-card aesthetics blended with cinematic depth\n•Sharp focus on my face\n•Extremely high identity fidelity\n•Epic storytelling through visual symbolism\n\nThe final image should feel like the cover of a legendary fantasy card game where the King of Spades has become self-aware, existing across multiple layers of reality while being held in the hands of fate itself, represented by the Queen of Hearts.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "freestylefly/awesome-gpt-image-2",
+        "url": "https://x.com/Professor_134/status/2063244295977800057",
+        "license": "MIT",
+        "author": "@Professor_134"
+      },
+      "author": "@Professor_134",
+      "cover": "https://cdn.jsdelivr.net/gh/freestylefly/awesome-gpt-image-2@main/data/images/case502.jpg",
       "tested": [
         "gpt-image-2"
       ]
@@ -2913,6 +2956,49 @@
       },
       "author": "@oggii_0",
       "cover": "https://cdn.jsdelivr.net/gh/freestylefly/awesome-gpt-image-2@main/data/images/case479.jpg",
+      "tested": [
+        "gpt-image-2"
+      ]
+    },
+    {
+      "id": "ffg-200dd69b70a88134",
+      "title": {
+        "zh": "夹层式品牌编辑海报"
+      },
+      "summary": {
+        "en": "[BRAND NAME]. You are a world-class editorial designer.\n\nSTEP 1, DYNAMIC SUBJECT LOGIC:\n- Subject pick: independently study [BRAND NAME] and choose the right hero subject.\n- Sandwich layering: weave the subject through the background shapes"
+      },
+      "category": "3d",
+      "tags": [
+        "gpt-image-2",
+        "brand & logos",
+        "poster",
+        "realistic",
+        "product",
+        "commerce"
+      ],
+      "inputs": [
+        {
+          "name": "image1",
+          "label": {
+            "zh": "参考图",
+            "en": "Reference image"
+          }
+        }
+      ],
+      "slots": [],
+      "prompt": "[BRAND NAME]. You are a world-class editorial designer.\n\nSTEP 1, DYNAMIC SUBJECT LOGIC:\n- Subject pick: independently study [BRAND NAME] and choose the right hero subject.\n- Sandwich layering: weave the subject through the background shapes. Parts of the car or figure must sit hidden behind geometric blocks, while other parts (wheels, limbs, props) overlap in front of those blocks to fake real 3D depth.\n\nSTEP 2, GRID & GEOMETRY:\n- Layout: a clean 2x2 grid composition.\n- Overlays: drop large bold geometric arcs and circles on top of the grid.\n- Visual balance: place one iconic product prop (a floating key fob for cars, a ball for sports, etc.) in its own quadrant to counterweight the subject.\n\nSTEP 3, SOPHISTICATED MUTED PALETTE:\n- No aggressive neon, no oversaturated colors.\n- Pull [BRAND NAME]'s core colors and shift them into a \"sophisticated muted\" range. Use desaturated, earthy, dusty versions of the brand colors (dusty rose instead of hot pink, sage green instead of bright mint, slate blue instead of royal blue).\n- Finish: matte flat color blocks, zero gradients.\n\nSTEP 4, PHOTOGRAPHY & LIGHTING:\n- Subject style: high-end commercial studio photography.\n- Lighting: soft diffused studio light, gentle highlights, no harsh shadows.\n- Integration: the subject must feel physically embedded into the graphic grid.\n\nSTEP 5, MINIMALIST BRANDING:\n- Drop a clean single-color [BRAND NAME] logo dead-center on one background block. No tagline, just the iconic symbol.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "freestylefly/awesome-gpt-image-2",
+        "url": "https://x.com/iamaiistudio/status/2060000278657839398",
+        "license": "MIT",
+        "author": "@iamaiistudio"
+      },
+      "author": "@iamaiistudio",
+      "cover": "https://cdn.jsdelivr.net/gh/freestylefly/awesome-gpt-image-2@main/data/images/case478.jpg",
       "tested": [
         "gpt-image-2"
       ]
@@ -4032,6 +4118,49 @@
       ]
     },
     {
+      "id": "ffg-4a30a219a9d7663f",
+      "title": {
+        "zh": "奢华机械腕表技术图鉴"
+      },
+      "summary": {
+        "en": "2x2 grid 16:9, do this for 4 most expensive strangest watches ever made:\n\nclass Haute_Horlogerie_DNA:\n    def __init__(self):\n        self.subject = \"[TIMEPIECE]\"\n        self.parents = {\n            \"composition_parent\": \"Exploded movement"
+      },
+      "category": "infographic",
+      "tags": [
+        "gpt-image-2",
+        "products & e-commerce",
+        "infographic",
+        "brand",
+        "3d",
+        "tech"
+      ],
+      "inputs": [
+        {
+          "name": "image1",
+          "label": {
+            "zh": "参考图",
+            "en": "Reference image"
+          }
+        }
+      ],
+      "slots": [],
+      "prompt": "2x2 grid 16:9, do this for 4 most expensive strangest watches ever made:\n\nclass Haute_Horlogerie_DNA:\n    def __init__(self):\n        self.subject = \"[TIMEPIECE]\"\n        self.parents = {\n            \"composition_parent\": \"Exploded movement diagram with transparent case\",\n            \"material_parent\": \"Brushed titanium, sapphire crystal, rose gold gears, alligator leather\",\n            \"graphic_parent\": \"Swiss manufacture technical brochure with elegant data panels\",\n            \"atmosphere_parent\": \"Crisp daylight studio, pure white background, subtle reflection on polished surfaces\"\n        }\n        self.mutations = {\n            \"semantic_mutation\": \"The balance wheel reveals a miniature cosmos ticking inside\",\n            \"information_mutation\": \"Power reserve indicator, frequency, complication callouts, hand-finishing grades, assembly timeline\",\n            \"medium_mutation\": \"Smooth matte premium paper with embossed logo\",\n            \"scale_mutation\": \"Grain-level view of Côtes de Genève finishing and jewel bearings\"\n        }\n        self.style_mix = [0.30, 0.30, 0.25, 0.10, 0.05]\n\n    def generate_subject(self):\n        subject = \"\"\"\n        [TIMEPIECE] shown in its full mechanical glory. The dial, hands, movement,\n        and strap float in perfect alignment against a bright, clean background.\n        Every gear and spring is highlighted with exacting clarity.\n        \"\"\"\n        return render(\n            subject,\n            format=\"luxury watch advertisement with technical insert\",\n            title=\"[MODEL REFERENCE]\",\n            subtitle=\"[MANUFACTURE / COLLECTION]\",\n            constraints=\"bright white space, metallic brilliance, hyper-detailed, modern elegance\"\n        )",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "freestylefly/awesome-gpt-image-2",
+        "url": "https://x.com/Gdgtify/status/2056928396991488312",
+        "license": "MIT",
+        "author": "@Gdgtify"
+      },
+      "author": "@Gdgtify",
+      "cover": "https://cdn.jsdelivr.net/gh/freestylefly/awesome-gpt-image-2@main/data/images/case449.jpg",
+      "tested": [
+        "gpt-image-2"
+      ]
+    },
+    {
       "id": "ffg-a4ecdd704d258aa8",
       "title": {
         "zh": "1942 空战街机电影城"
@@ -4548,6 +4677,49 @@
       ]
     },
     {
+      "id": "ffg-5f2703a5211db19a",
+      "title": {
+        "zh": "层叠纸雕情侣插画"
+      },
+      "summary": {
+        "en": "{\n  \"style\": \"layered paper-cut illustration, papercraft diorama, handcrafted aesthetic\",\n  \"technique\": {\n    \"layering\": \"multiple stacked paper layers with soft drop shadows between each layer\",\n    \"depth\": \"5–7 visible depth planes fro"
+      },
+      "category": "illustration",
+      "tags": [
+        "gpt-image-2",
+        "illustration & art",
+        "realistic",
+        "illustration",
+        "character",
+        "tech"
+      ],
+      "inputs": [
+        {
+          "name": "image1",
+          "label": {
+            "zh": "参考图",
+            "en": "Reference image"
+          }
+        }
+      ],
+      "slots": [],
+      "prompt": "{\n  \"style\": \"layered paper-cut illustration, papercraft diorama, handcrafted aesthetic\",\n  \"technique\": {\n    \"layering\": \"multiple stacked paper layers with soft drop shadows between each layer\",\n    \"depth\": \"5–7 visible depth planes from foreground to background\",\n    \"edges\": \"smooth, rounded, slightly beveled paper-cut edges\",\n    \"texture\": \"subtle paper grain and fibrous texture on all surfaces\",\n    \"shadows\": \"soft, diffused inner shadows beneath each layer suggesting physical depth\"\n  },\n  \"character_design\": {\n    \"proportions\": \"chibi / cute simplified — large round head, small body (1:1.5 ratio)\",\n    \"face\": {\n      \"eyes\": \"small dot eyes, glossy highlight\",\n      \"cheeks\": \"soft circular rosy blush patches\",\n      \"nose\": \"absent or minimal dot\",\n      \"mouth\": \"simple small curve smile\"\n    },\n    \"limbs\": \"short, rounded, stubby limbs\",\n    \"outline\": \"clean smooth silhouette, no sharp corners\"\n  },\n  \"color_palette\": {\n    \"mood\": \"warm, cozy, pastel\",\n    \"tones\": [\"soft cream\", \"dusty rose\", \"sage green\", \"warm peach\", \"sky blue\", \"honey yellow\"],\n    \"saturation\": \"low-to-medium, muted and gentle\",\n    \"background\": \"warm off-white or soft gradient\"\n  },\n  \"lighting\": {\n    \"type\": \"soft ambient light from top-front\",\n    \"highlights\": \"gentle white edge highlights on top layers\",\n    \"shadows\": \"warm light tan/beige shadow tones beneath cut layers\"\n  },\n  \"environment\": {\n    \"foliage\": \"simplified rounded leaf and floral shapes as separate paper layers\",\n    \"ground\": \"curved horizon layers suggesting rolling hills\",\n    \"details\": \"tiny decorative elements — stars, small hearts, dots — cut from paper\"\n  },\n  \"overall_mood\": \"warm, whimsical, cozy, handmade, storybook\",\n  \"render_quality\": \"ultra-detailed papercraft art, studio photography lighting, sharp focus on layer edges\"\n}",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "freestylefly/awesome-gpt-image-2",
+        "url": "https://x.com/Just_sharon7/status/2055368240885641323",
+        "license": "MIT",
+        "author": "@Just_sharon7"
+      },
+      "author": "@Just_sharon7",
+      "cover": "https://cdn.jsdelivr.net/gh/freestylefly/awesome-gpt-image-2@main/data/images/case435.jpg",
+      "tested": [
+        "gpt-image-2"
+      ]
+    },
+    {
       "id": "ffg-98f1f17f9a73ccfe",
       "title": {
         "zh": "大堡礁复古旅行海报"
@@ -4586,6 +4758,49 @@
       },
       "author": "@jzaib4269",
       "cover": "https://cdn.jsdelivr.net/gh/freestylefly/awesome-gpt-image-2@main/data/images/case432.jpg",
+      "tested": [
+        "gpt-image-2"
+      ]
+    },
+    {
+      "id": "ffg-0a1f1256f9bac68e",
+      "title": {
+        "zh": "城市文字旅行海报"
+      },
+      "summary": {
+        "en": "Ultra-high-resolution typography travel poster themed around [CITY NAME]. 16:9 poster ratio.\n\nIMPORTANT: every visible word on the poster must be in English, perfectly spelled, professionally typeset. No distorted letters, no random symbols"
+      },
+      "category": "infographic",
+      "tags": [
+        "gpt-image-2",
+        "posters & typography",
+        "ui",
+        "infographic",
+        "poster",
+        "tech"
+      ],
+      "inputs": [
+        {
+          "name": "image1",
+          "label": {
+            "zh": "参考图",
+            "en": "Reference image"
+          }
+        }
+      ],
+      "slots": [],
+      "prompt": "Ultra-high-resolution typography travel poster themed around [CITY NAME]. 16:9 poster ratio.\n\nIMPORTANT: every visible word on the poster must be in English, perfectly spelled, professionally typeset. No distorted letters, no random symbols, no broken text, no AI gibberish.\n\nCORE COMPOSITION:\nPlace the giant English word \"[CITY_NAME]\" front and center. Each letter is a tall, bold, elongated sans-serif form, and each one frames a different illustrated scene from the city, like a row of gallery windows. Spread landmarks, streets, transport, nature, culture, and architecture across the letters so the scenes flow from one letter into the next as a single connected urban panorama.\n\nTOP HORIZONTAL STRIP:\nAcross the top of the poster, a thin panoramic band: city skyline silhouettes, cars, trams or trains, boats where it fits, birds, clouds, sun. Keep it minimalist, elegant, rhythmically balanced.\n\nSTYLE: mid-century modern editorial poster, Swiss graphic design, minimal vector illustration, architectural infographic feel, travel typography poster, flat geometric illustration, ultra-clean composition, premium magazine design, screen-print poster vibe, retro-futuristic travel branding.\n\nILLUSTRATION:\nFlat vector shapes only. No realism, no gradients, no noise. Clean geometric shadows, simplified architectural forms, a mix of map-like top-down with side-view cityscape. Subtle line-art details, crisp vector edges, strong negative space, harmonious rhythm between the letters.\n\nTYPOGRAPHY:\nGiant bold sans-serif, letters fill most of the canvas height. Pixel-perfect alignment. Each letter acts as its own framed illustration panel. Soft rounded corners where it suits. Editorial spacing. Print-ready and geometrically clean.\n\nCOLOR PALETTE:\nPull a cohesive palette inspired by [CITY_NAME]:\ncoastal city -> aqua, sand, coral, muted teal\ndesert city -> terracotta, beige, warm cream\ncyber city -> mint, navy, steel blue\nhistoric European city -> dusty rose, olive green, parchment\nMuted pastels, soft vintage travel-poster colors, low saturation. Max 4 to 6 colors.\n\nCONTENT:\nInclude iconic landmarks, famous streets and transport, local urban patterns, nearby nature, skyline silhouettes, bridges/rivers/coastline if relevant, culturally symbolic architecture, recognizable local atmosphere.\n\nCOMPOSITION:\nCentered typography on a white or soft ivory background. Lots of breathing room. The top panoramic strip balances the heavy typography below. Asymmetrical but visually balanced. Each letter shows its own scene depth and perspective. Museum-quality poster hierarchy.\n\nMOOD: premium, intellectual, calm, design-forward, travel-editorial, stylish enough for a museum gift-shop wall.\n\nQUALITY: 8K ultra-detailed, print-ready, razor-sharp vector edges, flawless typography, zero distorted text, zero random characters, zero spelling errors, zero AI artifacts.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "freestylefly/awesome-gpt-image-2",
+        "url": "https://x.com/iamaiistudio/status/2054563354899857757",
+        "license": "MIT",
+        "author": "@iamaiistudio"
+      },
+      "author": "@iamaiistudio",
+      "cover": "https://cdn.jsdelivr.net/gh/freestylefly/awesome-gpt-image-2@main/data/images/case431.jpg",
       "tested": [
         "gpt-image-2"
       ]
@@ -5016,6 +5231,49 @@
       },
       "author": "@NyaiiBubu",
       "cover": "https://cdn.jsdelivr.net/gh/freestylefly/awesome-gpt-image-2@main/data/images/case417.jpg",
+      "tested": [
+        "gpt-image-2"
+      ]
+    },
+    {
+      "id": "ffg-67e0bdb7b6c549d4",
+      "title": {
+        "zh": "Earth Signs 角色 Scrapbook"
+      },
+      "summary": {
+        "en": "CREATE A NEW IMAGE USING THE PROVIDED FEMALE SUBJECT AS THE ONLY REFERENCE. Preserve her exact facial features, identity, and characteristics with zero alteration.\n\nMAIN SUBJECT — EARTH ELEMENT\nShe represents the Earth element as a whole: g"
+      },
+      "category": "editorial",
+      "tags": [
+        "gpt-image-2",
+        "characters & people",
+        "ui",
+        "realistic",
+        "illustration",
+        "tech"
+      ],
+      "inputs": [
+        {
+          "name": "image1",
+          "label": {
+            "zh": "参考图",
+            "en": "Reference image"
+          }
+        }
+      ],
+      "slots": [],
+      "prompt": "CREATE A NEW IMAGE USING THE PROVIDED FEMALE SUBJECT AS THE ONLY REFERENCE. Preserve her exact facial features, identity, and characteristics with zero alteration.\n\nMAIN SUBJECT — EARTH ELEMENT\nShe represents the Earth element as a whole: grounded, elegant, sensual, calm, stable, patient, quietly powerful, and naturally luxurious. Relaxed grounded posture, standing or seated, soft natural hand placement, composed feminine body language, rooted presence.\n\nOUTFIT\nSingle cohesive Earth-inspired editorial look in olive, sage, taupe, mocha, beige, clay, cream, moss, and warm neutrals. Soft-structured elegant silhouette with subtle tailoring, draping, texture contrast, or layered structure. Fabrics: linen, cotton, matte satin, knit, suede-like textures, soft tailoring. Minimal refined gold or natural-toned accessories.\n\nHAIR\nSoft ash brown with natural dimension. Healthy, polished, softly voluminous waves or smooth blowout with subtle shine, controlled texture, face-framing strands, grounded and luxurious feel.\n\nMAKEUP\nKorean soft-glow base with earthy tones. Warm beige-rose, terracotta, tawny, or nude peach blush. Eyes in taupe, mocha, caramel, muted bronze, olive-brown. Soft liner, champagne-beige highlight, satin or velvet nude/mocha lips. Overall polished, sensual quiet-luxury aesthetic.\n\nENVIRONMENT\nGrounded editorial Earth-inspired setting with stone, wood, linen, botanicals, dried plants, natural fabrics, rustic-luxury styling, warm daylight or diffused editorial lighting, soft shadows, serene cinematic stillness. Palette: cream, olive, moss, clay, taupe, beige, muted green, warm brown.\n\nCHIBI MINI-ME SYSTEM\nSurround her with multiple medium-sized realistic 3D chibi mini-me versions with identical face, hair, and identity. High-end doll-like styling with oversized heads, petite bodies, glossy eyes, realistic hair, detailed makeup, miniature fashion outfits, soft cinematic 3D lighting.\n\nEARTH SIGN CHIBIS\nTaurus — sensual soft-luxury romantic styling, knit or elegant feminine neutral outfit, rich textures, gold accents. Ultra-long segmented twin low ponytails tied with white fabric bands flowing dramatically around the frame.\nVirgo — refined perfectionist aesthetic with polished minimalist tailoring, clean lines, structured mini dress or sophisticated co-ord styling.\nCapricorn — sleek power-dressing with blazer dress or tailored set, sharp silhouette, understated luxury. Hair pulled into ultra-long sculptural braid wrapped with gold chains and metallic ornaments.\n\nDOODLES + SCRAPBOOK OVERLAY\nHand-drawn earthy scrapbook doodles: leaves, vines, flowers, branches, mushrooms, butterflies, stars, sparkles, stones, hearts, sun doodles, botanical icons. Cozy ink-pen texture.\n\nHandwritten text:\n“EARTH SIGNS”\n“grounded and glowing”\n“soft strength”\n“rooted in beauty”\n“quiet luxury”\n“stable energy”\n“calm power”\n“naturally magnetic”\n\nFact bubbles:\n“Element: Earth”\n“Signs: Taurus, Virgo, Capricorn”\n“Traits: grounded, loyal, elegant”\n“Energy: stable, refined, dependable”\n\nCOMPOSITION\nMain subject centered and dominant. Chibis placed dynamically around shoulders, hands, sides, and lower frame. Doodles layered naturally throughout like a scrapbook. Balanced, expressive, premium composition.\n\nSTYLE\nCinematic editorial lifestyle image, fashion-meets-illustration hybrid, high detail, sharp focus, warm neutral tones, subtle realism grain, realistic human rendering with stylized 3D chibis and hand-drawn overlays. Social-media-ready premium aesthetic.\n\nCAMERA\nEye-level or slightly above, medium full-body or 3/4 framing, 35mm or 50mm lifestyle portrait look, crisp details with soft atmospheric depth.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "freestylefly/awesome-gpt-image-2",
+        "url": "https://x.com/ZaraIrahh/status/2053075976469512686",
+        "license": "MIT",
+        "author": "@ZaraIrahh"
+      },
+      "author": "@ZaraIrahh",
+      "cover": "https://cdn.jsdelivr.net/gh/freestylefly/awesome-gpt-image-2@main/data/images/case416.jpg",
       "tested": [
         "gpt-image-2"
       ]
@@ -6901,6 +7159,49 @@
       ]
     },
     {
+      "id": "ffg-0788979fc9366e21",
+      "title": {
+        "zh": "VELORA 奢华香水广告海报"
+      },
+      "summary": {
+        "en": "{\n  \"image_type\": \"luxury perfume advertisement poster\",\n  \"resolution\": \"4K ultra HD (4096x5120)\",\n  \"aspect_ratio\": \"portrait (4:5)\",\n  \"style\": {\n    \"aesthetic\": \"high-end fragrance campaign (Tom Ford, Dior inspired)\",\n    \"tone\": \"dark"
+      },
+      "category": "editorial",
+      "tags": [
+        "gpt-image-2",
+        "posters & typography",
+        "ui",
+        "poster",
+        "realistic",
+        "tech"
+      ],
+      "inputs": [
+        {
+          "name": "image1",
+          "label": {
+            "zh": "参考图",
+            "en": "Reference image"
+          }
+        }
+      ],
+      "slots": [],
+      "prompt": "{\n  \"image_type\": \"luxury perfume advertisement poster\",\n  \"resolution\": \"4K ultra HD (4096x5120)\",\n  \"aspect_ratio\": \"portrait (4:5)\",\n  \"style\": {\n    \"aesthetic\": \"high-end fragrance campaign (Tom Ford, Dior inspired)\",\n    \"tone\": \"dark luxury, sensual, elegant, powerful\",\n    \"color_grading\": \"deep black shadows with rich golden highlights and warm amber glow\",\n    \"lighting\": \"cinematic spotlight + golden rim light + soft fill light, dramatic shadows\",\n    \"contrast\": \"high cinematic contrast\",\n    \"depth_of_field\": \"shallow, sharp focus on face and perfume bottle\"\n  },\n  \"camera\": {\n    \"type\": \"85mm portrait lens\",\n    \"aperture\": \"f/1.6\",\n    \"angle\": \"slightly low angle, premium perspective\",\n    \"framing\": \"model upper body + product foreground\"\n  },\n  \"subject\": {\n    \"gender\": \"female\",\n    \"age_appearance\": \"young adult\",\n    \"expression\": \"confident, sensual, calm\",\n    \"styling\": {\n      \"hair\": \"voluminous, slightly messy, glossy strands with golden highlights\",\n      \"makeup\": \"soft glam, glowing skin, bold lips\",\n      \"outfit\": \"brown tailored blazer with patterned silk scarf\",\n      \"accessory\": \"thin transparent eyeglasses\"\n    }\n  },\n  \"product\": {\n    \"type\": \"luxury perfume bottle\",\n    \"brand\": \"VELORA PARFUMS\",\n    \"label\": \"EAU DE PARFUM\",\n    \"design\": \"clear crystal glass bottle, golden liquid inside, metallic gold cap\",\n    \"placement\": \"bottom center foreground on glossy black marble surface\",\n    \"effects\": \"strong reflections, golden glow, subtle condensation, cinematic shine\"\n  },\n  \"environment\": {\n    \"background\": \"dark blurred luxury interior with warm golden light streaks\",\n    \"surface\": \"black marble with reflections\",\n    \"extra_elements\": \"small flowers near bottle, golden particles, soft smoke\"\n  },\n  \"typography\": {\n    \"logo\": \"V monogram + VELORA PARFUMS\",\n    \"headline\": \"Not just a scent, It’s your Signature.\",\n    \"tagline\": \"A fragrance that speaks before you do.\",\n    \"secondary\": \"Own your essence. Leave a legacy.\",\n    \"features\": [\n      \"Long Lasting\",\n      \"Premium Ingredients\",\n      \"Crafted with Passion\"\n    ],\n    \"notes\": [\n      \"Top: Pear, Bergamot, Pink Pepper\",\n      \"Heart: Jasmine, Rose, Orris\",\n      \"Base: Vanilla, Patchouli, Musk\"\n    ],\n    \"font_style\": \"luxury serif + elegant handwritten script\",\n    \"color\": \"gold metallic\",\n    \"placement\": \"top left + mid left + bottom balanced layout\"\n  },\n  \"post_processing\": {\n    \"sharpness\": \"ultra sharp on face and bottle\",\n    \"glow\": \"golden cinematic glow\",\n    \"retouch\": \"high-end editorial finish\",\n    \"vignette\": \"subtle dark vignette\"\n  },\n  \"mood\": \"premium luxury perfume campaign, cinematic, bold brand identity\",\n  \"quality\": \"hyper-realistic, 4K ultra HD, commercial grade, award-winning fragrance ad\"\n}",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "freestylefly/awesome-gpt-image-2",
+        "url": "https://x.com/akkiwani703/status/2049778680969437564",
+        "license": "MIT",
+        "author": "@akkiwani703"
+      },
+      "author": "@akkiwani703",
+      "cover": "https://cdn.jsdelivr.net/gh/freestylefly/awesome-gpt-image-2@main/data/images/case367.jpg",
+      "tested": [
+        "gpt-image-2"
+      ]
+    },
+    {
       "id": "ffg-600b4cdf20cc06a7",
       "title": {
         "zh": "咖啡馆写实照片与 2D 涂鸦叠加"
@@ -6982,6 +7283,49 @@
       },
       "author": "@Gdgtify",
       "cover": "https://cdn.jsdelivr.net/gh/freestylefly/awesome-gpt-image-2@main/data/images/case365.jpg",
+      "tested": [
+        "gpt-image-2"
+      ]
+    },
+    {
+      "id": "ffg-b3dfdc6efe322a6f",
+      "title": {
+        "zh": "奢华个人色彩档案信息图"
+      },
+      "summary": {
+        "en": "LUXURY PERSONAL COLOR PROFILE — EDITORIAL LAYOUT\nStudio portrait of subject as anchor — skin retouched to luminous glass-like perfection, preserved natural structure, realistic pore texture, soft directional key lighting, no facial alterati"
+      },
+      "category": "infographic",
+      "tags": [
+        "gpt-image-2",
+        "charts & infographics",
+        "ui",
+        "infographic",
+        "realistic",
+        "tech"
+      ],
+      "inputs": [
+        {
+          "name": "image1",
+          "label": {
+            "zh": "参考图",
+            "en": "Reference image"
+          }
+        }
+      ],
+      "slots": [],
+      "prompt": "LUXURY PERSONAL COLOR PROFILE — EDITORIAL LAYOUT\nStudio portrait of subject as anchor — skin retouched to luminous glass-like perfection, preserved natural structure, realistic pore texture, soft directional key lighting, no facial alteration. Background: warm ecru parchment with subtle linen grain texture. Layout reads like a Vogue Italia beauty supplement printed on heavyweight matte stock. Structured editorial grid, 3-column asymmetric, wide negative space, serif condensed display headers, all labels in spaced uppercase tracking, cohesive warm ivory/sand/ecru background system throughout all panels, ultra-photorealistic 8K, soft diffused studio lighting, flat elegant surfaces, no drop shadows.\nPANELS:\n① UNDERTONE DIAGNOSIS — Tonal spectrum bar from cool ash to warm amber, precision needle marker on subject's reading. Labels: Cool / Neutral-Cool / Neutral / Neutral-Warm / Warm. Fine annotation text.\n② SEASONAL COLOR PALETTE — 10–12 fabric-textured swatches in subject's optimal season. Each labeled with poetic color name and HEX. Grouped: Power Colors / Softest Options / Harmonizing Neutrals.\n③ COLORS TO AVOID — Desaturated row of clashing tones with fine editorial strikethrough. Clean, non-harsh presentation.\n④ MAKEUP CARTOGRAPHY — Eyeshadow gradient dust swatches / blush tones fanned on skin strip / lip spectrum barely-there to bold / highlighter finishes labeled: champagne, rose gold, pearlescent ivory.\n⑤ HAIR COLOR SPECTRUM — Curved gradient strip: base, dimension, highlight, contrast tones. Gold bracket indicators on best options.\n⑥ JEWELRY & METAL GUIDE — Flat-lay editorial render: yellow gold, rose gold, oxidized silver, platinum finishes alongside complementary stone tones. Minimal styling.\n⑦ YOU IN YOUR PALETTE — 3–4 editorial lookbook frames, subject in palette-correct outfits. Mood labels: Quiet Luxury / Off-Duty Editorial / Evening Presence.\n⑧ CAPSULE WARDROBE GRID — Outfit flatlay: tops, bottoms, outerwear, shoes, bag — all palette-correct. Coordinating lines showing interchangeability. Net-a-Porter editorial aesthetic.\n⑨ PRINTS & PATTERNS — 4 fabric print thumbnails: micro geometric, tonal abstract, classic stripe, floral scale. One-line styling note per print.\n⑩ STYLE ARCHETYPE — Single typographic panel. Style identity title set large (e.g. \"Modern Romantic / Warm Classicist\"). Three defining aesthetic words. Four-line editorial wardrobe philosophy note.\nRENDER SPECS: Ultra-photorealistic, 8K, editorial magazine print quality, warm neutral color grading, soft diffused studio lighting consistent across all panels, one serif display font + one fine sans-serif body font, no gradients, flat matte surfaces only.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "freestylefly/awesome-gpt-image-2",
+        "url": "https://x.com/meng_dagg695/status/2049822844918575586",
+        "license": "MIT",
+        "author": "@meng_dagg695"
+      },
+      "author": "@meng_dagg695",
+      "cover": "https://cdn.jsdelivr.net/gh/freestylefly/awesome-gpt-image-2@main/data/images/case364.jpg",
       "tested": [
         "gpt-image-2"
       ]
@@ -7280,6 +7624,49 @@
       },
       "author": "@harboriis",
       "cover": "https://cdn.jsdelivr.net/gh/freestylefly/awesome-gpt-image-2@main/data/images/case357.jpg",
+      "tested": [
+        "gpt-image-2"
+      ]
+    },
+    {
+      "id": "ffg-03a3d955b8799a90",
+      "title": {
+        "zh": "过度思考超现实街头 Campaign"
+      },
+      "summary": {
+        "en": "Ultra-realistic conceptual portrait of a young woman with long wavy hair and soft defined features, wearing rose-tinted rectangular sunglasses, an oversized ivory cropped t-shirt, fitted light-wash denim jeans, and clean white sneakers. She"
+      },
+      "category": "editorial",
+      "tags": [
+        "gpt-image-2",
+        "illustration & art",
+        "ui",
+        "poster",
+        "realistic",
+        "tech"
+      ],
+      "inputs": [
+        {
+          "name": "image1",
+          "label": {
+            "zh": "参考图",
+            "en": "Reference image"
+          }
+        }
+      ],
+      "slots": [],
+      "prompt": "Ultra-realistic conceptual portrait of a young woman with long wavy hair and soft defined features, wearing rose-tinted rectangular sunglasses, an oversized ivory cropped t-shirt, fitted light-wash denim jeans, and clean white sneakers. She is sitting casually with a confident yet relaxed posture.\n\nThe twist: she is seated on a large, hyper-realistic version of her own detached head placed on the ground. The head is scaled up, lying sideways, with the same facial features and sunglasses, creating a surreal self-reflection concept.\n\nComposition: centered, full-body shot, neutral studio background with soft blush and cream tones, minimal aesthetic. Clean negative space.\n\nTypography integrated into the background:\n\nHandwritten-style text at the top: \"OVERTHINKING\"\n\nBelow it, smaller text: \"TRAPPED IN MY OWN HEART\" with \"HEART\" crossed out\n\nLarge, rough, scribbled text in deep pink: \"MIND\"\n\nLighting: soft diffused studio lighting, subtle shadows, high detail, fashion editorial quality.\n\nStyle: blend of surrealism and modern luxury streetwear campaign, pastel feminine aesthetic, minimal yet expressive, high-resolution, 8k, sharp focus, natural skin texture.\n\nMood: introspective, emotional weight, identity, self-awareness, quiet confidence.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "freestylefly/awesome-gpt-image-2",
+        "url": "https://x.com/AIwithAliya/status/2049044716642316758",
+        "license": "MIT",
+        "author": "@AIwithAliya"
+      },
+      "author": "@AIwithAliya",
+      "cover": "https://cdn.jsdelivr.net/gh/freestylefly/awesome-gpt-image-2@main/data/images/case356.jpg",
       "tested": [
         "gpt-image-2"
       ]
@@ -8343,6 +8730,49 @@
       ]
     },
     {
+      "id": "ffg-02cca3803b564ede",
+      "title": {
+        "zh": "沉香玫瑰悬浮幻景"
+      },
+      "summary": {
+        "zh": "[中文]\n{\n  \"master_prompt_type\": \"超精细8K AI图像生成\",\n  \"global_settings\": {\n    \"resolution\": \"8K UHD\",\n    \"aspect_ratio\": \"2:3 竖版\",\n    \"render_quality\": \"极致锐度、超微细节、电影级光效\",\n    \"style\": \"超现实商业产品摄影\",\n    \"color_profile\": \"温暖金调搭配柔和琥珀高光\",\n    \"env"
+      },
+      "category": "product",
+      "tags": [
+        "gpt-image-2",
+        "products & e-commerce",
+        "ui",
+        "poster",
+        "realistic",
+        "tech"
+      ],
+      "inputs": [
+        {
+          "name": "image1",
+          "label": {
+            "zh": "参考图",
+            "en": "Reference image"
+          }
+        }
+      ],
+      "slots": [],
+      "prompt": "[中文]\n{\n  \"master_prompt_type\": \"超精细8K AI图像生成\",\n  \"global_settings\": {\n    \"resolution\": \"8K UHD\",\n    \"aspect_ratio\": \"2:3 竖版\",\n    \"render_quality\": \"极致锐度、超微细节、电影级光效\",\n    \"style\": \"超现实商业产品摄影\",\n    \"color_profile\": \"温暖金调搭配柔和琥珀高光\",\n    \"environment\": {\n      \"location\": \"古老中东市场走廊\",\n      \"architecture\": {\n        \"walls\": \"岁月痕迹的粗糙石墙与可见纹理\",\n        \"arches\": \"背景巨型石拱\",\n        \"floor\": \"暖棕色石材地面\"\n      },\n      \"background_elements\": [\n        \"装满香料的木架\",\n        \"袋装与碗装干货\",\n        \"悬挂草药束\",\n        \"散发暖黄光的传统金属灯笼\"\n      ],\n      \"lighting\": {\n        \"primary\": \"柔和金色环境光\",\n        \"secondary\": \"两侧暖灯笼辉光\",\n        \"atmosphere\": \"薄雾增强光线漫射\"\n      }\n    },\n    \"main_subject\": {\n      \"type\": \"香水瓶\",\n      \"position\": \"中心前景\",\n      \"placement\": \"置于华丽木桌之上\",\n      \"material\": {\n        \"bottle\": \"透明清玻璃\",\n        \"cap\": \"黄金金属矩形瓶盖\",\n        \"liquid\": \"淡金香水液体\"\n      },\n      \"design\": {\n        \"shape\": \"圆角矩形瓶身\",\n        \"finish\": \"高光反射表面\",\n        \"label\": \"无可见标签\"\n      },\n      \"table\": {\n        \"material\": \"深色雕花木材\",\n        \"shape\": \"方形台面\",\n        \"details\": [\n          \"繁复花卉与几何雕刻\",\n          \"金色镶嵌装饰\",\n          \"抛光表面映光\"\n        ]\n      },\n      \"floating_elements\": {\n        \"composition_style\": \"竖向成分堆叠\",\n        \"motion\": \"成分悬浮并伴随旋转金光\",\n        \"effects\": [\n          \"发光粒子\",\n          \"闪耀尘埃\",\n          \"柔光尾迹连接元素\"\n        ],\n        \"elements_order_top_to_bottom\": [\n          {\n            \"ingredient\": \"琥珀树脂\",\n            \"appearance\": \"半透明金棕树脂块\",\n            \"glow\": \"温暖内发光\"\n          },\n          {\n            \"ingredient\": \"大马士革玫瑰\",\n            \"appearance\": \"盛放粉色玫瑰\",\n            \"details\": [\n              \"柔软层叠花瓣\",\n              \"自然绿叶\",\n              \"轻飘附近花瓣\"\n            ]\n          },\n          {\n            \"ingredient\": \"白麝香\",\n            \"appearance\": \"光滑白水晶状石块\",\n            \"additional\": \"石下细白粉末\"\n          },\n          {\n            \"ingredient\": \"陈年沉香\",\n            \"appearance\": \"深棕木片\",\n            \"texture\": \"粗糙纤维木纹\",\n            \"effect\": \"缕缕白烟上升\"\n          }\n        ]\n      },\n      \"text_elements\": {\n        \"title\": {\n          \"text\": \"精致叙利亚香水\",\n          \"font_style\": \"优雅衬线体\",\n          \"color\": \"金色\",\n          \"position\": \"顶部中央\"\n        },\n        \"subtitle\": {\n          \"text\": \"奢华叙利亚香水\",\n          \"font_style\": \"较小衬线体\",\n          \"color\": \"金色\",\n          \"position\": \"主标题下方\"\n        },\n        \"ingredient_labels\": [\n          {\n            \"title\": \"纯琥珀\",\n            \"description\": \"来自自然深处的珍贵树脂\"\n          },\n          {\n            \"title\": \"大马士革玫瑰\",\n            \"description\": \"美丽与叙利亚传承的象征\"\n          },\n          {\n            \"title\": \"白麝香\",\n            \"description\": \"干净、粉感、永恒优雅的香氛\"\n          },\n          {\n            \"title\": \"陈年沉香\",\n            \"description\": \"深邃温暖、浓郁烟熏木香\"\n          }\n        ],\n        \"typography_details\": {\n          \"connector_lines\": \"细弯金线连接文字与成分\",\n          \"icons\": \"线末端小圆点标记\"\n        },\n        \"opacity\": \"轻微半透明\"\n      }\n    },\n    \"overall_mood\": {\n      \"tone\": \"奢华、温暖、优雅\",\n      \"theme\": \"传承香水工艺\",\n      \"visual_feel\": \"浓郁、高端、电影级广告\"\n    }\n  }\n}\n\n[English]\n{\n  \"master_prompt_type\": \"Ultra-detailed 8K AI image generation\",\n  \"global_settings\": {\n    \"resolution\": \"8K UHD\",\n    \"aspect_ratio\": \"2:3 vertical\",\n    \"render_quality\": \"extreme sharpness, ultra-fine detail, cinematic lighting\",\n    \"style\": \"hyper-realistic commercial product photography\",\n    \"color_profile\": \"warm golden tones with soft amber highlights\",\n    \"environment\": {\n      \"location\": \"ancient Middle Eastern market corridor\",\n      \"architecture\": {\n        \"walls\": \"aged stone walls with visible texture and wear\",\n        \"arches\": \"large stone archway in background\",\n        \"floor\": \"stone flooring, warm brown tone\"\n      },\n      \"background_elements\": [\n        \"wooden shelves filled with spices\",\n        \"sacks and bowls of dried goods\",\n        \"hanging bundles of herbs\",\n        \"traditional metal lanterns emitting warm yellow light\"\n      ],\n      \"lighting\": {\n        \"primary\": \"soft golden ambient light\",\n        \"secondary\": \"warm lantern glow from both sides\",\n        \"atmosphere\": \"slight haze enhancing light diffusion\" \"main_subject\": {\n          \"type\": \"perfume bottle\",\n          \"position\": \"center foreground\",\n          \"placement\": \"on top of an ornate wooden table\",\n          \"material\": {\n            \"bottle\": \"transparent clear glass\",\n            \"cap\": \"gold metallic rectangular cap\",\n            \"liquid\": \"light golden perfume liquid\"\n          },\n          \"design\": {\n            \"shape\": \"rectangular bottle with rounded edges\",\n            \"finish\": \"glossy reflective surface\",\n            \"label\": \"no visible label\" \"table\": {\n              \"material\": \"dark carved wood\",\n              \"shape\": \"square top\",\n              \"details\": [\n                \"intricate floral and geometric carvings\",\n                \"golden inlay accents\",\n                \"polished surface reflecting light\" \"floating_elements\": {\n                  \"composition_style\": \"vertical ingredient stack\",\n                  \"motion\": \"ingredients appear suspended with swirling golden light\",\n                  \"effects\": [\n                    \"glowing particles\",\n                    \"sparkling dust\",\n                    \"soft light trails connecting elements\"\n                  ],\n                  \"elements_order_top_to_bottom\": [\n                    {\n                      \"ingredient\": \"amber resin\",\n                      \"appearance\": \"translucent golden-brown resin chunks\",\n                      \"glow\": \"warm internal glow\" \"ingredient\": \"damask rose\",\n                      \"appearance\": \"fully bloomed pink rose\",\n                      \"details\": [\n                        \"soft layered petals\",\n                        \"natural green leaves\",\n                        \"petals gently floating nearby\"\n                      ] \"ingredient\": \"white musk\",\n                      \"appearance\": \"smooth white crystal-like stone\",\n                      \"additional\": \"fine white powder beneath the stone\" \"ingredient\": \"aged agarwood\",\n                      \"appearance\": \"dark brown wooden pieces\",\n                      \"texture\": \"rough, fibrous wood grain\",\n                      \"effect\": \"thin white smoke rising upward\" \"text_elements\": {\n                        \"title\": {\n                          \"text\": \"Exquisite Syrian Perfume\",\n                          \"font_style\": \"elegant serif\",\n                          \"color\": \"gold\",\n                          \"position\": \"top center\"\n                        },\n                        \"subtitle\": {\n                          \"text\": \"Luxury Syrian Perfume\",\n                          \"font_style\": \"smaller serif\",\n                          \"color\": \"gold\",\n                          \"position\": \"below main title\"\n                        },\n                        \"ingredient_labels\": [\n                          {\n                            \"title\": \"Pure Amber\",\n                            \"description\": \"Precious resin from the depths of nature\"\n                          } \"title\": \"Damask Rose\",\n                          \"description\": \"Symbol of beauty and Syrian heritage\"\n                        },\n                        {\n                          \"title\": \"White Musk\",\n                          \"description\": \"Clean, powdery scent of timeless elegance\"\n                        },\n                        {\n                          \"title\": \"Aged Agarwood\",\n                          \"description\": \"Rich, smoky wood with deep warmth\"\n                        }\n                      ],\n                      \"typography_details\": {\n                        \"connector_lines\": \"thin curved golden lines connecting text to ingredients\",\n                        \"icons\": \"small circular markers at line endpoints\"\n                      } \"opacity\": \"slightly translucent\"\n                    } \"overall_mood\": \"tone\": \"luxurious, warm, elegant\",\n                    \"theme\": \"heritage perfume craftsmanship\",\n             ",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "freestylefly/awesome-gpt-image-2",
+        "url": "https://x.com/meng_dagg695/status/2011334627290726746",
+        "license": "MIT",
+        "author": "@meng_dagg695"
+      },
+      "author": "@meng_dagg695",
+      "cover": "https://cdn.jsdelivr.net/gh/freestylefly/awesome-gpt-image-2@main/data/images/case327.jpg",
+      "tested": [
+        "gpt-image-2"
+      ]
+    },
+    {
       "id": "ffg-a4e987d17584557e",
       "title": {
         "zh": "红蓝撞色高跟诱惑"
@@ -8393,7 +8823,7 @@
       "summary": {
         "zh": "[中文]\n一位时尚年轻女子坐在老式复古巴士的前缘，身穿红色长风衣、羊毛无檐小便帽、圆形蓝色反光太阳镜、叠层项链和粗犷的棕色皮靴。她有着波浪状金发，带着自信而梦幻的表情，仰望天空。巴士漆面剥落，呈青绿色与铁锈红色调。明亮清澈的蓝天，城市背景建筑极少，柔和日光，电影级色彩分级，浅景深，高端时尚旅行氛围，编辑摄影，超写实，4K分辨率，锐利对焦，自然肌肤质感，戏剧性构图，电影静帧美学。\n\n[English]\nA stylish young woman sitting on the f"
       },
-      "category": "sticker",
+      "category": "photo",
       "tags": [
         "gpt-image-2",
         "scenes & storytelling",
@@ -8565,7 +8995,7 @@
       "summary": {
         "zh": "[中文]\n一个充满趣味的高级时装T台场景，主角是一位自信的女性，正走在奢华时装秀的T台上，身穿一件完全由鸟类制成的非凡高级定制礼服。数百只优雅、色彩鲜艳的鸟类构成了飘逸的雕塑感礼服形状，像活着的羽毛一样层叠，翅膀微微张开，营造出布料和运动的错觉。一些鸟儿在她周围轻轻升入空中，捕捉于飞行瞬间，增添了神奇、超现实的运动感。鸟儿们展现出丰富多样的色彩——彩虹般的蓝色、光芒四射的红色、金黄色和柔和的白色——拥有错综复杂的羽毛细节和自然纹理。她在迈步间摆出姿势，带着快乐、自信的表情，富"
       },
-      "category": "sticker",
+      "category": "illustration",
       "tags": [
         "gpt-image-2",
         "scenes & storytelling",
@@ -8608,7 +9038,7 @@
       "summary": {
         "zh": "[中文]\n超写实高端时尚商业广告大片，使用上传的模特照片作为严格的身份参考。保留精确的面部特征、比例和自然皮肤纹理——无修图，无变形。场景：珊瑚色单色工作室盒，配有光泽反光棋盘格或极简抛光地板。拥有柔和光线渐变的干净几何墙壁。产品：产品放置在前景中心超大位置，因广角透视而占据画面主导地位。包装超清晰，文字完全可读，具有逼真的反射和材质纹理。较小的产品单元可对称放置在背景中。模特姿势：站在产品后方，微蹲或前倾，一只手伸向镜头以创造深度感。强烈自信的表情，时尚态度。相机：低角度"
       },
-      "category": "sticker",
+      "category": "product",
       "tags": [
         "gpt-image-2",
         "products & e-commerce",
@@ -8737,7 +9167,7 @@
       "summary": {
         "zh": "[中文]\n超写实电影级奇幻场景，设定在郁郁葱葱的史前丛林山谷中。一只巨大的棘龙站在浅河边，它那长而类似鳄鱼的巨颚张得很大。一位年轻女子平静地坐在恐龙张开的嘴里，完美居中，双腿微微向前悬挂。她有一头深色直发，表情镇定无畏，皮肤纹理逼真。她身穿合身的黑色长袖短款上衣，蓝色牛仔短裤和黑色及膝战术靴。衣服和腿上可见微小的血迹和轻微划痕，增加了戏剧性的紧张感但并不血腥。她怀里温柔地抱着一只小恐龙幼崽，充满保护欲地抱着它。\n\n在他们身后，一道高耸而充满戏剧性的瀑布顺着覆盖着茂密绿色植被和"
       },
-      "category": "sticker",
+      "category": "editorial",
       "tags": [
         "gpt-image-2",
         "scenes & storytelling",
@@ -8780,7 +9210,7 @@
       "summary": {
         "zh": "[中文]\n{\n  \"prompt\": \"一位年轻男子的超写实电影级双重曝光侧脸肖像，表情专注强烈，皮肤纹理细节丰富，眼神锐利。他的面部与从剪影中浮现的未来主义城市天际线无缝融合，摩天大楼和城市建筑构成了他的颈部和下颌线。深蓝色和鲜艳红色的强烈对比，象征着冲突与力量。抽象的数字划痕、碎裂的玻璃纹理和漏光效果覆盖在面部，营造出戏剧性的效果。干净的白色背景，超精细的灯光，专业电影海报风格，高对比度，清晰聚焦，8K分辨率，逼真的发丝，社论海报构图，现代平面设计美学，戏剧性的氛围，超高"
       },
-      "category": "sticker",
+      "category": "editorial",
       "tags": [
         "gpt-image-2",
         "posters & typography",
@@ -9120,7 +9550,7 @@
       "summary": {
         "zh": "[中文]\n基于此角色和背景，请制作一份类似官方设定资料的角色资料卡。\n・包含三视图：正面、侧面和背面\n・添加角色面部表情的变化・分解并展示服装和装备的详细部分\n・添加色板・包含世界观设定的简要说明\n・总体上，使用有组织的布局（白色背景，插画风格）\n\n[English]\nBased on this character and background, please create a character reference sheet similar to official set"
       },
-      "category": "sticker",
+      "category": "illustration",
       "tags": [
         "gpt-image-2",
         "characters & people",
@@ -9955,7 +10385,7 @@
       "summary": {
         "zh": "[中文]\n生成一张竖版手机截图风格的图片，整体比例接近 9:16。画面中心偏上是一位真人 coser，扮演（角色名称）的二次元角色。人物为写实风格，但五官略带动漫感，皮肤细腻，眼睛稍大，表情温柔地看向镜头，坐在室内的休闲场景中，例如咖啡厅或酒吧吧台前，背景有符合场景的道具。画面最上方加入手机系统状态栏 UI，包括时间、电量、信号、网络等图标，让整张图看起来像手机截图。画面底部叠加一块宽大的半透明 galgame 风格对话框，对话框左侧放一个与画面人物对应的动漫或 Q 版头像；"
       },
-      "category": "sticker",
+      "category": "photo",
       "tags": [
         "gpt-image-2",
         "ui & interfaces",
@@ -11926,7 +12356,7 @@
       "summary": {
         "zh": "[中文]\n9:16 的图片，生成一张哔哩哔哩直播的截图，里面是 户晨风在直播，户晨风表情开心，手里拿着牌子，牌子里写着 “Austin总太性情了，大家给Austin总点点关注。”\n\n[English]\nA 9:16 image, generate a screenshot of a Bilibili live stream, inside is Hu Chenfeng broadcasting live, Hu Chenfeng has a happy expression,"
       },
-      "category": "sticker",
+      "category": "illustration",
       "tags": [
         "gpt-image-2",
         "ui & interfaces",
@@ -12223,7 +12653,7 @@
       "summary": {
         "zh": "[中文]\n9:16 竖版 — 一个 3x3 网格拼贴（九张图片）形成一系列韩国偶像肖像摄影。每一帧都呈现同一位年轻的韩国女性偶像，在所有九张镜头中保持 100% 一致的面部特征、比例、发型和身份。自然、超逼真的皮肤纹理，无修图，无磨皮。干净的偶像风格极简妆容，柔和的光泽，微妙的瑕疵。发型：长发、蓬松的黑发，微乱，在所有帧中保持一致（自然松散的垂落，轻微的动感）。服装：连贯的韩国偶像摄影造型 — 白色衬衫 + 短款下装（或简单的中性色调服装），青春、干净、略带休闲但有造型感。所"
       },
-      "category": "sticker",
+      "category": "photo",
       "tags": [
         "gpt-image-2",
         "photography & realism",
@@ -12309,7 +12739,7 @@
       "summary": {
         "zh": "[中文]\n{\n  \"prompt\": {\n    \"style_and_tech\": \"手机照片，老式CCD相机美学，刺眼的闪光灯，颗粒感，昏暗杂乱的室内光线，抓拍快照感觉，轻微的运动模糊\",\n    \"subject\": \"年轻的韩国女偶像，温柔纯真的外表\",\n    \"pose\": \"动作进行中，微微转头看向镜头，仿佛刚刚注意到正在被拍照，肩膀微微耸起\",\n    \"expression\": \"眼睛微微睁大，因惊讶而微微张开的嘴唇，害羞且猝不及防的表情\",\n    \"cl"
       },
-      "category": "sticker",
+      "category": "photo",
       "tags": [
         "gpt-image-2",
         "photography & realism",
@@ -12688,7 +13118,7 @@
       "summary": {
         "zh": "[中文]\n生成一张高质量二次元美少女图片。\n\n 角色设定：\n\n- 年龄：17岁\n- 发型：双马尾，颜色：樱花粉，发梢带点渐变紫色\n - 眼睛：大而明亮，紫色瞳孔，有星星高光\n - 服装：JK制服，白色衬衫，深蓝色格子裙，红色领结\n - 配饰：白色过膝袜，棕色小皮鞋，头上戴一个粉色蝴蝶结\n\n风格要求：\n - 日系动画风格，线条清晰 - 色彩鲜艳，对比度高 - 光影柔和，有层次感\n- 背景：樱花树下，花瓣飘落，远处是学校教学楼  表情：微笑，有点害羞 姿势：站姿，双手放在身后，身"
       },
-      "category": "sticker",
+      "category": "handdrawn",
       "tags": [
         "gpt-image-2",
         "scenes & storytelling",
@@ -13438,7 +13868,7 @@
       "summary": {
         "zh": "[中文]\n9:16 竖版 — 杂志人像，单一主体  柔和的黑色迷雾滤镜，微妙的薄雾，柔和的高光泛光，柔和的色调  极简的室内空间，干净的背景，轻微的纹理  年轻韩国女性，淡妆，自然的皮肤纹理  服装：贴身的罗纹针织上衣或柔软的吊带背心叠穿在宽松衬衫下，搭配高腰短裤或裙子；面料轻微贴合身体曲线，柔软自然，无暴露元素  头发：略显凌乱，自然的蓬松度  姿势：坐在地板上，一条腿弯曲，另一条腿放松，身体微微倾斜，肩膀不对称，头部倾斜  构图：主体略微偏离中心，存在留白  表情：平静，"
       },
-      "category": "sticker",
+      "category": "editorial",
       "tags": [
         "gpt-image-2",
         "photography & realism",
@@ -14235,7 +14665,7 @@
       "summary": {
         "zh": "[中文]\n一个有着清冷孤傲气质的绝美佳人，精致的面部特征，一张冷酷且精致的高级时装面容，长发，以及优雅苗条的身材；烧烤“三刀流”姿势：嘴里叼着一根烧烤串，每只手各拿一根烧烤串交叉以模仿索隆的三刀流；街头夜景氛围，温暖黄色的夜市灯光，模糊的背景，胶片般的质感，柔焦光晕，电影般的叙事感，时髦高端网红风格的时尚拍摄，清晰发光的肌肤，清晰细致的发丝，生动的动态表情，低角度广角镜头，情绪化的暗调氛围，浅景深，超高清8K，极致细节，电影级光照\n\n[English]\na stunning"
       },
-      "category": "sticker",
+      "category": "photo",
       "tags": [
         "gpt-image-2",
         "photography & realism",
@@ -16161,6 +16591,49 @@
       ]
     },
     {
+      "id": "ffg-96061e92f58e4bdc",
+      "title": {
+        "zh": "信息图可视化设计"
+      },
+      "summary": {
+        "en": "{\n  \"type\": \"complex urban systems atlas infographic\",\n  \"style\": \"{argument name=\\\"color palette\\\" default=\\\"dark background with glowing blue, gold, and purple accents\\\"}, highly detailed technical illustration, 3D isometric cutaway\",\n  \""
+      },
+      "category": "infographic",
+      "tags": [
+        "gpt-image-2",
+        "charts & infographics",
+        "infographic",
+        "illustration",
+        "3d",
+        "tech"
+      ],
+      "inputs": [
+        {
+          "name": "image1",
+          "label": {
+            "zh": "参考图",
+            "en": "Reference image"
+          }
+        }
+      ],
+      "slots": [],
+      "prompt": "{\n  \"type\": \"complex urban systems atlas infographic\",\n  \"style\": \"{argument name=\\\"color palette\\\" default=\\\"dark background with glowing blue, gold, and purple accents\\\"}, highly detailed technical illustration, 3D isometric cutaway\",\n  \"header\": {\n    \"title\": \"{argument name=\\\"chinese city name\\\" default=\\\"上海\\\"}城市系统剖面 {argument name=\\\"english city name\\\" default=\\\"SHANGHAI\\\"} URBAN SYSTEMS ATLAS\",\n    \"subtitles\": [\n      \"地表之上，是城市；地表之下，是秩序 {argument name=\\\"english subtitle\\\" default=\\\"Beneath the skyline lies the machine.\\\"}\",\n      \"一座城市如何运转 How a Megacity Actually Works\"\n    ]\n  },\n  \"layout\": {\n    \"top_left\": \"Compass rose and city map labeled '上海市域位置 SHANGHAI LOCATION'\",\n    \"top_right\": \"Data table titled '城市数据 CITY DATA' with 7 rows of statistics\",\n    \"centerpiece\": {\n      \"description\": \"{argument name=\\\"centerpiece style\\\" default=\\\"highly detailed 3D isometric cutaway render\\\"} of a megacity river landscape\",\n      \"layers\": [\n        \"地面层 SURFACE\",\n        \"排水层 DRAINAGE LAYER\",\n        \"电力层 POWER LAYER\",\n        \"通信层 COMMUNICATION LAYER\",\n        \"轨道交通层 METRO LAYER\",\n        \"道路隧道层 ROAD TUNNEL LAYER\",\n        \"管廊综合层 UTILITY CORRIDOR LAYER\"\n      ]\n    },\n    \"side_panels\": [\n      { \"id\": \"01\", \"title\": \"城市主骨架 URBAN SKELETON\", \"elements\": \"Map with 8 legend items\" },\n      { \"id\": \"02\", \"title\": \"排水与地下水网 DRAINAGE + STORMWATER\", \"elements\": \"Cross-section diagram '典型排水剖面 DRAINAGE SECTION' with 5 legend items\" },\n      { \"id\": \"03\", \"title\": \"电网与能源分配 POWER GRID + ENERGY\", \"elements\": \"Cross-section diagram '典型变电站剖面 SUBSTATION SECTION' with 6 legend items\" },\n      { \"id\": \"04\", \"title\": \"通信与网络骨干 TELECOM + INTERNET\", \"elements\": \"Cross-section diagram '数据中心剖面 DATA CENTER SECTION' with 6 legend items\" },\n      { \"id\": \"05\", \"title\": \"地铁与地下交通 METRO + SUBSURFACE MOBILITY\", \"elements\": \"Cross-section diagram '人民广场站剖面 PEOPLE'S SQUARE STATION' with 6 legend items\" },\n      { \"id\": \"06\", \"title\": \"道路、高架与循环 ROADS + ELEVATED MOBILITY\", \"elements\": \"Cross-section diagram '南浦大桥剖面 NANPU BRIDGE SECTION' with 6 legend items\" },\n      { \"id\": \"07\", \"title\": \"管廊与地下设施 UTILITY CORRIDORS + PLUMBING\", \"elements\": \"Cross-section diagram '综合管廊 UTILITY CORRIDOR' with 8 legend items\" },\n      { \"id\": \"08\", \"title\": \"城市流量与系统协同 URBAN FLOWS + COORDINATION\", \"elements\": \"Map diagram '城市运行指挥中心 CITY OPERATIONS CENTER' with 6 legend items\" }\n    ],\n    \"bottom_panels\": {\n      \"system_logic\": {\n        \"title\": \"城市系统协同逻辑 SYSTEM COORDINATION LOGIC\",\n        \"steps\": 4,\n        \"labels\": [\"感知层 SENSING LAYER\", \"网络层 NETWORK LAYER\", \"平台层 PLATFORM LAYER\", \"应用层 APPLICATION LAYER\"]\n      },\n      \"city_brain\": {\n        \"title\": \"城市大脑 CITY BRAIN\",\n        \"central_node\": 1,\n        \"peripheral_nodes\": 8\n      },\n      \"references\": {\n        \"depth_scale\": { \"title\": \"深度与尺度 DEPTH & SCALE REFERENCE\", \"icons\": 5 },\n        \"map_scale\": { \"title\": \"比例尺 SCALE\", \"markers\": 4 }\n      }\n    }\n  }\n}",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "freestylefly/awesome-gpt-image-2",
+        "url": "https://x.com/hx831126",
+        "license": "MIT",
+        "author": "@hx831126"
+      },
+      "author": "@hx831126",
+      "cover": "https://cdn.jsdelivr.net/gh/freestylefly/awesome-gpt-image-2@main/data/images/case73.jpg",
+      "tested": [
+        "gpt-image-2"
+      ]
+    },
+    {
       "id": "ffg-8722616204217edd",
       "title": {
         "zh": "信息图可视化设计"
@@ -16977,6 +17450,49 @@
       ]
     },
     {
+      "id": "ffg-670671cd97404156",
+      "title": {
+        "zh": "人物角色设定图"
+      },
+      "summary": {
+        "en": "{\n  \"type\": \"collection of instant photos\",\n  \"setting\": \"laid out flat on a white fabric surface\",\n  \"character\": {\n    \"hair\": \"{argument name=\\\"hair color\\\" default=\\\"long pink hair with blue inner color\\\"}\",\n    \"outfit\": \"{argument nam"
+      },
+      "category": "handdrawn",
+      "tags": [
+        "gpt-image-2",
+        "characters & people",
+        "realistic",
+        "character",
+        "tech",
+        "commerce"
+      ],
+      "inputs": [
+        {
+          "name": "image1",
+          "label": {
+            "zh": "参考图",
+            "en": "Reference image"
+          }
+        }
+      ],
+      "slots": [],
+      "prompt": "{\n  \"type\": \"collection of instant photos\",\n  \"setting\": \"laid out flat on a white fabric surface\",\n  \"character\": {\n    \"hair\": \"{argument name=\\\"hair color\\\" default=\\\"long pink hair with blue inner color\\\"}\",\n    \"outfit\": \"{argument name=\\\"outfit\\\" default=\\\"black and white maid uniform with frilly headband and black ribbons\\\"}\",\n    \"eyes\": \"reddish-pink\"\n  },\n  \"layout\": {\n    \"arrangement\": \"two rows of five polaroid photos\",\n    \"count\": 10,\n    \"photos\": [\n      { \"position\": \"top row 1\", \"description\": \"holding a pink heart cushion\" },\n      { \"position\": \"top row 2\", \"description\": \"winking, making a peace sign\" },\n      { \"position\": \"top row 3\", \"description\": \"making a hand heart, pink heart doodle on the bottom border\" },\n      { \"position\": \"top row 4\", \"description\": \"resting chin on hands, gentle smile\" },\n      { \"position\": \"top row 5\", \"description\": \"holding a red rose, winking\" },\n      { \"position\": \"bottom row 1\", \"description\": \"finger to lips, shy expression\" },\n      { \"position\": \"bottom row 2\", \"description\": \"holding a small pink cake\" },\n      { \"position\": \"bottom row 3\", \"description\": \"winking, hand near face, signature '{argument name=\\\"signature text\\\" default=\\\"Hanashi\\\"}' and heart doodle on border\" },\n      { \"position\": \"bottom row 4\", \"description\": \"holding a pink bunny plushie, sparkle doodles, signature '{argument name=\\\"signature text\\\" default=\\\"Hanashi\\\"}' and bunny doodle on border\" },\n      { \"position\": \"bottom row 5\", \"description\": \"winking, sparkle doodles, message '{argument name=\\\"message text\\\" default=\\\"いつも応援ありがとう！これからもよろしくね♪\\\"}' and signature '{argument name=\\\"signature text\\\" default=\\\"Hanashi\\\"}' on border\" }\n    ]\n  }\n}",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "freestylefly/awesome-gpt-image-2",
+        "url": "https://x.com/anemone_sd",
+        "license": "MIT",
+        "author": "@anemone_sd"
+      },
+      "author": "@anemone_sd",
+      "cover": "https://cdn.jsdelivr.net/gh/freestylefly/awesome-gpt-image-2@main/data/images/case27.jpg",
+      "tested": [
+        "gpt-image-2"
+      ]
+    },
+    {
       "id": "ffg-535fa30d7e25dd8a",
       "title": {
         "zh": "信息图可视化设计"
@@ -17015,6 +17531,49 @@
       },
       "author": "@GeekCatX",
       "cover": "https://cdn.jsdelivr.net/gh/freestylefly/awesome-gpt-image-2@main/data/images/case23.jpg",
+      "tested": [
+        "gpt-image-2"
+      ]
+    },
+    {
+      "id": "ffg-4ec9599fc203d176",
+      "title": {
+        "zh": "信息图可视化设计"
+      },
+      "summary": {
+        "zh": "{\n  \"type\": \"illustrated map infographic\",\n  \"style\": \"{argument name=\\\"art style\\\" default=\\\"watercolor and ink hand-drawn illustration on vintage parchment\\\"}\",\n  \"title_section\": {\n    \"text\": \"{argument name=\\\"city name\\\" default=\\\"成都\\\""
+      },
+      "category": "infographic",
+      "tags": [
+        "gpt-image-2",
+        "architecture & spaces",
+        "ui",
+        "infographic",
+        "poster",
+        "tech"
+      ],
+      "inputs": [
+        {
+          "name": "image1",
+          "label": {
+            "zh": "参考图",
+            "en": "Reference image"
+          }
+        }
+      ],
+      "slots": [],
+      "prompt": "{\n  \"type\": \"illustrated map infographic\",\n  \"style\": \"{argument name=\\\"art style\\\" default=\\\"watercolor and ink hand-drawn illustration on vintage parchment\\\"}\",\n  \"title_section\": {\n    \"text\": \"{argument name=\\\"city name\\\" default=\\\"成都\\\"} {argument name=\\\"map title\\\" default=\\\"吃货暴走地图\\\"}\",\n    \"mascot\": \"cartoon red chili pepper wearing sunglasses and giving a thumbs up\"\n  },\n  \"border\": \"{argument name=\\\"border decoration\\\" default=\\\"vine of green leaves and red chili peppers\\\"}\",\n  \"layout\": {\n    \"background\": \"textured beige parchment paper with yellow roads, blue rivers, and green park areas\",\n    \"sections\": [\n      {\n        \"title\": \"landmarks\",\n        \"count\": 6,\n        \"illustrations\": [\"traditional pavilion\", \"traditional monastery\", \"modern skyscraper with climbing panda\", \"tall TV tower\", \"traditional gate\", \"industrial buildings\"],\n        \"labels\": [\"人民公园\", \"文殊院\", \"IFS\", \"339电视塔\", \"宽窄巷子\", \"东郊记忆\"]\n      },\n      {\n        \"title\": \"food_spots\",\n        \"count\": 12,\n        \"illustrations\": [\"mapo tofu\", \"dumplings in chili oil\", \"skewers in pot\", \"sticky rice balls\", \"egg baking cake\", \"nine-grid hotpot\", \"sweet potato noodles\", \"cold skewers\", \"spicy mixed dish\", \"covered tea bowl\", \"ice jelly dessert\", \"spicy rabbit heads\"],\n        \"labels\": [\"1 陈麻婆豆腐\", \"2 钟水饺\", \"3 春熙路\", \"4 宽窄巷子·三大炮\", \"5 建设路·叶婆婆蛋烘糕\", \"6 玉林路·小龙坎火锅\", \"7 香香巷·肥肠粉\", \"8 武侯祠大街·钵钵鸡\", \"9 东郊记忆·冒椒火辣\", \"10 人民公园·鹤鸣茶社\", \"11 锦里古街·冰粉\", \"12 双流老妈兔头\"]\n      },\n      {\n        \"title\": \"图例\",\n        \"position\": \"bottom-right\",\n        \"count\": 5,\n        \"items\": [\"red dot\", \"green house\", \"green tree\", \"blue line\", \"yellow double line\"],\n        \"labels\": [\"美食地点\", \"地标景点\", \"公园绿地\", \"河流湖泊\", \"主要道路\"]\n      }\n    ],\n    \"centerpiece\": \"giant panda sitting and eating bamboo\",\n    \"bottom_right_extras\": [\"vintage compass rose with N, S, E, W\", \"disclaimer text '温馨提示：吃辣需谨慎，肠胃要保护~' with a red chili pepper icon\"]\n  }\n}",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "freestylefly/awesome-gpt-image-2",
+        "url": "https://x.com/mm_zzm44854",
+        "license": "MIT",
+        "author": "@mm_zzm44854"
+      },
+      "author": "@mm_zzm44854",
+      "cover": "https://cdn.jsdelivr.net/gh/freestylefly/awesome-gpt-image-2@main/data/images/case18.jpg",
       "tested": [
         "gpt-image-2"
       ]

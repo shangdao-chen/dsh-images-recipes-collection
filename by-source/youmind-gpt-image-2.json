@@ -4,7 +4,7 @@
     "zh": "YouMind GPT Image 2",
     "en": "YouMind GPT Image 2"
   },
-  "updatedAt": "2026-12-01T10:17:23.550Z",
+  "updatedAt": "2026-12-01T10:20:22.481Z",
   "recipes": [
     {
       "id": "ymg-635cffd9780a3bc4",
@@ -583,7 +583,7 @@
       "summary": {
         "zh": "由六张影棚肖像组成的拼贴图，展示了一位留着棕色长发的年轻女性在灰色背景前的多种休闲表情。"
       },
-      "category": "sticker",
+      "category": "photo",
       "tags": [
         "gpt-image-2",
         "个人资料 / 头像",
@@ -706,7 +706,7 @@
       "summary": {
         "zh": "详细提示词，可将上传的情侣参考照片转换为咖啡馆场景中的超精细 3D 收藏级乙烯基手办，在保留面部特征的同时应用风格化的玩具美学。"
       },
-      "category": "sticker",
+      "category": "3d",
       "tags": [
         "gpt-image-2",
         "个人资料 / 头像",
@@ -1116,7 +1116,7 @@
       "summary": {
         "zh": "用于生成写实全身肖像的提示词，描绘一位东亚女性在花园走廊的木质长椅上斜倚的姿态，重点展现放松的体态与自然的光影效果。"
       },
-      "category": "sticker",
+      "category": "photo",
       "tags": [
         "gpt-image-2",
         "社交媒体帖子",
@@ -2428,7 +2428,7 @@
       "summary": {
         "zh": "用于生成一系列富有表现力的 YouTube 缩略图的提示词，适用于音乐科技评测与新闻内容，并包含统一的主持人角色形象。"
       },
-      "category": "sticker",
+      "category": "product",
       "tags": [
         "gpt-image-2",
         "youtube 缩略图",
@@ -3576,7 +3576,7 @@
       "summary": {
         "zh": "基于上传的参考图片，创建一个混合媒介时尚照片的提示词，展示真人与手绘火柴人之间的互动。"
       },
-      "category": "sticker",
+      "category": "product",
       "tags": [
         "gpt-image-2",
         "产品营销",
@@ -4478,7 +4478,7 @@
       "summary": {
         "zh": "用于生成幽默产品摄影的提示词， featuring 成人化的动漫/游戏角色手持超大日常物品，背景为纯白。重点在于冷面表情和极简构图。"
       },
-      "category": "sticker",
+      "category": "product",
       "tags": [
         "gpt-image-2",
         "电商主图",
@@ -4765,7 +4765,7 @@
       "summary": {
         "zh": "一个高度详细的提示词，用于生成超写实的电影感奇幻肖像，画面中一位女性手持自己的微缩版本，周围环绕着魔法特效。"
       },
-      "category": "sticker",
+      "category": "3d",
       "tags": [
         "gpt-image-2",
         "游戏素材",

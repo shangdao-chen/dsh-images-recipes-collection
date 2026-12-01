@@ -4,7 +4,7 @@
     "zh": "Awesome GPT Image",
     "en": "Awesome GPT Image"
   },
-  "updatedAt": "2026-12-01T10:17:23.550Z",
+  "updatedAt": "2026-12-01T10:20:22.481Z",
   "recipes": [
     {
       "id": "agi-8e9cde4bf39aa361",
@@ -1647,7 +1647,7 @@
       "summary": {
         "en": "Nano Banana 2"
       },
-      "category": "sticker",
+      "category": "illustration",
       "tags": [
         "角色与一致性",
         "卡尔的ai沃茨"
@@ -1686,7 +1686,7 @@
       "summary": {
         "zh": "基于这个角色和背景，请创建一张类似官方设定资料的角色参考页。\n- 包含三视图：正面、侧面和背面\n- 添加角色的多种表情变化\n- 拆解并展示服装与装备的细节部分\n- 添加配色板\n- 包含简短的世界观说明\n- 整体采用规整版式（白底、插画风）"
       },
-      "category": "sticker",
+      "category": "illustration",
       "tags": [
         "角色与一致性",
         "opennana"

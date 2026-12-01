@@ -4,7 +4,7 @@
     "zh": "Awesome GPT4o Images",
     "en": "Awesome GPT4o Images"
   },
-  "updatedAt": "2026-12-01T10:17:23.550Z",
+  "updatedAt": "2026-12-01T10:20:22.481Z",
   "recipes": [
     {
       "id": "jz-case-100",
@@ -317,6 +317,36 @@
       },
       "author": "ZHO_ZHO_ZHO",
       "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/92/perspective-3d-pop-out-effect.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-91",
+      "title": {
+        "en": "Google Maps to Ancient Treasure Map"
+      },
+      "summary": {
+        "en": "Transform the image to an ancient treasure map drawn on aged parchment. The map includes detailed elements like sailing ships on the ocean, old ports or castles on the coastline, a dotted path leading to a large 'X' marking the treasure spo"
+      },
+      "category": "photo",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "Transform the image to an ancient treasure map drawn on aged parchment. The map includes detailed elements like sailing ships on the ocean, old ports or castles on the coastline, a dotted path leading to a large 'X' marking the treasure spot, mountains, palm trees, and a decorative compass rose. The overall style is reminiscent of old pirate adventure films.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/umesh_ai/status/1919701229363466328",
+        "license": "CC BY 4.0",
+        "author": "umesh_ai"
+      },
+      "author": "umesh_ai",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/91/case.png",
       "tested": [
         "gpt-4o"
       ]
@@ -2662,6 +2692,36 @@
       },
       "author": "dotey",
       "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/2/example_polaroid_breakout.png",
+      "tested": [
+        "gpt-4o"
+      ]
+    },
+    {
+      "id": "jz-case-1",
+      "title": {
+        "en": "3D Chibi Proposal Scene"
+      },
+      "summary": {
+        "en": "Transform the two people in the photo into chibi-style 3D cartoon characters. Change the scene to a proposal setting, with a soft pastel-colored floral arch in the background. Use romantic tones for the overall background. Rose petals are s"
+      },
+      "category": "3d",
+      "tags": [
+        "gpt-4o"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "Transform the two people in the photo into chibi-style 3D cartoon characters. Change the scene to a proposal setting, with a soft pastel-colored floral arch in the background. Use romantic tones for the overall background. Rose petals are scattered on the ground. While the characters are rendered in cute chibi 3D style, the environment—including the arch, lighting, and textures—should be realistic and photorealistic.",
+      "params": {
+        "size": "auto"
+      },
+      "source": {
+        "repo": "jamez-bondos/awesome-gpt4o-images",
+        "url": "https://x.com/balconychy/status/1909417750587486469",
+        "license": "CC BY 4.0",
+        "author": "balconychy"
+      },
+      "author": "balconychy",
+      "cover": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images@main/cases/1/example_proposal_scene_q_realistic.png",
       "tested": [
         "gpt-4o"
       ]

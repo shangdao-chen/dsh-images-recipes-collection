@@ -4,7 +4,7 @@
     "zh": "Reviral GPT Image Prompts",
     "en": "Reviral GPT Image Prompts"
   },
-  "updatedAt": "2026-12-01T10:17:23.550Z",
+  "updatedAt": "2026-12-01T10:20:22.481Z",
   "recipes": [
     {
       "id": "rvl-preschool-fruit-voca",
@@ -345,6 +345,42 @@
       },
       "author": "Reviral GPT Image Prompts",
       "cover": "https://reviral.ai/prompts/images/four-tier-porcelain-and-embroidery-poster.webp?v=2"
+    },
+    {
+      "id": "rvl-mint-rose-perfume-pr",
+      "title": {
+        "en": "Mint Rose Perfume Product Shot"
+      },
+      "summary": {
+        "en": "Preserve 100% of all the original appearance details of the perfume bottle in the uploaded original image: the bottle shape, the mint-green glass texture, the wood-grain spherical cap, and the original label text are left completely unmodif"
+      },
+      "category": "product",
+      "tags": [
+        "realistic",
+        "creative",
+        "products-e-commerce"
+      ],
+      "inputs": [
+        {
+          "name": "image1",
+          "label": {
+            "zh": "参考图",
+            "en": "Reference image"
+          }
+        }
+      ],
+      "slots": [],
+      "prompt": "Preserve 100% of all the original appearance details of the perfume bottle in the uploaded original image: the bottle shape, the mint-green glass texture, the wood-grain spherical cap, and the original label text are left completely unmodified; a beige ribbon wraps around the bottle, surrounded by clusters of mint-green roses and pale-green plants, a cool-toned gradient background with light negative space, cool-toned backlit soft-focus lighting, a low-saturation, cool and refined color palette, depth-of-field blur that makes the perfume the focus, hyper-realistic C4D texture, an affordable-luxury, high-end ins (Instagram) style, suited to a vertical e-commerce product detail page, 2K HD",
+      "params": {
+        "size": "1024x1024"
+      },
+      "source": {
+        "repo": "Reviral-ai/gpt-image-prompts",
+        "url": "https://github.com/Reviral-ai/gpt-image-prompts",
+        "author": "Reviral GPT Image Prompts"
+      },
+      "author": "Reviral GPT Image Prompts",
+      "cover": "https://reviral.ai/prompts/images/mint-rose-perfume-product-shot.webp?v=2"
     },
     {
       "id": "rvl-summer-flower-field-",
@@ -764,6 +800,45 @@
       },
       "author": "Reviral GPT Image Prompts",
       "cover": "https://reviral.ai/prompts/images/city-map-miniature-tilt-shift-scene.webp?v=2"
+    },
+    {
+      "id": "rvl-layered-brand-editor",
+      "title": {
+        "en": "Layered Brand Editorial Poster"
+      },
+      "summary": {
+        "en": "Northwind Motors. You are a world-class editorial designer.\n\nSTEP 1, DYNAMIC SUBJECT LOGIC:\n- Subject pick: independently study Northwind Motors and choose the right hero subject.\n- Sandwich layering: weave the subject through the backgroun"
+      },
+      "category": "3d",
+      "tags": [
+        "poster",
+        "realistic",
+        "product",
+        "commerce",
+        "food",
+        "story"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "brand_name",
+          "label": {
+            "en": "brand name"
+          },
+          "default": ""
+        }
+      ],
+      "prompt": "{{brand_name}}. You are a world-class editorial designer.\n\nSTEP 1, DYNAMIC SUBJECT LOGIC:\n- Subject pick: independently study {{brand_name}} and choose the right hero subject.\n- Sandwich layering: weave the subject through the background shapes. Parts of the car or figure must sit hidden behind geometric blocks, while other parts (wheels, limbs, props) overlap in front of those blocks to fake real 3D depth.\n\nSTEP 2, GRID & GEOMETRY:\n- Layout: a clean 2x2 grid composition.\n- Overlays: drop large bold geometric arcs and circles on top of the grid.\n- Visual balance: place one iconic product prop (a floating key fob for cars, a ball for sports, etc.) in its own quadrant to counterweight the subject.\n\nSTEP 3, SOPHISTICATED MUTED PALETTE:\n- No aggressive neon, no oversaturated colors.\n- Pull {{brand_name}}'s core colors and shift them into a \"sophisticated muted\" range. Use desaturated, earthy, dusty versions of the brand colors (dusty rose instead of hot pink, sage green instead of bright mint, slate blue instead of royal blue).\n- Finish: matte flat color blocks, zero gradients.\n\nSTEP 4, PHOTOGRAPHY & LIGHTING:\n- Subject style: high-end commercial studio photography.\n- Lighting: soft diffused studio light, gentle highlights, no harsh shadows.\n- Integration: the subject must feel physically embedded into the graphic grid.\n\nSTEP 5, MINIMALIST BRANDING:\n- Drop a clean single-color {{brand_name}} logo dead-center on one background block. No tagline, just the iconic symbol.",
+      "params": {
+        "size": "1024x1024"
+      },
+      "source": {
+        "repo": "Reviral-ai/gpt-image-prompts",
+        "url": "https://github.com/Reviral-ai/gpt-image-prompts",
+        "author": "Reviral GPT Image Prompts"
+      },
+      "author": "Reviral GPT Image Prompts",
+      "cover": "https://reviral.ai/prompts/images/layered-brand-editorial-poster.webp?v=2"
     },
     {
       "id": "rvl-overhead-dining-tabl",
@@ -1195,6 +1270,98 @@
       },
       "author": "Reviral GPT Image Prompts",
       "cover": "https://reviral.ai/prompts/images/korean-woman-beach-sunset-fashion-portrait.webp?v=2"
+    },
+    {
+      "id": "rvl-luxury-mechanical-wa",
+      "title": {
+        "en": "Luxury Mechanical Watch Technical Sheets"
+      },
+      "summary": {
+        "en": "2x2 grid 16:9, do this for 4 most expensive strangest watches ever made:\n\nclass Haute_Horlogerie_DNA:\n    def __init__(self):\n        self.subject = \"Patek Philippe Grandmaster Chime\"\n        self.parents = {\n            \"composition_parent"
+      },
+      "category": "infographic",
+      "tags": [
+        "infographic",
+        "brand",
+        "3d",
+        "tech",
+        "commerce",
+        "social"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "timepiece",
+          "label": {
+            "en": "timepiece"
+          },
+          "default": ""
+        },
+        {
+          "name": "model_reference",
+          "label": {
+            "en": "model reference"
+          },
+          "default": ""
+        },
+        {
+          "name": "manufacture_collection",
+          "label": {
+            "en": "manufacture collection"
+          },
+          "default": ""
+        }
+      ],
+      "prompt": "2x2 grid 16:9, do this for 4 most expensive strangest watches ever made:\n\nclass Haute_Horlogerie_DNA:\n    def __init__(self):\n        self.subject = \"{{timepiece}}\"\n        self.parents = {\n            \"composition_parent\": \"Exploded movement diagram with transparent case\",\n            \"material_parent\": \"Brushed titanium, sapphire crystal, rose gold gears, alligator leather\",\n            \"graphic_parent\": \"Swiss manufacture technical brochure with elegant data panels\",\n            \"atmosphere_parent\": \"Crisp daylight studio, pure white background, subtle reflection on polished surfaces\"\n        }\n        self.mutations = {\n            \"semantic_mutation\": \"The balance wheel reveals a miniature cosmos ticking inside\",\n            \"information_mutation\": \"Power reserve indicator, frequency, complication callouts, hand-finishing grades, assembly timeline\",\n            \"medium_mutation\": \"Smooth matte premium paper with embossed logo\",\n            \"scale_mutation\": \"Grain-level view of Côtes de Genève finishing and jewel bearings\"\n        }\n        self.style_mix = [0.30, 0.30, 0.25, 0.10, 0.05]\n\n    def generate_subject(self):\n        subject = \"\"\"\n        {{timepiece}} shown in its full mechanical glory. The dial, hands, movement,\n        and strap float in perfect alignment against a bright, clean background.\n        Every gear and spring is highlighted with exacting clarity.\n        \"\"\"\n        return render(\n            subject,\n            format=\"luxury watch advertisement with technical insert\",\n            title=\"{{model_reference}}\",\n            subtitle=\"{{manufacture_collection}}\",\n            constraints=\"bright white space, metallic brilliance, hyper-detailed, modern elegance\"\n        )",
+      "params": {
+        "size": "1536x1024"
+      },
+      "source": {
+        "repo": "Reviral-ai/gpt-image-prompts",
+        "url": "https://github.com/Reviral-ai/gpt-image-prompts",
+        "author": "Reviral GPT Image Prompts"
+      },
+      "author": "Reviral GPT Image Prompts",
+      "cover": "https://reviral.ai/prompts/images/luxury-mechanical-watch-technical-sheets.webp?v=2"
+    },
+    {
+      "id": "rvl-city-name-letter-pan",
+      "title": {
+        "en": "City Name Letter Panorama Travel Poster"
+      },
+      "summary": {
+        "en": "Ultra-high-resolution typography travel poster themed around Lisbon. 16:9 poster ratio.\n\nIMPORTANT: every visible word on the poster must be in English, perfectly spelled, professionally typeset. No distorted letters, no random symbols, no"
+      },
+      "category": "infographic",
+      "tags": [
+        "ui",
+        "infographic",
+        "poster",
+        "tech",
+        "commerce",
+        "social"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "city_name",
+          "label": {
+            "en": "city name"
+          },
+          "default": ""
+        }
+      ],
+      "prompt": "Ultra-high-resolution typography travel poster themed around {{city_name}}. 16:9 poster ratio.\n\nIMPORTANT: every visible word on the poster must be in English, perfectly spelled, professionally typeset. No distorted letters, no random symbols, no broken text, no AI gibberish.\n\nCORE COMPOSITION:\nPlace the giant English word \"[CITY_NAME]\" front and center. Each letter is a tall, bold, elongated sans-serif form, and each one frames a different illustrated scene from the city, like a row of gallery windows. Spread landmarks, streets, transport, nature, culture, and architecture across the letters so the scenes flow from one letter into the next as a single connected urban panorama.\n\nTOP HORIZONTAL STRIP:\nAcross the top of the poster, a thin panoramic band: city skyline silhouettes, cars, trams or trains, boats where it fits, birds, clouds, sun. Keep it minimalist, elegant, rhythmically balanced.\n\nSTYLE: mid-century modern editorial poster, Swiss graphic design, minimal vector illustration, architectural infographic feel, travel typography poster, flat geometric illustration, ultra-clean composition, premium magazine design, screen-print poster vibe, retro-futuristic travel branding.\n\nILLUSTRATION:\nFlat vector shapes only. No realism, no gradients, no noise. Clean geometric shadows, simplified architectural forms, a mix of map-like top-down with side-view cityscape. Subtle line-art details, crisp vector edges, strong negative space, harmonious rhythm between the letters.\n\nTYPOGRAPHY:\nGiant bold sans-serif, letters fill most of the canvas height. Pixel-perfect alignment. Each letter acts as its own framed illustration panel. Soft rounded corners where it suits. Editorial spacing. Print-ready and geometrically clean.\n\nCOLOR PALETTE:\nPull a cohesive palette inspired by [CITY_NAME]:\ncoastal city -> aqua, sand, coral, muted teal\ndesert city -> terracotta, beige, warm cream\ncyber city -> mint, navy, steel blue\nhistoric European city -> dusty rose, olive green, parchment\nMuted pastels, soft vintage travel-poster colors, low saturation. Max 4 to 6 colors.\n\nCONTENT:\nInclude iconic landmarks, famous streets and transport, local urban patterns, nearby nature, skyline silhouettes, bridges/rivers/coastline if relevant, culturally symbolic architecture, recognizable local atmosphere.\n\nCOMPOSITION:\nCentered typography on a white or soft ivory background. Lots of breathing room. The top panoramic strip balances the heavy typography below. Asymmetrical but visually balanced. Each letter shows its own scene depth and perspective. Museum-quality poster hierarchy.\n\nMOOD: premium, intellectual, calm, design-forward, travel-editorial, stylish enough for a museum gift-shop wall.\n\nQUALITY: 8K ultra-detailed, print-ready, razor-sharp vector edges, flawless typography, zero distorted text, zero random characters, zero spelling errors, zero AI artifacts.",
+      "params": {
+        "size": "1536x1024"
+      },
+      "source": {
+        "repo": "Reviral-ai/gpt-image-prompts",
+        "url": "https://github.com/Reviral-ai/gpt-image-prompts",
+        "author": "Reviral GPT Image Prompts"
+      },
+      "author": "Reviral GPT Image Prompts",
+      "cover": "https://reviral.ai/prompts/images/city-name-letter-panorama-travel-poster.webp?v=2"
     },
     {
       "id": "rvl-japanese-cafe-couple",
@@ -2795,6 +2962,45 @@
       "cover": "https://reviral.ai/prompts/images/giant-woman-overhead-city-selfie.webp?v=2"
     },
     {
+      "id": "rvl-agarwood-rose-floati",
+      "title": {
+        "en": "Agarwood Rose Floating Perfume Scene"
+      },
+      "summary": {
+        "zh": "中文:\n{\n  \"master_prompt_type\": \"超精细8K AI图像生成\",\n  \"global_settings\": {\n    \"resolution\": \"8K UHD\",\n    \"aspect_ratio\": \"2:3 竖版\",\n    \"render_quality\": \"极致锐度、超微细节、电影级光效\",\n    \"style\": \"超现实商业产品摄影\",\n    \"color_profile\": \"温暖金调搭配柔和琥珀高光\",\n    \"envi"
+      },
+      "category": "product",
+      "tags": [
+        "ui",
+        "poster",
+        "realistic",
+        "tech",
+        "commerce",
+        "travel"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "english",
+          "label": {
+            "en": "english"
+          },
+          "default": ""
+        }
+      ],
+      "prompt": "[中文]\n{\n  \"master_prompt_type\": \"超精细8K AI图像生成\",\n  \"global_settings\": {\n    \"resolution\": \"8K UHD\",\n    \"aspect_ratio\": \"2:3 竖版\",\n    \"render_quality\": \"极致锐度、超微细节、电影级光效\",\n    \"style\": \"超现实商业产品摄影\",\n    \"color_profile\": \"温暖金调搭配柔和琥珀高光\",\n    \"environment\": {\n      \"location\": \"古老中东市场走廊\",\n      \"architecture\": {\n        \"walls\": \"岁月痕迹的粗糙石墙与可见纹理\",\n        \"arches\": \"背景巨型石拱\",\n        \"floor\": \"暖棕色石材地面\"\n      },\n      \"background_elements\": [\n        \"装满香料的木架\",\n        \"袋装与碗装干货\",\n        \"悬挂草药束\",\n        \"散发暖黄光的传统金属灯笼\"\n      ],\n      \"lighting\": {\n        \"primary\": \"柔和金色环境光\",\n        \"secondary\": \"两侧暖灯笼辉光\",\n        \"atmosphere\": \"薄雾增强光线漫射\"\n      }\n    },\n    \"main_subject\": {\n      \"type\": \"香水瓶\",\n      \"position\": \"中心前景\",\n      \"placement\": \"置于华丽木桌之上\",\n      \"material\": {\n        \"bottle\": \"透明清玻璃\",\n        \"cap\": \"黄金金属矩形瓶盖\",\n        \"liquid\": \"淡金香水液体\"\n      },\n      \"design\": {\n        \"shape\": \"圆角矩形瓶身\",\n        \"finish\": \"高光反射表面\",\n        \"label\": \"无可见标签\"\n      },\n      \"table\": {\n        \"material\": \"深色雕花木材\",\n        \"shape\": \"方形台面\",\n        \"details\": [\n          \"繁复花卉与几何雕刻\",\n          \"金色镶嵌装饰\",\n          \"抛光表面映光\"\n        ]\n      },\n      \"floating_elements\": {\n        \"composition_style\": \"竖向成分堆叠\",\n        \"motion\": \"成分悬浮并伴随旋转金光\",\n        \"effects\": [\n          \"发光粒子\",\n          \"闪耀尘埃\",\n          \"柔光尾迹连接元素\"\n        ],\n        \"elements_order_top_to_bottom\": [\n          {\n            \"ingredient\": \"琥珀树脂\",\n            \"appearance\": \"半透明金棕树脂块\",\n            \"glow\": \"温暖内发光\"\n          },\n          {\n            \"ingredient\": \"大马士革玫瑰\",\n            \"appearance\": \"盛放粉色玫瑰\",\n            \"details\": [\n              \"柔软层叠花瓣\",\n              \"自然绿叶\",\n              \"轻飘附近花瓣\"\n            ]\n          },\n          {\n            \"ingredient\": \"白麝香\",\n            \"appearance\": \"光滑白水晶状石块\",\n            \"additional\": \"石下细白粉末\"\n          },\n          {\n            \"ingredient\": \"陈年沉香\",\n            \"appearance\": \"深棕木片\",\n            \"texture\": \"粗糙纤维木纹\",\n            \"effect\": \"缕缕白烟上升\"\n          }\n        ]\n      },\n      \"text_elements\": {\n        \"title\": {\n          \"text\": \"精致叙利亚香水\",\n          \"font_style\": \"优雅衬线体\",\n          \"color\": \"金色\",\n          \"position\": \"顶部中央\"\n        },\n        \"subtitle\": {\n          \"text\": \"奢华叙利亚香水\",\n          \"font_style\": \"较小衬线体\",\n          \"color\": \"金色\",\n          \"position\": \"主标题下方\"\n        },\n        \"ingredient_labels\": [\n          {\n            \"title\": \"纯琥珀\",\n            \"description\": \"来自自然深处的珍贵树脂\"\n          },\n          {\n            \"title\": \"大马士革玫瑰\",\n            \"description\": \"美丽与叙利亚传承的象征\"\n          },\n          {\n            \"title\": \"白麝香\",\n            \"description\": \"干净、粉感、永恒优雅的香氛\"\n          },\n          {\n            \"title\": \"陈年沉香\",\n            \"description\": \"深邃温暖、浓郁烟熏木香\"\n          }\n        ],\n        \"typography_details\": {\n          \"connector_lines\": \"细弯金线连接文字与成分\",\n          \"icons\": \"线末端小圆点标记\"\n        },\n        \"opacity\": \"轻微半透明\"\n      }\n    },\n    \"overall_mood\": {\n      \"tone\": \"奢华、温暖、优雅\",\n      \"theme\": \"传承香水工艺\",\n      \"visual_feel\": \"浓郁、高端、电影级广告\"\n    }\n  }\n}\n\n{{english}}\n{\n  \"master_prompt_type\": \"Ultra-detailed 8K AI image generation\",\n  \"global_settings\": {\n    \"resolution\": \"8K UHD\",\n    \"aspect_ratio\": \"2:3 vertical\",\n    \"render_quality\": \"extreme sharpness, ultra-fine detail, cinematic lighting\",\n    \"style\": \"hyper-realistic commercial product photography\",\n    \"color_profile\": \"warm golden tones with soft amber highlights\",\n    \"environment\": {\n      \"location\": \"ancient Middle Eastern market corridor\",\n      \"architecture\": {\n        \"walls\": \"aged stone walls with visible texture and wear\",\n        \"arches\": \"large stone archway in background\",\n        \"floor\": \"stone flooring, warm brown tone\"\n      },\n      \"background_elements\": [\n        \"wooden shelves filled with spices\",\n        \"sacks and bowls of dried goods\",\n        \"hanging bundles of herbs\",\n        \"traditional metal lanterns emitting warm yellow light\"\n      ],\n      \"lighting\": {\n        \"primary\": \"soft golden ambient light\",\n        \"secondary\": \"warm lantern glow from both sides\",\n        \"atmosphere\": \"slight haze enhancing light diffusion\" \"main_subject\": {\n          \"type\": \"perfume bottle\",\n          \"position\": \"center foreground\",\n          \"placement\": \"on top of an ornate wooden table\",\n          \"material\": {\n            \"bottle\": \"transparent clear glass\",\n            \"cap\": \"gold metallic rectangular cap\",\n            \"liquid\": \"light golden perfume liquid\"\n          },\n          \"design\": {\n            \"shape\": \"rectangular bottle with rounded edges\",\n            \"finish\": \"glossy reflective surface\",\n            \"label\": \"no visible label\" \"table\": {\n              \"material\": \"dark carved wood\",\n              \"shape\": \"square top\",\n              \"details\": [\n                \"intricate floral and geometric carvings\",\n                \"golden inlay accents\",\n                \"polished surface reflecting light\" \"floating_elements\": {\n                  \"composition_style\": \"vertical ingredient stack\",\n                  \"motion\": \"ingredients appear suspended with swirling golden light\",\n                  \"effects\": [\n                    \"glowing particles\",\n                    \"sparkling dust\",\n                    \"soft light trails connecting elements\"\n                  ],\n                  \"elements_order_top_to_bottom\": [\n                    {\n                      \"ingredient\": \"amber resin\",\n                      \"appearance\": \"translucent golden-brown resin chunks\",\n                      \"glow\": \"warm internal glow\" \"ingredient\": \"damask rose\",\n                      \"appearance\": \"fully bloomed pink rose\",\n                      \"details\": [\n                        \"soft layered petals\",\n                        \"natural green leaves\",\n                        \"petals gently floating nearby\"\n                      ] \"ingredient\": \"white musk\",\n                      \"appearance\": \"smooth white crystal-like stone\",\n                      \"additional\": \"fine white powder beneath the stone\" \"ingredient\": \"aged agarwood\",\n                      \"appearance\": \"dark brown wooden pieces\",\n                      \"texture\": \"rough, fibrous wood grain\",\n                      \"effect\": \"thin white smoke rising upward\" \"text_elements\": {\n                        \"title\": {\n                          \"text\": \"Exquisite Syrian Perfume\",\n                          \"font_style\": \"elegant serif\",\n                          \"color\": \"gold\",\n                          \"position\": \"top center\"\n                        },\n                        \"subtitle\": {\n                          \"text\": \"Luxury Syrian Perfume\",\n                          \"font_style\": \"smaller serif\",\n                          \"color\": \"gold\",\n                          \"position\": \"below main title\"\n                        },\n                        \"ingredient_labels\": [\n                          {\n                            \"title\": \"Pure Amber\",\n                            \"description\": \"Precious resin from the depths of nature\"\n                          } \"title\": \"Damask Rose\",\n                          \"description\": \"Symbol of beauty and Syrian heritage\"\n                        },\n                        {\n                          \"title\": \"White Musk\",\n                          \"description\": \"Clean, powdery scent of timeless elegance\"\n                        },\n                        {\n                          \"title\": \"Aged Agarwood\",\n                          \"description\": \"Rich, smoky wood with deep warmth\"\n                        }\n                      ],\n                      \"typography_details\": {\n                        \"connector_lines\": \"thin curved golden lines connecting text to ingredients\",\n                        \"icons\": \"small circular markers at line endpoints\"\n                      } \"opacity\": \"slightly translucent\"\n                    } \"overall_mood\": \"tone\": \"luxurious, warm, elegant\",\n                    \"theme\": \"heritage perfume craftsmanship\",\n           ",
+      "params": {
+        "size": "1024x1536"
+      },
+      "source": {
+        "repo": "Reviral-ai/gpt-image-prompts",
+        "url": "https://github.com/Reviral-ai/gpt-image-prompts",
+        "author": "Reviral GPT Image Prompts"
+      },
+      "author": "Reviral GPT Image Prompts",
+      "cover": "https://reviral.ai/prompts/images/agarwood-rose-floating-perfume-scene.webp?v=2"
+    },
+    {
       "id": "rvl-red-and-blue-stilett",
       "title": {
         "en": "Red And Blue Stiletto 3D Render"
@@ -2841,7 +3047,7 @@
       "summary": {
         "zh": "中文:\n一位时尚年轻女子坐在老式复古巴士的前缘，身穿红色长风衣、羊毛无檐小便帽、圆形蓝色反光太阳镜、叠层项链和粗犷的棕色皮靴。她有着波浪状金发，带着自信而梦幻的表情，仰望天空。巴士漆面剥落，呈青绿色与铁锈红色调。明亮清澈的蓝天，城市背景建筑极少，柔和日光，电影级色彩分级，浅景深，高端时尚旅行氛围，编辑摄影，超写实，4K分辨率，锐利对焦，自然肌肤质感，戏剧性构图，电影静帧美学。\n\nEnglish:\nA stylish young woman sitting on the fro"
       },
-      "category": "sticker",
+      "category": "photo",
       "tags": [
         "ui",
         "realistic",
@@ -3004,7 +3210,7 @@
       "summary": {
         "zh": "中文:\n一个充满趣味的高级时装T台场景，主角是一位自信的女性，正走在奢华时装秀的T台上，身穿一件完全由鸟类制成的非凡高级定制礼服。数百只优雅、色彩鲜艳的鸟类构成了飘逸的雕塑感礼服形状，像活着的羽毛一样层叠，翅膀微微张开，营造出布料和运动的错觉。一些鸟儿在她周围轻轻升入空中，捕捉于飞行瞬间，增添了神奇、超现实的运动感。鸟儿们展现出丰富多样的色彩——彩虹般的蓝色、光芒四射的红色、金黄色和柔和的白色——拥有错综复杂的羽毛细节和自然纹理。她在迈步间摆出姿势，带着快乐、自信的表情，富有"
       },
-      "category": "sticker",
+      "category": "illustration",
       "tags": [
         "character",
         "tech",
@@ -3042,7 +3248,7 @@
       "summary": {
         "zh": "中文:\n超写实高端时尚商业广告大片，使用上传的模特照片作为严格的身份参考。保留精确的面部特征、比例和自然皮肤纹理——无修图，无变形。场景：珊瑚色单色工作室盒，配有光泽反光棋盘格或极简抛光地板。拥有柔和光线渐变的干净几何墙壁。产品：产品放置在前景中心超大位置，因广角透视而占据画面主导地位。包装超清晰，文字完全可读，具有逼真的反射和材质纹理。较小的产品单元可对称放置在背景中。模特姿势：站在产品后方，微蹲或前倾，一只手伸向镜头以创造深度感。强烈自信的表情，时尚态度。相机：低角度 2"
       },
-      "category": "sticker",
+      "category": "product",
       "tags": [
         "realistic",
         "product",
@@ -3175,7 +3381,7 @@
       "summary": {
         "zh": "中文:\n超写实电影级奇幻场景，设定在郁郁葱葱的史前丛林山谷中。一只巨大的棘龙站在浅河边，它那长而类似鳄鱼的巨颚张得很大。一位年轻女子平静地坐在恐龙张开的嘴里，完美居中，双腿微微向前悬挂。她有一头深色直发，表情镇定无畏，皮肤纹理逼真。她身穿合身的黑色长袖短款上衣，蓝色牛仔短裤和黑色及膝战术靴。衣服和腿上可见微小的血迹和轻微划痕，增加了戏剧性的紧张感但并不血腥。她怀里温柔地抱着一只小恐龙幼崽，充满保护欲地抱着它。\n\n在他们身后，一道高耸而充满戏剧性的瀑布顺着覆盖着茂密绿色植被和薄"
       },
-      "category": "sticker",
+      "category": "editorial",
       "tags": [
         "poster",
         "realistic",
@@ -3214,7 +3420,7 @@
       "summary": {
         "zh": "中文:\n{\n  \"prompt\": \"一位年轻男子的超写实电影级双重曝光侧脸肖像，表情专注强烈，皮肤纹理细节丰富，眼神锐利。他的面部与从剪影中浮现的未来主义城市天际线无缝融合，摩天大楼和城市建筑构成了他的颈部和下颌线。深蓝色和鲜艳红色的强烈对比，象征着冲突与力量。抽象的数字划痕、碎裂的玻璃纹理和漏光效果覆盖在面部，营造出戏剧性的效果。干净的白色背景，超精细的灯光，专业电影海报风格，高对比度，清晰聚焦，8K分辨率，逼真的发丝，社论海报构图，现代平面设计美学，戏剧性的氛围，超高清"
       },
-      "category": "sticker",
+      "category": "editorial",
       "tags": [
         "ui",
         "poster",
@@ -3533,7 +3739,7 @@
       "summary": {
         "zh": "中文:\n基于此角色和背景，请制作一份类似官方设定资料的角色资料卡。\n・包含三视图：正面、侧面和背面\n・添加角色面部表情的变化・分解并展示服装和装备的详细部分\n・添加色板・包含世界观设定的简要说明\n・总体上，使用有组织的布局（白色背景，插画风格）\n\nEnglish:\nBased on this character and background, please create a character reference sheet similar to official setti"
       },
-      "category": "sticker",
+      "category": "illustration",
       "tags": [
         "ui",
         "illustration",
@@ -4430,7 +4636,7 @@
       "summary": {
         "zh": "中文:\n生成一张竖版手机截图风格的图片，整体比例接近 9:16。画面中心偏上是一位真人 coser，扮演（角色名称）的二次元角色。人物为写实风格，但五官略带动漫感，皮肤细腻，眼睛稍大，表情温柔地看向镜头，坐在室内的休闲场景中，例如咖啡厅或酒吧吧台前，背景有符合场景的道具。画面最上方加入手机系统状态栏 UI，包括时间、电量、信号、网络等图标，让整张图看起来像手机截图。画面底部叠加一块宽大的半透明 galgame 风格对话框，对话框左侧放一个与画面人物对应的动漫或 Q 版头像；对"
       },
-      "category": "sticker",
+      "category": "photo",
       "tags": [
         "ui",
         "realistic",
@@ -6237,7 +6443,7 @@
       "summary": {
         "zh": "中文:\n9:16 的图片，生成一张哔哩哔哩直播的截图，里面是 一位人气主播在直播，一位人气主播表情开心，手里拿着牌子，牌子里写着 “Austin总太性情了，大家给Austin总点点关注。”\n\nEnglish:\nA 9:16 image, generate a screenshot of a Bilibili live stream, inside is a popular streamer broadcasting live, a popular streamer has a"
       },
-      "category": "sticker",
+      "category": "illustration",
       "tags": [
         "ui",
         "commerce",
@@ -6516,7 +6722,7 @@
       "summary": {
         "zh": "中文:\n9:16 竖版 — 一个 3x3 网格拼贴（九张图片）形成一系列韩国偶像肖像摄影。每一帧都呈现同一位年轻的韩国女性偶像，在所有九张镜头中保持 100% 一致的面部特征、比例、发型和身份。自然、超逼真的皮肤纹理，无修图，无磨皮。干净的偶像风格极简妆容，柔和的光泽，微妙的瑕疵。发型：长发、蓬松的黑发，微乱，在所有帧中保持一致（自然松散的垂落，轻微的动感）。服装：连贯的韩国偶像摄影造型 — 白色衬衫 + 短款下装（或简单的中性色调服装），青春、干净、略带休闲但有造型感。所有"
       },
-      "category": "sticker",
+      "category": "photo",
       "tags": [
         "realistic",
         "brand",
@@ -6601,7 +6807,7 @@
       "summary": {
         "zh": "中文:\n{\n  \"prompt\": {\n    \"style_and_tech\": \"手机照片，老式CCD相机美学，刺眼的闪光灯，颗粒感，昏暗杂乱的室内光线，抓拍快照感觉，轻微的运动模糊\",\n    \"subject\": \"年轻的韩国女偶像，温柔纯真的外表\",\n    \"pose\": \"动作进行中，微微转头看向镜头，仿佛刚刚注意到正在被拍照，肩膀微微耸起\",\n    \"expression\": \"眼睛微微睁大，因惊讶而微微张开的嘴唇，害羞且猝不及防的表情\",\n    \"clo"
       },
-      "category": "sticker",
+      "category": "photo",
       "tags": [
         "realistic",
         "character",
@@ -6960,7 +7166,7 @@
       "summary": {
         "zh": "中文:\n生成一张高质量二次元美少女图片。\n\n 角色设定：\n\n- 年龄：17岁\n- 发型：双马尾，颜色：樱花粉，发梢带点渐变紫色\n - 眼睛：大而明亮，紫色瞳孔，有星星高光\n - 服装：JK制服，白色衬衫，深蓝色格子裙，红色领结\n - 配饰：白色过膝袜，棕色小皮鞋，头上戴一个粉色蝴蝶结\n\n风格要求：\n - 日系动画风格，线条清晰 - 色彩鲜艳，对比度高 - 光影柔和，有层次感\n- 背景：樱花树下，花瓣飘落，远处是学校教学楼  表情：微笑，有点害羞 姿势：站姿，双手放在身后，身体"
       },
-      "category": "sticker",
+      "category": "handdrawn",
       "tags": [
         "ui",
         "character",
@@ -7673,7 +7879,7 @@
       "summary": {
         "zh": "中文:\n9:16 竖版 — 杂志人像，单一主体  柔和的黑色迷雾滤镜，微妙的薄雾，柔和的高光泛光，柔和的色调  极简的室内空间，干净的背景，轻微的纹理  年轻韩国女性，淡妆，自然的皮肤纹理  服装：贴身的罗纹针织上衣或柔软的吊带背心叠穿在宽松衬衫下，搭配高腰短裤或裙子；面料轻微贴合身体曲线，柔软自然，无暴露元素  头发：略显凌乱，自然的蓬松度  姿势：坐在地板上，一条腿弯曲，另一条腿放松，身体微微倾斜，肩膀不对称，头部倾斜  构图：主体略微偏离中心，存在留白  表情：平静，略"
       },
-      "category": "sticker",
+      "category": "editorial",
       "tags": [
         "ui",
         "realistic",
@@ -8386,7 +8592,7 @@
       "summary": {
         "zh": "中文:\n一个有着清冷孤傲气质的绝美佳人，精致的面部特征，一张冷酷且精致的高级时装面容，长发，以及优雅苗条的身材；烧烤“三刀流”姿势：嘴里叼着一根烧烤串，每只手各拿一根烧烤串交叉以模仿索隆的三刀流；街头夜景氛围，温暖黄色的夜市灯光，模糊的背景，胶片般的质感，柔焦光晕，电影般的叙事感，时髦高端网红风格的时尚拍摄，清晰发光的肌肤，清晰细致的发丝，生动的动态表情，低角度广角镜头，情绪化的暗调氛围，浅景深，超高清8K，极致细节，电影级光照\n\nEnglish:\na stunning be"
       },
-      "category": "sticker",
+      "category": "photo",
       "tags": [
         "character",
         "tech",
@@ -8906,6 +9112,37 @@
       },
       "author": "Reviral GPT Image Prompts",
       "cover": "https://reviral.ai/prompts/images/lighting-study-mannequin-line-conversion.webp?v=2"
+    },
+    {
+      "id": "rvl-shanghai-urban-syste",
+      "title": {
+        "en": "Shanghai Urban Systems Cutaway Map"
+      },
+      "summary": {
+        "zh": "{\n  \"type\": \"complex urban systems compendium infographic\",\n  \"style\": \"dark background with glowing blue, gold, and purple accents, highly detailed technical illustration, 3D isometric cutaway\",\n  \"header\": {\n    \"title\": \"上海城市系统剖面 SHANGHA"
+      },
+      "category": "infographic",
+      "tags": [
+        "infographic",
+        "illustration",
+        "3d",
+        "tech",
+        "commerce",
+        "education"
+      ],
+      "inputs": [],
+      "slots": [],
+      "prompt": "{\n  \"type\": \"complex urban systems compendium infographic\",\n  \"style\": \"{argument name=\\\"color palette\\\" default=\\\"dark background with glowing blue, gold, and purple accents\\\"}, highly detailed technical illustration, 3D isometric cutaway\",\n  \"header\": {\n    \"title\": \"{argument name=\\\"chinese city name\\\" default=\\\"上海\\\"}城市系统剖面 {argument name=\\\"english city name\\\" default=\\\"SHANGHAI\\\"} URBAN SYSTEMS COMPENDIUM\",\n    \"subtitles\": [\n      \"地表之上，是城市；地表之下，是秩序 {argument name=\\\"english subtitle\\\" default=\\\"Beneath the skyline lies the machine.\\\"}\",\n      \"一座城市如何运转 How a Megacity Actually Works\"\n    ]\n  },\n  \"layout\": {\n    \"top_left\": \"Compass rose and city map labeled '上海市域位置 SHANGHAI LOCATION'\",\n    \"top_right\": \"Data table titled '城市数据 CITY DATA' with 7 rows of statistics\",\n    \"centerpiece\": {\n      \"description\": \"{argument name=\\\"centerpiece style\\\" default=\\\"highly detailed 3D isometric cutaway render\\\"} of a megacity river landscape\",\n      \"layers\": [\n        \"地面层 SURFACE\",\n        \"排水层 DRAINAGE LAYER\",\n        \"电力层 POWER LAYER\",\n        \"通信层 COMMUNICATION LAYER\",\n        \"轨道交通层 METRO LAYER\",\n        \"道路隧道层 ROAD TUNNEL LAYER\",\n        \"管廊综合层 UTILITY CORRIDOR LAYER\"\n      ]\n    },\n    \"side_panels\": [\n      { \"id\": \"01\", \"title\": \"城市主骨架 URBAN SKELETON\", \"elements\": \"Map with 8 legend items\" },\n      { \"id\": \"02\", \"title\": \"排水与地下水网 DRAINAGE + STORMWATER\", \"elements\": \"Cross-section diagram '典型排水剖面 DRAINAGE SECTION' with 5 legend items\" },\n      { \"id\": \"03\", \"title\": \"电网与能源分配 POWER GRID + ENERGY\", \"elements\": \"Cross-section diagram '典型变电站剖面 SUBSTATION SECTION' with 6 legend items\" },\n      { \"id\": \"04\", \"title\": \"通信与网络骨干 TELECOM + INTERNET\", \"elements\": \"Cross-section diagram '数据中心剖面 DATA CENTER SECTION' with 6 legend items\" },\n      { \"id\": \"05\", \"title\": \"地铁与地下交通 METRO + SUBSURFACE MOBILITY\", \"elements\": \"Cross-section diagram '人民广场站剖面 PEOPLE'S SQUARE STATION' with 6 legend items\" },\n      { \"id\": \"06\", \"title\": \"道路、高架与循环 ROADS + ELEVATED MOBILITY\", \"elements\": \"Cross-section diagram '南浦大桥剖面 NANPU BRIDGE SECTION' with 6 legend items\" },\n      { \"id\": \"07\", \"title\": \"管廊与地下设施 UTILITY CORRIDORS + PLUMBING\", \"elements\": \"Cross-section diagram '综合管廊 UTILITY CORRIDOR' with 8 legend items\" },\n      { \"id\": \"08\", \"title\": \"城市流量与系统协同 URBAN FLOWS + COORDINATION\", \"elements\": \"Map diagram '城市运行指挥中心 CITY OPERATIONS CENTER' with 6 legend items\" }\n    ],\n    \"bottom_panels\": {\n      \"system_logic\": {\n        \"title\": \"城市系统协同逻辑 SYSTEM COORDINATION LOGIC\",\n        \"steps\": 4,\n        \"labels\": [\"感知层 SENSING LAYER\", \"网络层 NETWORK LAYER\", \"平台层 PLATFORM LAYER\", \"应用层 APPLICATION LAYER\"]\n      },\n      \"city_brain\": {\n        \"title\": \"城市大脑 CITY BRAIN\",\n        \"central_node\": 1,\n        \"peripheral_nodes\": 8\n      },\n      \"references\": {\n        \"depth_scale\": { \"title\": \"深度与尺度 DEPTH & SCALE REFERENCE\", \"icons\": 5 },\n        \"map_scale\": { \"title\": \"比例尺 SCALE\", \"markers\": 4 }\n      }\n    }\n  }\n}",
+      "params": {
+        "size": "1536x1024"
+      },
+      "source": {
+        "repo": "Reviral-ai/gpt-image-prompts",
+        "url": "https://github.com/Reviral-ai/gpt-image-prompts",
+        "author": "Reviral GPT Image Prompts"
+      },
+      "author": "Reviral GPT Image Prompts",
+      "cover": "https://reviral.ai/prompts/images/shanghai-urban-systems-cutaway-map.webp?v=2"
     },
     {
       "id": "rvl-pomegranate-botanica",
