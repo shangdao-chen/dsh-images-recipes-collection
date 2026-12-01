@@ -1,6 +1,6 @@
 // 内容安全过滤：在发布前删除未成年性化、明确露骨条目。
 // 读写 out/index.json、out/by-source/*.json、out/youmind/*.json，生成 out/safety-report.json 与 out/quarantine.json。
-import { readFileSync, writeFileSync, readdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, readdirSync, existsSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -90,8 +90,10 @@ for (const f of readdirSync(bySourceDir)) {
   if (f.endsWith('.json')) filterFile(join(bySourceDir, f));
 }
 const youmindDir = join(outDir, 'youmind');
-for (const f of readdirSync(youmindDir)) {
-  if (f.endsWith('.json') && f !== 'manifest.json') filterFile(join(youmindDir, f));
+if (existsSync(youmindDir)) {
+  for (const f of readdirSync(youmindDir)) {
+    if (f.endsWith('.json') && f !== 'manifest.json') filterFile(join(youmindDir, f));
+  }
 }
 
 writeFileSync(join(outDir, 'safety-report.json'), JSON.stringify(report, null, 2));
