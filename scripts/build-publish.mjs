@@ -1,7 +1,7 @@
 // 生成两套可直接上传的发布包：
 //  public/  只含许可清晰、无链接、无品牌/工作室/真人点名的条目（可公开）
 //  private/ 全量 2667 条（仅自用/内网）
-import { readFileSync, writeFileSync, mkdirSync, cpSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, cpSync, rmSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -41,6 +41,8 @@ for (const r of index.recipes) {
 
 const publicDir = join(root, 'publish', 'public');
 const privateDir = join(root, 'publish', 'private');
+rmSync(join(publicDir, 'by-source'), { recursive: true, force: true });
+rmSync(join(privateDir, 'by-source'), { recursive: true, force: true });
 mkdirSync(join(publicDir, 'by-source'), { recursive: true });
 mkdirSync(join(privateDir, 'by-source'), { recursive: true });
 
