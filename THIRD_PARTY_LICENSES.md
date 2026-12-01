@@ -61,10 +61,6 @@ SOFTWARE.
 
 Apache License 2.0 完整文本见文末附录。
 
-## 未收录内容
-
-以下上游未进入本仓库公开索引：Yuxiaohui GPT4o Image Prompts（无许可）、YouMind AI Image Prompts 完整库（平台条款待确认）、DavidWu GPT Image 2 Prompts（无 LICENSE）、Awesome GPT Image Prompts（无 LICENSE）。它们的文本不在本仓库中。
-
 ## 图片
 
 本仓库不托管任何图片。`cover` 字段指向原始 CDN，图片版权归各原始作者所有。

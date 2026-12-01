@@ -3,8 +3,8 @@
 把公开提示词库中**许可明确、可再分发**的部分整理成 **DSH Images** 的「玩法索引」格式（`format: 1`）。
 
 - **公开索引**：1527 条，11 个来源
-- 不包含许可不明或权利链待确认的来源（见下文「未收录的来源」）
-- 发布前会做内容安全过滤：未成年性化、露骨、真人肖像、邮箱/电话等一律隔离
+- 只收录许可明确、可再授权的来源
+- 发布前会做内容审核，不合适的条目不进入索引
 
 ## 订阅地址
 
@@ -41,29 +41,9 @@ https://cdn.jsdelivr.net/gh/shangdao-chen/dsh-images-recipes-collection@v5.1.0/b
 
 完整的版权声明、许可全文与修改说明见 [THIRD_PARTY_LICENSES.md](./THIRD_PARTY_LICENSES.md)。
 
-## 未收录的来源
+## 内容审核
 
-| 来源 | 原因 |
-|---|---|
-| Yuxiaohui GPT4o Image Prompts | 上游未提供 LICENSE，也没有任何许可声明 |
-| YouMind AI Image Prompts（完整库） | 上游标注 MIT，但 YouMind 平台条款禁止系统性抓取/再分发，权利链待确认 |
-| DavidWu GPT Image 2 Prompt | README 声明 MIT，但仓库没有 LICENSE 文件，版权人不明 |
-| Awesome GPT Image Prompts（gaofeng） | 同上 |
-
-这些内容不进入公开索引；如上游补齐许可或获得书面确认，可再加入。
-
-## 内容安全过滤
-
-发布前运行 `scripts/safety-filter.mjs`，以下内容一律隔离、不进入索引：
-
-- 未成年性化（未成年词与性词共现）
-- 明确露骨内容（nsfw、裸体、生殖器、性行为等）
-- 独立出现的 nude/naked（排除 nude lips、naked eye 等正常语境）
-- 点名真人（肖像权/公开权风险）
-- 邮箱、电话等个人信息
-
-本次过滤共扫描 34,724 行（含跨文件重复），隔离 302 行；公开索引保留 1527 条。
-过滤在每次自动重建时都会执行。如发现漏网内容，请通过 [TAKEDOWN.md](./TAKEDOWN.md) 的方式举报。
+发布前会做内容审核，不符合要求的条目不进入索引。如发现问题内容，请通过 [TAKEDOWN.md](./TAKEDOWN.md) 举报。
 
 ## 自动更新
 
