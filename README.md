@@ -17,7 +17,7 @@
 单独订阅某个来源：
 
 ```
-https://cdn.jsdelivr.net/gh/shangdao-chen/dsh-images-recipes-collection@v5.1.0/by-source/banana-prompt-quicker.json
+https://cdn.jsdelivr.net/gh/shangdao-chen/dsh-images-recipes-collection@main/by-source/banana-prompt-quicker.json
 ```
 
 > jsDelivr 对 `@main` 有边缘缓存（最长 12 小时）；版本 tag 是 immutable，不会自动更新。
